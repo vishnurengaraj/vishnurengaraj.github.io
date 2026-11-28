@@ -2,6 +2,7 @@
 import { inject } from "vue";
 import { profile } from "../data/content.js";
 import { scrollKey } from "../scroll.js";
+import { PUBLISH_DINERS } from "../flags.js";
 
 const scrollTo = inject(scrollKey);
 </script>
@@ -36,14 +37,14 @@ const scrollTo = inject(scrollKey);
       </div>
       <!-- Wide screens center these in the gap. Narrow screens use the copies inside the link row. -->
       <span class="footer-offshoots footer-offshoots-mid">
-        <a href="/diners">Diners</a>
+        <a v-if="PUBLISH_DINERS" href="/diners">Diners</a>
         <a href="/runs">Runs</a>
         <a href="/training">Training</a>
       </span>
       <div class="footer-actions">
         <nav aria-label="Contact">
           <span class="footer-offshoots footer-offshoots-inline">
-            <a href="/diners">Diners</a>
+            <a v-if="PUBLISH_DINERS" href="/diners">Diners</a>
             <a href="/runs">Runs</a>
             <a href="/training">Training</a>
           </span>
