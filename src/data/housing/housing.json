@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:13-08:00",
+  "updated_at": "2026-11-29T13:03-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -38,85 +38,8 @@
   },
   "listings": [
     {
-      "id": "21318216",
-      "rank": 1,
-      "score": 106,
-      "address": "110 The Village Unit 211",
-      "city": "Redondo Beach",
-      "lat": 33.844128,
-      "lng": -118.39111,
-      "rent_usd": 4300,
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1434,
-      "type": "CONDO",
-      "url": "https://www.zillow.com/homedetails/110-The-Vlg-Unit-211-Redondo-Beach-CA-90277/21318216_zpid/",
-      "walk_min_to_beach": 4,
-      "drive_min_to_spacex": 16,
-      "cats_ok": "unknown",
-      "parking": "2 side-by-side attached garage spaces plus storage",
-      "garage": true,
-      "yard": "Huge wrap-around deck",
-      "notes": "Available now. Pet policy not stated; ask about a cat. Two side-by-side garage spaces plus storage; closest to meeting parking, but a motorcycle is not mentioned. In-unit laundry; water, trash, DirecTV, and internet included. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
-      "description": "Live at the beach in this one level, two bedroom, two bath condo with ocean and harbor view. Enjoy the views from the living room, dining room, kitchen and primary bedroom. Huge wrap around outdoor deck for entertaining is accessed from living room and primary bedroom. All rooms have extra windows due to the corner location. Upgrades include wide plank flooring throughout, new baseboards, lighting and window treatments. Kitchen includes washer, dryer and stainless refrigerator. Built-ins are oven, microwave, cooktop and dishwasher. There is a breakfast nook off the kitchen which makes a perfect office space. The primary bathroom has a walk-in shower and separate oval shaped soaking tub. This resort style complex is fully gated with on site manager, heated pool, two spas, two saunas and a gym. There are two side by side parking spaces and extra storage in garage. Space numbers are 84 and 85 on upper level of 110 garage. Included in rent are water, trash, Direct TV and internet. Fabulous location just a few steps from the beach, bike path, restaurants, shops and marina. Local harbor area events include Beach Life Festival, 4th of July Fireworks and Super Bowl Sunday 10K Race just to name a few. Main Post Office, Library, Whole Foods and numerous restaurants are all within a few blocks away.",
-      "description_notes": "Two side-by-side assigned spaces (84 and 85) plus extra storage in the building's attached garage; motorcycle parking is not mentioned. Pet policy is not stated; there is a huge wrap-around outdoor deck, in-unit washer and dryer, and rent includes water, trash, DirecTV, and internet. Available now.",
-      "status": "new",
-      "first_seen": "2026-11-21",
-      "days_on_market": 10,
-      "listed_date": "2026-11-19",
-      "recency_boost": 4,
-      "walk_km_to_beach": 0.32,
-      "drive_km_to_spacex": 13.12,
-      "drive_min_to_spacex_rush": 23,
-      "score_breakdown": {
-        "base": 50,
-        "rent": 15.67,
-        "beach_walk": 20,
-        "drive_rush": 3,
-        "home_type": 5,
-        "size": 3,
-        "cats": 0,
-        "parking": 5,
-        "unvetted": 0,
-        "freshness": 4
-      },
-      "nearest_beach_access": "King Harbor / International Boardwalk",
-      "honorable_mention": false,
-      "honorable_mention_reason": "",
-      "zpid": "21318216",
-      "photos": [
-        {
-          "src": "/media/housing/21318216/1.webp",
-          "thumb": "/media/housing/21318216/1.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/357aa5a38148ba7bb4b6086b881b6e7d-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/21318216/2.webp",
-          "thumb": "/media/housing/21318216/2.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/47665cc9604b428614ce6a3387cca129-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/21318216/3.webp",
-          "thumb": "/media/housing/21318216/3.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/0c79b9d24215bde97278cfb92a6f0a3e-p_e.jpg"
-        }
-      ],
-      "photo_source_url": "https://photos.zillowstatic.com/fp/357aa5a38148ba7bb4b6086b881b6e7d-p_e.jpg",
-      "photo_source_urls": [
-        "https://photos.zillowstatic.com/fp/357aa5a38148ba7bb4b6086b881b6e7d-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/47665cc9604b428614ce6a3387cca129-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/0c79b9d24215bde97278cfb92a6f0a3e-p_e.jpg"
-      ]
-    },
-    {
       "id": "21321261",
-      "rank": 2,
+      "rank": 1,
       "score": 105,
       "address": "727 Esplanade Unit 204",
       "city": "Redondo Beach",
@@ -193,7 +116,7 @@
     },
     {
       "id": "308-n-catalina-ave-redondo-beach",
-      "rank": 3,
+      "rank": 2,
       "score": 101,
       "address": "308 N Catalina Ave",
       "city": "Redondo Beach",
@@ -272,7 +195,7 @@
     },
     {
       "id": "466725772",
-      "rank": 4,
+      "rank": 3,
       "score": 97,
       "address": "411 W Grand Ave Apt 2",
       "city": "El Segundo",
@@ -349,7 +272,7 @@
     },
     {
       "id": "20421474",
-      "rank": 5,
+      "rank": 4,
       "score": 96,
       "address": "320 23rd Pl",
       "city": "Manhattan Beach",
@@ -427,7 +350,7 @@
     },
     {
       "id": "415-herondo-st-the-gallery-at-playa-pacifica-hermosa-beach",
-      "rank": 6,
+      "rank": 5,
       "score": 95,
       "address": "415 Herondo St (The Gallery at Playa Pacifica)",
       "city": "Hermosa Beach",
@@ -504,7 +427,7 @@
     },
     {
       "id": "2101388827",
-      "rank": 7,
+      "rank": 6,
       "score": 94,
       "address": "138 Whiting St Apt E",
       "city": "El Segundo",
@@ -580,85 +503,8 @@
       ]
     },
     {
-      "id": "466745592",
-      "rank": 8,
-      "score": 92,
-      "address": "720 S Elvira Ave #207H",
-      "city": "Redondo Beach",
-      "lat": 33.8295,
-      "lng": -118.38661,
-      "rent_usd": 3795,
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1200,
-      "type": "APARTMENT",
-      "url": "https://www.zillow.com/homedetails/720-S-Elvira-Ave-207H-Redondo-Beach-CA-90277/466745592_zpid/",
-      "walk_min_to_beach": 7,
-      "drive_min_to_spacex": 17,
-      "cats_ok": "unknown",
-      "parking": "Off-street (count not stated)",
-      "garage": false,
-      "yard": "Roof deck with ocean views; patio also listed",
-      "notes": "Zillow lists availability as Nov 25, 2026. Off-street parking with no space count given; pet policy not stated, ask about a cat. Laundry on each floor and a roof deck with ocean views. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
-      "description": "Beautifully newly upgraded unit 3 blocks from the beach in S. Redondo Beach. Brand new stainless steel appliances. Near new light colored vinyl plank flooring. Laundry on each floor. Elevator. Roof deck with ocean views. Unit has 2 separate bedroom/bathroom suites on opposite sides for extra privacy. Super sharp small gated property with huge custom mosaic tile mural in front depicting a sea scene.",
-      "description_notes": "The listing facts say off-street parking, but neither the description nor the facts give a space count or mention a motorcycle, and there is no garage. Pet policy is not stated; laundry is on each floor, and there is a roof deck with ocean views (a patio is also tagged). Zillow lists availability as November 25, 2026.",
-      "status": "new",
-      "first_seen": "2026-11-21",
-      "days_on_market": 8,
-      "listed_date": "2026-11-21",
-      "recency_boost": 4,
-      "walk_km_to_beach": 0.5,
-      "drive_km_to_spacex": 14.45,
-      "drive_min_to_spacex_rush": 24,
-      "score_breakdown": {
-        "base": 50,
-        "rent": 17.35,
-        "beach_walk": 15,
-        "drive_rush": 3,
-        "home_type": 0,
-        "size": 3,
-        "cats": 0,
-        "parking": 0,
-        "unvetted": 0,
-        "freshness": 4
-      },
-      "nearest_beach_access": "Esplanade beach access (Ave C area)",
-      "honorable_mention": false,
-      "honorable_mention_reason": "",
-      "zpid": "466745592",
-      "photos": [
-        {
-          "src": "/media/housing/466745592/1.webp",
-          "thumb": "/media/housing/466745592/1.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/5a8d5db4d39b312a2ee41c28b1528f24-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/466745592/2.webp",
-          "thumb": "/media/housing/466745592/2.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/03a7dc8c8ba004facb9eed277663e952-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/466745592/3.webp",
-          "thumb": "/media/housing/466745592/3.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/046181ab919e4c63abab4d9b340dfebf-p_e.jpg"
-        }
-      ],
-      "photo_source_url": "https://photos.zillowstatic.com/fp/5a8d5db4d39b312a2ee41c28b1528f24-p_e.jpg",
-      "photo_source_urls": [
-        "https://photos.zillowstatic.com/fp/5a8d5db4d39b312a2ee41c28b1528f24-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/03a7dc8c8ba004facb9eed277663e952-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/046181ab919e4c63abab4d9b340dfebf-p_e.jpg"
-      ]
-    },
-    {
       "id": "2089514899",
-      "rank": 9,
+      "rank": 7,
       "score": 92,
       "address": "200 Virginia St APT 2",
       "city": "El Segundo",
@@ -736,7 +582,7 @@
     },
     {
       "id": "2070006633",
-      "rank": 10,
+      "rank": 8,
       "score": 91,
       "address": "15 15th St",
       "city": "Hermosa Beach",
@@ -814,7 +660,7 @@
     },
     {
       "id": "2057621433",
-      "rank": 11,
+      "rank": 9,
       "score": 91,
       "address": "1003 11th St APT 1",
       "city": "Manhattan Beach",
@@ -892,7 +738,7 @@
     },
     {
       "id": "616-esplanade-elements-616-redondo-beach",
-      "rank": 12,
+      "rank": 10,
       "score": 90,
       "address": "616 Esplanade (Elements 616)",
       "city": "Redondo Beach",
@@ -969,7 +815,7 @@
     },
     {
       "id": "512-avenue-g-the-madrid-redondo-beach",
-      "rank": 13,
+      "rank": 11,
       "score": 88,
       "address": "512 Avenue G (The Madrid)",
       "city": "Redondo Beach",
@@ -1048,7 +894,7 @@
     },
     {
       "id": "464696667",
-      "rank": 14,
+      "rank": 12,
       "score": 87,
       "address": "343 Palos Verdes Blvd Apt 5",
       "city": "Redondo Beach",
@@ -1133,7 +979,7 @@
     },
     {
       "id": "21321539",
-      "rank": 15,
+      "rank": 13,
       "score": 84,
       "address": "428 Esplanade APT 103",
       "city": "Redondo Beach",
@@ -1211,7 +1057,7 @@
     },
     {
       "id": "300-the-village-dr-ocean-club-redondo-beach",
-      "rank": 16,
+      "rank": 14,
       "score": 83,
       "address": "300 The Village Dr (Ocean Club)",
       "city": "Redondo Beach",
@@ -1288,7 +1134,7 @@
     },
     {
       "id": "466765735",
-      "rank": 17,
+      "rank": 15,
       "score": 78,
       "address": "1714 Camino De La Costa Unit 03",
       "city": "Redondo Beach",
@@ -1365,7 +1211,7 @@
     },
     {
       "id": "2105932302",
-      "rank": 18,
+      "rank": 16,
       "score": 75,
       "address": "815 S Catalina Ave #A",
       "city": "Redondo Beach",
@@ -1442,7 +1288,7 @@
     },
     {
       "id": "2118591200",
-      "rank": 19,
+      "rank": 17,
       "score": 69,
       "address": "128 Palos Verdes Blvd Apt 2",
       "city": "Redondo Beach",
@@ -1515,6 +1361,160 @@
         "https://photos.zillowstatic.com/fp/2e2df08c8c9d86ac7e2c00103bcc5546-p_e.jpg",
         "https://photos.zillowstatic.com/fp/738e99fea7b1801b37cdd3ae69716fdb-p_e.jpg",
         "https://photos.zillowstatic.com/fp/7bd7259e1f7b0690c1162804fba5b4d1-p_e.jpg"
+      ]
+    },
+    {
+      "id": "21318216",
+      "rank": null,
+      "score": 106,
+      "address": "110 The Village Unit 211",
+      "city": "Redondo Beach",
+      "lat": 33.844128,
+      "lng": -118.39111,
+      "rent_usd": 4300,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1434,
+      "type": "CONDO",
+      "url": "https://www.zillow.com/homedetails/110-The-Vlg-Unit-211-Redondo-Beach-CA-90277/21318216_zpid/",
+      "walk_min_to_beach": 4,
+      "drive_min_to_spacex": 16,
+      "cats_ok": "unknown",
+      "parking": "2 side-by-side attached garage spaces plus storage",
+      "garage": true,
+      "yard": "Huge wrap-around deck",
+      "notes": "Available now. Pet policy not stated; ask about a cat. Two side-by-side garage spaces plus storage; closest to meeting parking, but a motorcycle is not mentioned. In-unit laundry; water, trash, DirecTV, and internet included. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. 2026-11-29 evening: Zillow rental listing no longer active (status OTHER, dropped from rental search).",
+      "description": "Live at the beach in this one level, two bedroom, two bath condo with ocean and harbor view. Enjoy the views from the living room, dining room, kitchen and primary bedroom. Huge wrap around outdoor deck for entertaining is accessed from living room and primary bedroom. All rooms have extra windows due to the corner location. Upgrades include wide plank flooring throughout, new baseboards, lighting and window treatments. Kitchen includes washer, dryer and stainless refrigerator. Built-ins are oven, microwave, cooktop and dishwasher. There is a breakfast nook off the kitchen which makes a perfect office space. The primary bathroom has a walk-in shower and separate oval shaped soaking tub. This resort style complex is fully gated with on site manager, heated pool, two spas, two saunas and a gym. There are two side by side parking spaces and extra storage in garage. Space numbers are 84 and 85 on upper level of 110 garage. Included in rent are water, trash, Direct TV and internet. Fabulous location just a few steps from the beach, bike path, restaurants, shops and marina. Local harbor area events include Beach Life Festival, 4th of July Fireworks and Super Bowl Sunday 10K Race just to name a few. Main Post Office, Library, Whole Foods and numerous restaurants are all within a few blocks away.",
+      "description_notes": "Two side-by-side assigned spaces (84 and 85) plus extra storage in the building's attached garage; motorcycle parking is not mentioned. Pet policy is not stated; there is a huge wrap-around outdoor deck, in-unit washer and dryer, and rent includes water, trash, DirecTV, and internet. Available now.",
+      "status": "off_market",
+      "first_seen": "2026-11-21",
+      "days_on_market": 10,
+      "listed_date": "2026-11-19",
+      "recency_boost": 4,
+      "walk_km_to_beach": 0.32,
+      "drive_km_to_spacex": 13.12,
+      "drive_min_to_spacex_rush": 23,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 15.67,
+        "beach_walk": 20,
+        "drive_rush": 3,
+        "home_type": 5,
+        "size": 3,
+        "cats": 0,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 4
+      },
+      "nearest_beach_access": "King Harbor / International Boardwalk",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "21318216",
+      "photos": [
+        {
+          "src": "/media/housing/21318216/1.webp",
+          "thumb": "/media/housing/21318216/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/357aa5a38148ba7bb4b6086b881b6e7d-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/21318216/2.webp",
+          "thumb": "/media/housing/21318216/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/47665cc9604b428614ce6a3387cca129-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/21318216/3.webp",
+          "thumb": "/media/housing/21318216/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/0c79b9d24215bde97278cfb92a6f0a3e-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/357aa5a38148ba7bb4b6086b881b6e7d-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/357aa5a38148ba7bb4b6086b881b6e7d-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/47665cc9604b428614ce6a3387cca129-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/0c79b9d24215bde97278cfb92a6f0a3e-p_e.jpg"
+      ]
+    },
+    {
+      "id": "466745592",
+      "rank": null,
+      "score": 92,
+      "address": "720 S Elvira Ave #207H",
+      "city": "Redondo Beach",
+      "lat": 33.8295,
+      "lng": -118.38661,
+      "rent_usd": 3795,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1200,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/720-S-Elvira-Ave-207H-Redondo-Beach-CA-90277/466745592_zpid/",
+      "walk_min_to_beach": 7,
+      "drive_min_to_spacex": 17,
+      "cats_ok": "unknown",
+      "parking": "Off-street (count not stated)",
+      "garage": false,
+      "yard": "Roof deck with ocean views; patio also listed",
+      "notes": "Zillow lists availability as Nov 25, 2026. Off-street parking with no space count given; pet policy not stated, ask about a cat. Laundry on each floor and a roof deck with ocean views. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. 2026-11-29 evening: Zillow listing no longer active (status OTHER, price 0); the same description reappeared as #207J (zpid 466833001), listed today with \"No Pets\".",
+      "description": "Beautifully newly upgraded unit 3 blocks from the beach in S. Redondo Beach. Brand new stainless steel appliances. Near new light colored vinyl plank flooring. Laundry on each floor. Elevator. Roof deck with ocean views. Unit has 2 separate bedroom/bathroom suites on opposite sides for extra privacy. Super sharp small gated property with huge custom mosaic tile mural in front depicting a sea scene.",
+      "description_notes": "The listing facts say off-street parking, but neither the description nor the facts give a space count or mention a motorcycle, and there is no garage. Pet policy is not stated; laundry is on each floor, and there is a roof deck with ocean views (a patio is also tagged). Zillow lists availability as November 25, 2026.",
+      "status": "off_market",
+      "first_seen": "2026-11-21",
+      "days_on_market": 8,
+      "listed_date": "2026-11-21",
+      "recency_boost": 4,
+      "walk_km_to_beach": 0.5,
+      "drive_km_to_spacex": 14.45,
+      "drive_min_to_spacex_rush": 24,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 17.35,
+        "beach_walk": 15,
+        "drive_rush": 3,
+        "home_type": 0,
+        "size": 3,
+        "cats": 0,
+        "parking": 0,
+        "unvetted": 0,
+        "freshness": 4
+      },
+      "nearest_beach_access": "Esplanade beach access (Ave C area)",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "466745592",
+      "photos": [
+        {
+          "src": "/media/housing/466745592/1.webp",
+          "thumb": "/media/housing/466745592/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/5a8d5db4d39b312a2ee41c28b1528f24-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/466745592/2.webp",
+          "thumb": "/media/housing/466745592/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/03a7dc8c8ba004facb9eed277663e952-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/466745592/3.webp",
+          "thumb": "/media/housing/466745592/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/046181ab919e4c63abab4d9b340dfebf-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/5a8d5db4d39b312a2ee41c28b1528f24-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/5a8d5db4d39b312a2ee41c28b1528f24-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/03a7dc8c8ba004facb9eed277663e952-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/046181ab919e4c63abab4d9b340dfebf-p_e.jpg"
       ]
     },
     {
@@ -2113,6 +2113,83 @@
         "https://photos.zillowstatic.com/fp/8b3b53762bbf5a9eac9301074385bd90-p_e.jpg",
         "https://photos.zillowstatic.com/fp/3acea1414fa660902e62d5805d0f88ff-p_e.jpg",
         "https://photos.zillowstatic.com/fp/de904b8a7d169596ab5a2c26cdf1fe77-p_e.jpg"
+      ]
+    },
+    {
+      "id": "466833001",
+      "rank": null,
+      "score": 44,
+      "address": "720 S Elvira Ave #207J",
+      "city": "Redondo Beach",
+      "lat": 33.8295,
+      "lng": -118.38661,
+      "rent_usd": 3795,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1200,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/720-S-Elvira-Ave-207J-Redondo-Beach-CA-90277/466833001_zpid/",
+      "walk_min_to_beach": 7,
+      "drive_min_to_spacex": 17,
+      "cats_ok": false,
+      "parking": "Off-street (count not stated)",
+      "garage": false,
+      "yard": "Roof deck with ocean views; deck/patio tagged",
+      "notes": "New on Zillow 2026-11-29, available now. Same building, description, and size as the off-market #207H listing, so it may be the same unit relisted. Zillow facts say No Pets, which rules out the cat. Off-street parking with no space count. Shared laundry on each floor; deposit $3,700. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Beautifully newly upgraded unit 3 blocks from the beach in S. Redondo Beach. Brand new stainless steel appliances. Near new light colored vinyl plank flooring. Laundry on each floor. Elevator. Roof deck with ocean views. Unit has 2 separate bedroom/bathroom suites on opposite sides for extra privacy. Super sharp small gated property with huge custom mosaic tile mural in front depicting a sea scene.",
+      "description_notes": "Off-street parking per the listing facts, no space count, no garage, motorcycle not mentioned. Pets: Zillow facts say \"No Pets\" (description silent). Roof deck with ocean views; laundry on each floor (shared); elevator; available now (Nov 29, 2026).",
+      "status": "rejected",
+      "first_seen": "2026-11-29",
+      "days_on_market": 0,
+      "listed_date": "2026-11-29",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.5,
+      "drive_km_to_spacex": 14.45,
+      "drive_min_to_spacex_rush": 24,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 17.35,
+        "beach_walk": 15,
+        "drive_rush": 3,
+        "home_type": 0,
+        "size": 3,
+        "cats": -60,
+        "parking": 0,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Esplanade beach access (Ave C area)",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "466833001",
+      "photos": [
+        {
+          "src": "/media/housing/466833001/1.webp",
+          "thumb": "/media/housing/466833001/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/1b4a0af651471d43e0a2f3e5c49136f1-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/466833001/2.webp",
+          "thumb": "/media/housing/466833001/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/716b4a3091e0946c6799a5d7932fe9e7-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/466833001/3.webp",
+          "thumb": "/media/housing/466833001/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/94cfbef0c50d64324751c0d53c895aa1-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/1b4a0af651471d43e0a2f3e5c49136f1-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/1b4a0af651471d43e0a2f3e5c49136f1-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/716b4a3091e0946c6799a5d7932fe9e7-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/94cfbef0c50d64324751c0d53c895aa1-p_e.jpg"
       ]
     },
     {
