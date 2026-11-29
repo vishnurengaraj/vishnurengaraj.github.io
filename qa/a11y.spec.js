@@ -1,5 +1,6 @@
 /**
  * Accessibility and design fixes for /, /runs, and /diners.
+ * The diners suite is skipped while PUBLISH_DINERS is false.
  * Chromium only (see playwright.config.js). Runs keyboard coverage
  * also lives in runs.spec.js so WebKit executes it.
  */
@@ -176,7 +177,8 @@ test.describe("personal site", () => {
   });
 });
 
-test.describe("diners", () => {
+// Skipped: /diners is unpublished (PUBLISH_DINERS=false). These assert the page is reachable.
+test.describe.skip("diners", () => {
   for (const viewport of VIEWPORTS) {
     test(`${viewport.name} list and drawer meet the type and motion rules`, async ({ page }) => {
       await page.emulateMedia({ reducedMotion: "reduce" });

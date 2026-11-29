@@ -1966,7 +1966,7 @@ test.describe("runs stays off the main nav", () => {
       await expect(page.locator(".section-nav")).not.toContainText("Runs");
       await expect(page.locator(".section-nav")).not.toContainText("Diners");
       expect(await visibleLinks(page, "/runs")).toBe(1);
-      expect(await visibleLinks(page, "/diners")).toBe(1);
+      expect(await visibleLinks(page, "/diners")).toBe(0);
     });
   }
 });

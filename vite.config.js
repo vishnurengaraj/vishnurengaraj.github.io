@@ -1,5 +1,6 @@
 import { defineConfig, loadEnv } from "vite";
 import vue from "@vitejs/plugin-vue";
+import { PUBLISH_DINERS } from "./src/flags.js";
 
 function beaconTag(token) {
   if (!token) return "";
@@ -47,7 +48,7 @@ export default defineConfig(({ mode }) => {
           "/resume/education",
           "/resume/clubs",
           "/resume/awards",
-          "/diners",
+          ...(PUBLISH_DINERS ? ["/diners"] : []),
           "/runs",
           "/travel",
           "/training",

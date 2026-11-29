@@ -81,7 +81,8 @@ test.describe("footer ends the page", () => {
     }
   }
 
-  test("diners fills the viewport", async ({ page }) => {
+  // Skipped: /diners is unpublished (PUBLISH_DINERS=false). It no longer renders a page.
+  test.skip("diners fills the viewport", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto("/diners");
     await page.waitForSelector(".diners");
@@ -91,5 +92,14 @@ test.describe("footer ends the page", () => {
     });
     expect(gap).toBeLessThanOrEqual(2);
     await expect(page.locator(".scroll-tail")).toHaveCount(0);
+  });
+
+  test("unpublished /diners lands on the home page", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto("/diners");
+    await ready(page);
+    expect(new URL(page.url()).pathname).toBe("/");
+    await expect(page.locator(".diners")).toHaveCount(0);
+    await expect(page.locator(".hero, #about, .site-footer").first()).toBeVisible();
   });
 });

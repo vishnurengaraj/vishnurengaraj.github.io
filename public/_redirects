@@ -1,3 +1,12 @@
 # #36: /skills is a resume section. Redirect even though skills.html exists.
 /skills /resume/skills 301
 /skills/ /resume/skills 301
+
+# /diners is unpublished. Keep the page source and /media/diners assets.
+# Workers static assets apply _redirects before asset lookup and the SPA
+# fallback, so these win even if diners.html is still in the build.
+# /media/diners/* is a different path and is not matched.
+/diners / 302
+/diners/ / 302
+/diners.html / 302
+/diners/* / 302
