@@ -1,0 +1,38 @@
+{
+  "id": "21170465112",
+  "stravaId": "21170465112",
+  "city": "la",
+  "title": "Morning Run",
+  "type": "Run",
+  "date": "2026-11-29T00:00:00.000Z",
+  "distanceM": 16146.16,
+  "movingS": 5553,
+  "elevM": 35,
+  "mid": [
+    -118.389885,
+    33.821005
+  ],
+  "photos": [
+    {
+      "src": "/media/runs/photos/21170465112/1.webp",
+      "w": 1600,
+      "h": 838,
+      "sample": false
+    },
+    {
+      "src": "/media/runs/photos/21170465112/2.webp",
+      "w": 1200,
+      "h": 1600,
+      "sample": false
+    },
+    {
+      "src": "/media/runs/photos/21170465112/3.webp",
+      "w": 1600,
+      "h": 1200,
+      "sample": false
+    }
+  ],
+  "companions": [],
+  "sample": false,
+  "elapsedS": 5842
+}
