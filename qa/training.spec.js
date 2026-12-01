@@ -133,7 +133,22 @@ for (const vp of VIEWPORTS) {
       await expect(cal.locator(".rd:visible")).toHaveCount(withReady.length);
 
       // Day detail: the side panel on desktop, a sheet on phones.
+      // The key day can fall in the next month (week 4 starts Nov 30). Step
+      // there with the calendar's own month controls before opening it.
       const day = current.days.find((d) => d.role === "Key") || current.days[0];
+      const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+      const [dy, dm] = day.date.split("-").map(Number);
+      const dayTitle = `${MONTHS[dm - 1]} ${dy}`;
+      const title = cal.locator("#cal-title");
+      for (let step = 0; step < 18; step++) {
+        const shown = ((await title.textContent()) || "").trim();
+        if (shown === dayTitle) break;
+        const [name, year] = shown.split(/\s+/);
+        const shownAt = Date.UTC(Number(year), MONTHS.indexOf(name), 1);
+        const wantAt = Date.UTC(dy, dm - 1, 1);
+        await cal.getByRole("button", { name: wantAt > shownAt ? "Next month" : "Previous month" }).click();
+      }
+      await expect(title).toHaveText(dayTitle);
       await cal.locator(`.day[data-date="${day.date}"]`).click();
       if (vp.width >= 900) {
         await expect(cal.locator("aside .day-detail")).toContainText(day.session);
