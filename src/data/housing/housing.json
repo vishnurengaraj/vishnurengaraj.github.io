@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:12:29-08:00",
+  "updated_at": "2026-12-01T22:43:58-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -272,8 +272,85 @@
       "photo_source_url": "https://ssl.cdn-redfin.com/photo/rent/665d02c2-8dff-4201-bba7-2c9ec157e3d1/bigphoto/0_2.jpg"
     },
     {
-      "id": "466725772",
+      "id": "2109481287",
       "rank": 4,
+      "score": 97,
+      "address": "215 Avenue I Unit 204",
+      "city": "Redondo Beach",
+      "lat": 33.819473,
+      "lng": -118.38708,
+      "rent_usd": 4250,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 980,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/215-Avenue-I-UNIT-204-Redondo-Beach-CA-90277/2109481287_zpid/",
+      "walk_min_to_beach": 6,
+      "drive_min_to_spacex": 18,
+      "cats_ok": "unknown",
+      "parking": "2 spaces: one private garage plus one space in the underground parking structure (per description)",
+      "garage": true,
+      "yard": "Huge balcony (no yard)",
+      "notes": "Newly listed 2026-12-01 at $4,250. Riviera Village 2 bed / 2 bath, 980 sq ft unit facing the back of the building, two blocks from the ocean. Parking is one private garage plus one underground space, so 2 cars fit; ask about room for the motorcycle. Pet policy unclear: Zillow lists only small dogs and the description does not mention pets, so ask about a cat. Huge balcony for a catio. Shared laundry on the floor. Available Jan 1, 2027. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "2 Bed Room 2 Bath unit facing the back of the building with slight views. \nLocated in Riviera Village in Redondo Beach walking distance to shops and restaurants. Trader Joes, Starbucks.\n\nLocated only 2 blocks from the ocean \n\nHardwood floors and huge balcony\n\nTenant pays for Electric , Gas, and Water \nLandlord pays for trash \nThe building is no smoking building \none private parking garage and the other one in underground parking structure\nLaundry is located on the same floor that will be shared among 6 tenants",
+      "description_notes": "Parking: \"one private parking garage and the other one in underground parking structure\" (2 spaces); motorcycle not mentioned. Pets: not mentioned in the description; Zillow facts list \"Small Dogs\" only, so cats are unknown. Huge balcony; hardwood floors. Laundry shared by 6 tenants on the same floor. No smoking. Tenant pays electric, gas and water; landlord pays trash. Available Jan 1, 2027.",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "days_on_market": 0,
+      "listed_date": "2026-12-01",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.43,
+      "drive_km_to_spacex": 16.29,
+      "drive_min_to_spacex_rush": 26,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 15.83,
+        "beach_walk": 15,
+        "drive_rush": -5,
+        "home_type": 0,
+        "size": 0,
+        "cats": 0,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Esplanade beach access (Knob Hill area)",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "2109481287",
+      "photos": [
+        {
+          "src": "/media/housing/2109481287/1.webp",
+          "thumb": "/media/housing/2109481287/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/80683526e9cf0e18fe06a7c540b508d9-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2109481287/2.webp",
+          "thumb": "/media/housing/2109481287/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/7af8acbc29dbd7260ac11e92c373b3ae-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2109481287/3.webp",
+          "thumb": "/media/housing/2109481287/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/d1f9a1107bd0e865df7a537bb83bbad2-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/80683526e9cf0e18fe06a7c540b508d9-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/80683526e9cf0e18fe06a7c540b508d9-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/7af8acbc29dbd7260ac11e92c373b3ae-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/d1f9a1107bd0e865df7a537bb83bbad2-p_e.jpg"
+      ]
+    },
+    {
+      "id": "466725772",
+      "rank": 5,
       "score": 97,
       "address": "411 W Grand Ave Apt 2",
       "city": "El Segundo",
@@ -350,7 +427,7 @@
     },
     {
       "id": "20421474",
-      "rank": 5,
+      "rank": 6,
       "score": 96,
       "address": "320 23rd Pl",
       "city": "Manhattan Beach",
@@ -427,8 +504,86 @@
       "type_note": "Zillow tags it single family, but the description says upper duplex unit."
     },
     {
+      "id": "20425829",
+      "rank": 7,
+      "score": 96,
+      "address": "1707 Pacific Coast Hwy Unit 215",
+      "city": "Hermosa Beach",
+      "lat": 33.867485,
+      "lng": -118.39444,
+      "rent_usd": 4750,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 977,
+      "type": "CONDO",
+      "url": "https://www.zillow.com/homedetails/1707-Pacific-Coast-Hwy-UNIT-215-Hermosa-Beach-CA-90254/20425829_zpid/",
+      "walk_min_to_beach": 17,
+      "drive_min_to_spacex": 14,
+      "cats_ok": true,
+      "parking": "Attached garage (number of spaces not stated; description mentions extra storage in the garage)",
+      "garage": true,
+      "yard": "Private patio overlooking a garden; greenbelt nearby",
+      "notes": "Newly listed 2026-12-01 at $4,750, $250 over budget. Furnished 2 bed / 2 bath condo set back from PCH in a complex with pool, jacuzzi, gym, sauna and game room; a 15-minute walk to the sand. Garage parking, but the number of spaces is not stated; confirm 2 cars + motorcycle. Zillow lists cats; the description only says small dogs are okay, so confirm the cat. Private patio over a garden for a catio. Shared on-site laundry. March move-in, later than the Jan/Feb target. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Discover the ideal blend of comfort and convenience in this beautifully furnished 2-bedroom, 2-bathroom condo, nestled in a serene section of a vibrant Hermosa Beach community. With 977 square feet of tastefully appointed living space, this unit promises an unbeatable lifestyle.\n\nStep inside to find a spacious environment boasting a private patio overlooking a charming garden, setting the perfect scene for your morning coffee or a quiet evening retreat. The condo is uniquely positioned, ensuring a peaceful ambiance away from the bustling Pacific Coast Highway, with added perks like extra storage space in the garage and close proximity to an on-site laundry room.\n\nEntertainment is just a doorstep away within the condo community. Dive into relaxation in the large pool or unwind in the jacuzzi. The robust amenities include a gym, sauna, and an exclusive game room featuring pool and ping pong, designed to enrich your leisure times. If hosting is your forte, you'll adore the grill area and extra party spaces, ideal for social gatherings.\n\nPrime location for outdoor lovers and beachgoers. Just steps from your front door, you'll find the stunning greenbelt, perfect for a peaceful walk, jog, or a leisurely stroll with your dog. For those who love beachside living, you're in luck! Hermosa Beach, with its vibrant selection of bars, restaurants, and shops, is only a 5-minute walk away. And if you crave the sand and surf, the beach itself is just a 15-minute walk from home your daily dose of ocean breezes and sunsets is right around the corner.\n\nOutdoor enthusiasts will appreciate the secure locked bike room with easy access, and the promise of unbelievable sunsets from the deck. venture out to discover nearby attractions like Valley Park, local grocery options at Vons, and public transit readily available for your commute or exploration needs.\n\nIdeal for those seeking a lifestyle of ease and recreation, this condo represents a perfect symphony of neighborhood charm and modern living conveniences. Make this enviable retreat your next home and experience beach living at its finest.\n\nSmall dogs are okay.\n\nMarch move-in date.\n\nMARCH move-in date. \n\nOwner pays for water, sewer, garbage, HOA fees, gardening, and building maintenance. Renter is responsible for electricity, internet, cable, and phone. No smoking allowed. Small dogs okay; must get approval for dog prior to signing. If large dog, may discuss a pet fee. First and last month's rent due at lease signing. 12 mo lease preferred but may be open to 6 mo option.",
+      "description_notes": "Parking: garage with \"extra storage space in the garage\" (Zillow: attached garage); number of spaces and motorcycle room not stated. Pets: description says \"Small dogs okay\" (large dog negotiable); Zillow facts list Cats, Dogs, Small Dogs, so confirm a cat. Private patio overlooking a garden; secure bike room. Shared on-site laundry. Described as furnished (Zillow facts say unfurnished, which conflicts). Owner pays water, sewer, trash and HOA. March move-in date; 12-month lease preferred, 6 months possible.",
+      "status": "new",
+      "first_seen": "2026-12-01",
+      "days_on_market": 0,
+      "listed_date": "2026-12-01",
+      "recency_boost": 16,
+      "walk_km_to_beach": 1.24,
+      "drive_km_to_spacex": 12.32,
+      "drive_min_to_spacex_rush": 20,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 5,
+        "beach_walk": 5,
+        "drive_rush": 10,
+        "home_type": 5,
+        "size": 0,
+        "cats": 5,
+        "parking": 0,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Hermosa Beach Pier / The Strand",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "20425829",
+      "type_note": "Zillow tags it APARTMENT, but the description calls it a 2-bedroom condo in a Hermosa Beach condo community with pool, spa and gym.",
+      "photos": [
+        {
+          "src": "/media/housing/20425829/1.webp",
+          "thumb": "/media/housing/20425829/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/641cf771b9c2674134eee5a411490add-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20425829/2.webp",
+          "thumb": "/media/housing/20425829/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/8d5ec2fd10651086d49bd2bc711cbedd-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20425829/3.webp",
+          "thumb": "/media/housing/20425829/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/7ef7a412d824bf9144d99e832d2599e8-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/641cf771b9c2674134eee5a411490add-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/641cf771b9c2674134eee5a411490add-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/8d5ec2fd10651086d49bd2bc711cbedd-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/7ef7a412d824bf9144d99e832d2599e8-p_e.jpg"
+      ]
+    },
+    {
       "id": "415-herondo-st-the-gallery-at-playa-pacifica-hermosa-beach",
-      "rank": 6,
+      "rank": 8,
       "score": 95,
       "address": "415 Herondo St (The Gallery at Playa Pacifica)",
       "city": "Hermosa Beach",
@@ -505,7 +660,7 @@
     },
     {
       "id": "2061673942",
-      "rank": 7,
+      "rank": 9,
       "score": 92,
       "address": "525 S Catalina Ave",
       "city": "Redondo Beach",
@@ -582,7 +737,7 @@
     },
     {
       "id": "2089514899",
-      "rank": 8,
+      "rank": 10,
       "score": 92,
       "address": "200 Virginia St APT 2",
       "city": "El Segundo",
@@ -660,7 +815,7 @@
     },
     {
       "id": "2070006633",
-      "rank": 9,
+      "rank": 11,
       "score": 91,
       "address": "15 15th St",
       "city": "Hermosa Beach",
@@ -738,7 +893,7 @@
     },
     {
       "id": "2057621433",
-      "rank": 10,
+      "rank": 12,
       "score": 91,
       "address": "1003 11th St APT 1",
       "city": "Manhattan Beach",
@@ -816,7 +971,7 @@
     },
     {
       "id": "616-esplanade-elements-616-redondo-beach",
-      "rank": 11,
+      "rank": 13,
       "score": 90,
       "address": "616 Esplanade (Elements 616)",
       "city": "Redondo Beach",
@@ -893,7 +1048,7 @@
     },
     {
       "id": "512-avenue-g-the-madrid-redondo-beach",
-      "rank": 12,
+      "rank": 14,
       "score": 88,
       "address": "512 Avenue G (The Madrid)",
       "city": "Redondo Beach",
@@ -972,7 +1127,7 @@
     },
     {
       "id": "464696667",
-      "rank": 13,
+      "rank": 15,
       "score": 87,
       "address": "343 Palos Verdes Blvd Apt 5",
       "city": "Redondo Beach",
@@ -1057,7 +1212,7 @@
     },
     {
       "id": "21321539",
-      "rank": 14,
+      "rank": 16,
       "score": 84,
       "address": "428 Esplanade APT 103",
       "city": "Redondo Beach",
@@ -1135,16 +1290,16 @@
     },
     {
       "id": "300-the-village-dr-ocean-club-redondo-beach",
-      "rank": 15,
+      "rank": 17,
       "score": 83,
       "address": "300 The Village Dr (Ocean Club)",
       "city": "Redondo Beach",
       "lat": 33.84182,
       "lng": -118.38998,
-      "rent_usd": 4670,
+      "rent_usd": 4970,
       "beds": 2,
-      "baths": null,
-      "sqft": null,
+      "baths": 2,
+      "sqft": 985,
       "type": "APARTMENT BUILDING",
       "url": "https://www.zillow.com/apartments/redondo-beach-ca/ocean-club/CkCNX3/",
       "walk_min_to_beach": 4,
@@ -1153,9 +1308,9 @@
       "parking": "Assigned garage parking (spaces per unit not clearly stated)",
       "garage": true,
       "yard": "unknown",
-      "notes": "Cats allowed (confirm pet fees with leasing; the listing posts conflicting amounts). Assigned garage parking, but spaces per unit are not clearly stated. In-unit laundry. Special of up to 2 weeks free; 2-bed units from $4,670, with the lowest-priced unit available Jan 27. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "notes": "Cats allowed (confirm pet fees with leasing; the listing posts conflicting amounts). Assigned garage parking, but spaces per unit are not clearly stated. In-unit laundry. Special of up to 2 weeks free. Updated 2026-12-01 evening: the Jan 27 unit at $4,670 is no longer listed; the cheapest 2-bed is now $4,725 but has only 1.5 baths, so the cheapest 2 bed / 2 bath is Unit 320116 at $4,970 (985 sq ft, available Jan 6, 2027); another 2/2 is $5,370. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
       "description": "Experience the Difference.\n\nGo ahead. Dream a little. Envision a life of sun, surf, and cool ocean breezes in the coastal community of Redondo Beach. Ocean Club Apartments are the premier in waterfront resort-style living in beautiful Southern California, located right next to the international boardwalk in Redondo Pier. Redondo offers the most in the outdoor beach lifestyle, including kayak rentals and stand-up paddle boarding. Hiking the scenic trails of Palos Verdes is another great way to spend your weekends. For the urban explorer, enjoy a coastal ride up Marvin Braude Bike Path to Santa Monica Pier. The recently remodeled Del Amo Fashion Center is also a short 10 minute drive away and offers luxury shopping and fine dining. Choose a studio, one, or two bedroom apartment from our selection of floor plans that suits your lifestyle.",
-      "description_notes": "Assigned garage parking with ample guest parking; a listing badge says “Garage parking + 1,” but spaces per unit are not clearly stated, and motorcycle parking is not mentioned. Cats are allowed, up to two, though posted fees conflict ($75 vs $150 monthly pet rent, and $1,000 vs $2,000 deposit — confirm with leasing). In-unit washer and dryer plus shared laundry centers; 2-bed units from $4,670, with a special of up to two weeks free, and the cheapest listed unit is available January 27.",
+      "description_notes": "Assigned garage parking with ample guest parking; a listing badge says “Garage parking + 1,” but spaces per unit are not clearly stated, and motorcycle parking is not mentioned. Cats are allowed, up to two, though posted fees conflict ($75 vs $150 monthly pet rent, and $1,000 vs $2,000 deposit — confirm with leasing). In-unit washer and dryer plus shared laundry centers; Special of up to two weeks free. As of 2026-12-01 evening the cheapest 2-bed is $4,725 (1.5 baths); the cheapest 2 bed / 2 bath is $4,970, available January 6, 2027 (description unchanged on re-read).",
       "status": "new",
       "first_seen": "2026-11-21",
       "days_on_market": null,
@@ -1212,7 +1367,7 @@
     },
     {
       "id": "2105932302",
-      "rank": 16,
+      "rank": 18,
       "score": 75,
       "address": "815 S Catalina Ave #A",
       "city": "Redondo Beach",
@@ -1289,7 +1444,7 @@
     },
     {
       "id": "466765735",
-      "rank": 17,
+      "rank": 19,
       "score": 74,
       "address": "1714 Camino De La Costa Unit 03",
       "city": "Redondo Beach",
@@ -1366,7 +1521,7 @@
     },
     {
       "id": "2118591200",
-      "rank": 18,
+      "rank": 20,
       "score": 69,
       "address": "128 Palos Verdes Blvd Apt 2",
       "city": "Redondo Beach",
@@ -1828,6 +1983,83 @@
       "source": "zillow",
       "description_source_url": "https://www.zillow.com/homedetails/222-Loma-Vista-St-APT-C-El-Segundo-CA-90245/443612441_zpid/",
       "type_note": "Description says it is an upstairs unit in a 4-unit building."
+    },
+    {
+      "id": "2076869432",
+      "rank": null,
+      "score": 83,
+      "address": "524 Avenue G APT 18",
+      "city": "Redondo Beach",
+      "lat": 33.817482,
+      "lng": -118.37783,
+      "rent_usd": 2700,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/524-Avenue-G-APT-18-Redondo-Beach-CA-90277/2076869432_zpid/",
+      "walk_min_to_beach": 19,
+      "drive_min_to_spacex": 18,
+      "cats_ok": true,
+      "parking": "Attached garage per Zillow facts (number of spaces not stated)",
+      "garage": true,
+      "yard": "Patio per Zillow facts (not mentioned in description)",
+      "notes": "First seen 2026-12-01, but Zillow price history shows it first listed 2026-09-23 at $2,800 (cut to $2,700 on 2026-10-27), so it is stale. Large upper 2 bed / 2 bath unit, freshly painted with new carpet, close to the beach and shopping. Zillow lists cats and an attached garage (spaces not stated). Shared laundry. 700+ credit required. Available Dec 12, 2026. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Large 2 bedroom 2 bath/ freshly painted/ new carpet and fixtures throughout /walk-in closet in master bedroom/ Upper unit/ Close to beach & Shopping/ 700+ credit score required/ $2700 mo/ Call or text Dallas\n\nOwner to pay water, Trash, Landscaping",
+      "description_notes": "Parking: not mentioned in the description; Zillow facts say attached garage (spaces and motorcycle room not stated). Pets: not mentioned in the description; Zillow facts list Cats. Yard/patio: not mentioned (facts list a patio). Laundry shared. Owner pays water, trash and landscaping. 700+ credit score required. Available Dec 12, 2026.",
+      "status": "stale",
+      "first_seen": "2026-12-01",
+      "days_on_market": 69,
+      "listed_date": "2026-09-23",
+      "recency_boost": 0,
+      "walk_km_to_beach": 1.4,
+      "drive_km_to_spacex": 15.82,
+      "drive_min_to_spacex_rush": 25,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 20,
+        "beach_walk": 5,
+        "drive_rush": 3,
+        "home_type": 0,
+        "size": 0,
+        "cats": 5,
+        "parking": 0,
+        "unvetted": 0,
+        "freshness": 0
+      },
+      "nearest_beach_access": "Esplanade beach access (Knob Hill area)",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "2076869432",
+      "photos": [
+        {
+          "src": "/media/housing/2076869432/1.webp",
+          "thumb": "/media/housing/2076869432/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/86a376e1bc223948b4d9839ca419ec6e-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2076869432/2.webp",
+          "thumb": "/media/housing/2076869432/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/9db873bd41085c3d89183732c6388f24-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2076869432/3.webp",
+          "thumb": "/media/housing/2076869432/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/d3b98018597a3cc84b82354a9dca623b-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/86a376e1bc223948b4d9839ca419ec6e-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/86a376e1bc223948b4d9839ca419ec6e-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/9db873bd41085c3d89183732c6388f24-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/d3b98018597a3cc84b82354a9dca623b-p_e.jpg"
+      ]
     },
     {
       "id": "21320766",
