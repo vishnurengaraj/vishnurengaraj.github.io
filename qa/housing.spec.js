@@ -71,7 +71,7 @@ for (const vp of VIEWPORTS) {
         await page.locator(".head-toggle").click();
         await expect(page.locator(".head-toggle")).toHaveAttribute("aria-expanded", "true");
       }
-      await expect(page.locator(".criteria").first()).toContainText("2 bed / 2 bath");
+      await expect(page.locator(".criteria").first()).toContainText("2 bed / 1.5 bath");
       await expect(page.locator(".criteria").first()).toContainText("$4,500/month");
       await expect(page.locator(".sub")).toContainText("Updated");
       await expect(page.locator(".housing .home")).toHaveAttribute("href", "/");
