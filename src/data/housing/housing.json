@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:28:21-08:00",
+  "updated_at": "2026-12-02T21:33-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -1461,8 +1461,86 @@
       ]
     },
     {
-      "id": "343043687",
+      "id": "466701993",
       "rank": 19,
+      "score": 81,
+      "address": "1821 Pacific Coast Hwy #19A (Peppertree Apartments)",
+      "city": "Hermosa Beach",
+      "lat": 33.867929,
+      "lng": -118.395865,
+      "rent_usd": 3495,
+      "beds": 2,
+      "baths": 1.5,
+      "sqft": 900,
+      "type": "APARTMENT BUILDING",
+      "url": "https://www.zillow.com/apartments/hermosa-beach-ca/peppertree-apartments/5XjMfd/",
+      "walk_min_to_beach": 15,
+      "drive_min_to_spacex": 14,
+      "cats_ok": true,
+      "parking": "Covered parking (spaces per unit not stated)",
+      "garage": false,
+      "yard": "Patio/balcony; building has a garden, pool and hot tub",
+      "notes": "Unit 19A at Peppertree Apartments is a 2 bed / 1.5 bath, 900 sq ft apartment at 1821 Pacific Coast Hwy in Hermosa for $3,495. Indoor cats are allowed (limit 2; no dogs). Covered parking is listed, but the number of spaces per unit is not stated; ask about a second car and the motorcycle. There is a patio/balcony, plus a pool, hot tub and garden. Shared laundry. Gas is included; the tenant pays electric, water and trash. Available December 26, 2026, a little before the January–February window, so ask about holding it. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "The Peppertree Apartments, Is one the most sought after communities in Hermosa Beach. Nestled in Hermosa Valley. Only a short walk to the Beach and everything Hermosa Beach has to offer. All units have been updated and nicely equipped with Granite /Quartz counter tops, Custom Maple cabinets, Beauty Lighted Vanity Mirrors, Tiled, Carpet and Plank flooring, while keeping the charm of the Bavarian architecture. Large heated pool with sun deck and Jacuzzi. \nThe Peppertree Apartments is California Coast living at it's finest.",
+      "description_notes": "Parking: covered parking, but spaces per unit are not stated, and motorcycle parking is not mentioned. Pets: indoor cats allowed (limit 2); no dogs. Patio/balcony. Shared laundry. Gas included in rent; tenant pays electric, water and trash. One-year lease. Available December 26, 2026. 900 sq ft.",
+      "status": "new",
+      "first_seen": "2026-12-02",
+      "days_on_market": null,
+      "listed_date": null,
+      "recency_boost": 0,
+      "walk_km_to_beach": 1.09,
+      "drive_km_to_spacex": 12.39,
+      "drive_min_to_spacex_rush": 20,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 18.35,
+        "beach_walk": 10,
+        "drive_rush": 10,
+        "home_type": 0,
+        "size": 0,
+        "baths": -12,
+        "cats": 5,
+        "parking": 0,
+        "unvetted": 0,
+        "freshness": 0
+      },
+      "nearest_beach_access": "Hermosa Beach 28th St / The Strand",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "466701993",
+      "photos": [
+        {
+          "src": "/media/housing/466701993/1.webp",
+          "thumb": "/media/housing/466701993/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/8461a4a0893c7965e27cbe7416d972de-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/466701993/2.webp",
+          "thumb": "/media/housing/466701993/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/9747ee87df94fe28ba770855906a2269-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/466701993/3.webp",
+          "thumb": "/media/housing/466701993/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/10bb7a2c69303712a16350aee2865cf4-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/8461a4a0893c7965e27cbe7416d972de-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/8461a4a0893c7965e27cbe7416d972de-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/9747ee87df94fe28ba770855906a2269-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/10bb7a2c69303712a16350aee2865cf4-p_e.jpg"
+      ]
+    },
+    {
+      "id": "343043687",
+      "rank": 20,
       "score": 79,
       "address": "524 N Juanita Ave APT 7",
       "city": "Redondo Beach",
@@ -1540,7 +1618,7 @@
     },
     {
       "id": "2105932302",
-      "rank": 20,
+      "rank": 21,
       "score": 75,
       "address": "815 S Catalina Ave #A",
       "city": "Redondo Beach",
@@ -1618,7 +1696,7 @@
     },
     {
       "id": "466765735",
-      "rank": 21,
+      "rank": 22,
       "score": 74,
       "address": "1714 Camino De La Costa Unit 03",
       "city": "Redondo Beach",
@@ -1696,7 +1774,7 @@
     },
     {
       "id": "2118591200",
-      "rank": 22,
+      "rank": 23,
       "score": 69,
       "address": "128 Palos Verdes Blvd Apt 2",
       "city": "Redondo Beach",
