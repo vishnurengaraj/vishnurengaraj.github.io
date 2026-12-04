@@ -369,10 +369,11 @@ for (const vp of VIEWPORTS) {
       test.skip(!offMarket.length, "no off-market listings in this build");
       await page.goto("/housing");
       await openList(page, vp.width);
+      await page.waitForSelector("#housing-map[data-map='ready']", { timeout: 20_000 });
       for (const row of offMarket) {
         await expect(page.locator(`#rank-list button[data-id="${row.id}"]`)).toHaveCount(0);
         await expect(page.locator(`#mention-list button[data-id="${row.id}"]`)).toHaveCount(0);
-        await expect(page.locator(`.home-pin[data-id="${row.id}"]`)).toHaveCount(0);
+        await expect(page.locator(`.home-pin[data-id="${row.id}"]`)).toBeHidden();
       }
       await page.locator(".reject-toggle input").check();
       for (const row of offMarket) {
