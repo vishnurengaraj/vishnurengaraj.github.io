@@ -10,13 +10,17 @@
  *   --strava  /workspace/strava/activities_raw.json
  *   --master  /workspace/ha-health-dashboard/exercise_master.json (the /runs Garmin pairing list;
  *             adds Garmin-only runs that Strava does not have)
- *   --daily   /workspace/garmin/daily-log.csv  readiness, HRV, sleep (no other columns are read)
+ *   --daily   /workspace/garmin/daily-log.csv  readiness, HRV, sleep, resting HR
+ *   --api     /workspace/garmin/api            YYYY-MM-DD.summary.json daily_row, for
+ *             mornings the daily log does not already have. Does not read latest.json.
  *   --gpx     course GPX (default: course.json "gpx")
  *
- * Actuals are only ever copied from those files. Nothing is estimated or filled in.
+ * Actuals and mornings are only ever copied from those files. Nothing is estimated
+ * or filled in for days with no source row. A morning may omit readiness when the
+ * source left it null; sleep, HRV, and resting HR are still kept when present.
  * The as-of date defaults to today in America/Los_Angeles.
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseCsv } from "../travel/csv.mjs";
@@ -39,6 +43,7 @@ const course = readJson(flag("course", path.join(ROOT, "src/data/training/course
 const stravaPath = flag("strava", "/workspace/strava/activities_raw.json");
 const masterPath = flag("master", "/workspace/ha-health-dashboard/exercise_master.json");
 const dailyPath = flag("daily", "/workspace/garmin/daily-log.csv");
+const apiDir = flag("api", "/workspace/garmin/api");
 const gpxPath = flag("gpx", course.gpx);
 const outPath = flag("out", path.join(ROOT, "src/data/training/training.json"));
 
@@ -106,7 +111,24 @@ for (const a of masterRows) {
 }
 for (const list of Object.values(actuals)) list.sort((x, y) => x.id.localeCompare(y.id));
 
-/* ---- readiness, HRV, sleep ---- */
+/* ---- readiness, HRV, sleep, resting HR ---- */
+function morningFrom(get) {
+  const score = num(get("training_readiness_score"));
+  const hrv = num(get("hrv_7d_avg_ms"));
+  const sleep = num(get("sleep_score"));
+  const rhr = num(get("resting_hr_bpm"));
+  if (score == null && hrv == null && sleep == null && rhr == null) return null;
+  return {
+    score,
+    level: get("training_readiness_level") || "",
+    hrv,
+    hrvStatus: get("hrv_status") || "",
+    sleep,
+    sleepMin: num(get("sleep_duration_min")),
+    rhr,
+  };
+}
+
 const rows = parseCsv(readFileSync(dailyPath, "utf8")).filter((r) => r.length > 1);
 const head = rows[0];
 const col = (name) => {
@@ -114,29 +136,43 @@ const col = (name) => {
   if (i < 0) throw new Error(`${dailyPath} has no ${name} column`);
   return i;
 };
-const C = {
+const dailyCols = {
   date: col("date"),
-  score: col("training_readiness_score"),
-  level: col("training_readiness_level"),
-  hrv: col("hrv_7d_avg_ms"),
-  hrvStatus: col("hrv_status"),
-  sleep: col("sleep_score"),
-  sleepMin: col("sleep_duration_min"),
+  "training_readiness_score": col("training_readiness_score"),
+  "training_readiness_level": col("training_readiness_level"),
+  "hrv_7d_avg_ms": col("hrv_7d_avg_ms"),
+  hrv_status: col("hrv_status"),
+  sleep_score: col("sleep_score"),
+  sleep_duration_min: col("sleep_duration_min"),
+  resting_hr_bpm: col("resting_hr_bpm"),
 };
 const ready = {};
 for (const r of rows.slice(1)) {
-  const date = r[C.date];
+  const date = r[dailyCols.date];
   if (!inWindow(date)) continue;
-  const score = num(r[C.score]);
-  if (score == null) continue;
-  ready[date] = {
-    score,
-    level: r[C.level] || "",
-    hrv: num(r[C.hrv]),
-    hrvStatus: r[C.hrvStatus] || "",
-    sleep: num(r[C.sleep]),
-    sleepMin: num(r[C.sleepMin]),
-  };
+  const morning = morningFrom((key) => r[dailyCols[key]]);
+  if (morning) ready[date] = morning;
+}
+try {
+  for (const name of readdirSync(apiDir)) {
+    const match = /^(\d{4}-\d{2}-\d{2})\.summary\.json$/.exec(name);
+    if (!match) continue;
+    const date = match[1];
+    if (!inWindow(date) || ready[date]) continue;
+    let summary;
+    try {
+      summary = readJson(path.join(apiDir, name));
+    } catch (err) {
+      console.warn(`skip ${path.join(apiDir, name)}: ${err.message}`);
+      continue;
+    }
+    const row = summary.daily_row;
+    if (!row || (row.date && row.date !== date)) continue;
+    const morning = morningFrom((key) => row[key]);
+    if (morning) ready[date] = morning;
+  }
+} catch (err) {
+  console.warn(`skip ${apiDir}: ${err.message}`);
 }
 
 /* ---- course profile ---- */
@@ -196,5 +232,5 @@ const out = {
 writeFileSync(outPath, `${JSON.stringify(out)}\n`);
 const nAct = Object.values(actuals).flat().length;
 console.log(
-  `training.json: as of ${asOf}, ${nAct} activities on ${Object.keys(actuals).length} days, ${Object.keys(ready).length} readiness mornings, profile ${profile.length} points (GPX ${gpxMi.toFixed(2)} mi)`,
+  `training.json: as of ${asOf}, ${nAct} activities on ${Object.keys(actuals).length} days, ${Object.keys(ready).length} mornings (${Object.values(ready).filter((r) => r.score == null).length} without readiness), profile ${profile.length} points (GPX ${gpxMi.toFixed(2)} mi)`,
 );

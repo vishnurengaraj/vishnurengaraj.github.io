@@ -19,9 +19,10 @@ The page reads only `src/data/training/training.json`, which `scripts/training/b
 | `/workspace/wtc50k/wtc50k-course-plotaroute-2721862.gpx` | The elevation profile, sampled every 0.1 mi with the GPX distance (29.44 mi) scaled to the official 31.4. |
 | `/workspace/strava/activities_raw.json` | Logged activities: date, type, title, distance, elevation gain, moving time, average HR, Strava link. |
 | `/workspace/ha-health-dashboard/exercise_master.json` | The Garmin pairing list /runs already uses. Adds Garmin-recorded runs that Strava does not have. Rows that match a Strava id are skipped. |
-| `/workspace/garmin/daily-log.csv` | Readiness score and level, 7-day HRV and status, sleep score and duration. No other column is read. |
+| `/workspace/garmin/daily-log.csv` | Readiness score and level, 7-day HRV and status, sleep score and duration, and resting HR. The daily log wins when a date is already present. |
+| `/workspace/garmin/api/YYYY-MM-DD.summary.json` | `daily_row` for mornings the daily log does not already have (sleep, HRV, resting HR, and readiness when the API sent them). Days without a file are left blank. `latest.json` is not read. |
 
-Only activities from the plan start through the build date are included. Nothing is estimated: a day with no source row has no actual. There is no weight or body-composition data on the page.
+Only activities and mornings from the plan start through the build date are included. Nothing is estimated: a day with no source row has no actual or morning check-in. Readiness, training status, and load are left unavailable when the source has no value; they are never filled in. There is no weight or body-composition data on the page.
 
 ### Counting rules (`src/training/progress.js`)
 

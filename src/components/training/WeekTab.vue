@@ -187,8 +187,13 @@ function stripKey(e) {
           <template v-if="readiness.length">
             <div v-for="{ d, r } in readiness" :key="d.date" class="rdy-row">
               <span>{{ fmtDate(d.date).slice(0, 3) }} {{ +d.date.slice(8) }}</span>
-              <span class="bar" role="img" :aria-label="`Readiness ${r.score} of 100`"><i :style="{ width: `${r.score}%` }"></i></span>
-              <span class="num">{{ r.score }}</span>
+              <span
+                class="bar"
+                :class="{ empty: r.score == null }"
+                role="img"
+                :aria-label="r.score != null ? `Readiness ${r.score} of 100` : 'Readiness unavailable'"
+              ><i v-if="r.score != null" :style="{ width: `${r.score}%` }"></i></span>
+              <span class="num">{{ r.score != null ? r.score : "—" }}</span>
             </div>
             <p class="muted num">
               <template v-if="readiness.at(-1).r.hrv">HRV 7-day {{ readiness.at(-1).r.hrv }} ms, {{ readiness.at(-1).r.hrvStatus.toLowerCase() }}. </template>A low morning moves the key session. It doesn’t cancel the week.
@@ -227,7 +232,12 @@ function stripKey(e) {
           <span v-if="moved" class="mv">from {{ WD[from] }}</span>
         </div>
         <p v-if="c.restText" class="restx">{{ c.restText }}</p>
-        <span v-if="c.r" class="rmini num">Readiness {{ c.r.score }}<template v-if="c.r.sleep"> · sleep {{ c.r.sleep }}</template></span>
+        <span v-if="c.r" class="rmini num">
+          <template v-if="c.r.score != null">Readiness {{ c.r.score }}</template>
+          <template v-else>Readiness unavailable</template>
+          <template v-if="c.r.sleep"> · sleep {{ c.r.sleep }}</template>
+          <template v-if="c.r.rhr"> · RHR {{ c.r.rhr }}</template>
+        </span>
       </article>
     </div>
 

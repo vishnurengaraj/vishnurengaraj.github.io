@@ -26,6 +26,7 @@ export function sleepText(min) {
 }
 
 export function readinessShade(score) {
+  if (score == null) return "transparent";
   return score >= 75 ? "#2d1d7a" : score >= 50 ? "#8b7fc4" : "#d6cfee";
 }
 

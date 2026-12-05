@@ -60,7 +60,8 @@ function shortChip(d) {
   return d.mi ? d.miText.replace("–", "-") : "·";
 }
 function dayLabel(x) {
-  return `${fmtDate(x.d.date)}: ${roleWord(x.d.role)}, ${m.chipText(x.d)}${x.ac.mi ? `, logged ${fmt1(x.ac.mi)} mi` : ""}${x.r ? `, readiness ${x.r.score}` : ""}`;
+  const readyBit = !x.r ? "" : x.r.score != null ? `, readiness ${x.r.score}` : ", readiness unavailable";
+  return `${fmtDate(x.d.date)}: ${roleWord(x.d.role)}, ${m.chipText(x.d)}${x.ac.mi ? `, logged ${fmt1(x.ac.mi)} mi` : ""}${readyBit}`;
 }
 
 const isDesk = () => window.matchMedia("(min-width: 900px)").matches;
@@ -188,7 +189,7 @@ const sheetTitle = computed(() => (selD.value ? fmtDate(selD.value) : `Week ${se
                 <span class="chip" :class="chipClass(x.d)"><span class="long">{{ m.chipText(x.d) }}</span><span class="short">{{ shortChip(x.d) }}</span></span>
                 <span v-if="x.ac.list.length" class="chip done num">{{ fmt1(x.ac.mi) }}<span class="long"> mi</span></span>
                 <template v-if="x.r">
-                  <span class="rd num">R {{ x.r.score }}</span>
+                  <span class="rd num">{{ x.r.score != null ? `R ${x.r.score}` : "R —" }}</span>
                   <span class="rdbar" :style="{ background: readinessShade(x.r.score) }"></span>
                 </template>
               </button>
