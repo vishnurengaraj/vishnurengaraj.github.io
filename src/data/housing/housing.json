@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:10-08:00",
+  "updated_at": "2026-12-05T22:48-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -509,8 +509,86 @@
       ]
     },
     {
-      "id": "616-esplanade-elements-616-redondo-beach",
+      "id": "20410417",
       "rank": 7,
+      "score": 94,
+      "address": "1226 6th St",
+      "city": "Hermosa Beach",
+      "lat": 33.859966,
+      "lng": -118.38609,
+      "rent_usd": 6450,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1211,
+      "type": "SINGLE_FAMILY",
+      "url": "https://www.zillow.com/homedetails/1226-6th-St-Hermosa-Beach-CA-90254/20410417_zpid/",
+      "walk_min_to_beach": 20,
+      "drive_min_to_spacex": 14,
+      "cats_ok": true,
+      "parking": "Detached 2-car garage (per description; Zillow facts say attached garage, off street)",
+      "garage": true,
+      "yard": "Large deck off the living room/kitchen, plus a deck over the garage (Zillow facts: Patio)",
+      "notes": "Newly listed for rent 2026-12-05 at $6,450, about $1,950 over budget (it rented for $5,950-6,500 in Dec 2024-Jan 2025). Standalone 3 bed / 2 bath house, 1,211 sq ft, in east Hermosa Beach. Detached 2-car garage with a deck over it; ask whether the motorcycle fits too. Zillow facts allow cats and dogs. Large deck off the living room/kitchen, good for a catio. In-unit washer/dryer, fridge included, gardener included; tenant pays all utilities. Still occupied: available late December to early January (Zillow says Dec 21, 2026), with showings after the current tenants move out in early January. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "3 bedrooms, 2 full bathrooms, with large deck off living room/kitchen area that is perfect for entertaining. W/D, Fridge included. A few short blocks to the beach, piers, restaurants, shopping and a short drive to freeways and airport. Detached 2 car garage with overhead deck. Renter Criteria: Income, Background, and Credit Check required. AVAILABLE LATE DECEMBER TO EARLY JANUARY. Accepting applications now --will schedule showings after tenants move out in early January. Do not disturb current tenants -- the home is still occupied.\n\nlease required. Gardener included. Tenants pays all utilities",
+      "description_notes": "Parking: \"Detached 2 car garage with overhead deck\"; Zillow facts say Attached Garage, Off Street (conflict on attached vs detached); motorcycle not mentioned. Pets: not mentioned in the text; facts list Cats, Dogs, Small Dogs. Large deck off living room/kitchen. W/D in unit, fridge included. Lease required; gardener included; tenant pays all utilities. Available late Dec to early Jan (facts: Dec 21, 2026); showings after tenants leave in early January.",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "days_on_market": 0,
+      "listed_date": "2026-12-05",
+      "recency_boost": 16,
+      "walk_km_to_beach": 1.52,
+      "drive_km_to_spacex": 12.27,
+      "drive_min_to_spacex_rush": 20,
+      "score_breakdown": {
+        "base": 50,
+        "rent": -10,
+        "beach_walk": 5,
+        "drive_rush": 10,
+        "home_type": 10,
+        "size": 3,
+        "baths": 0,
+        "cats": 5,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Hermosa Beach 8th St / The Strand",
+      "honorable_mention": true,
+      "honorable_mention_reason": "A standalone east Hermosa house with a 2-car garage, a large deck and cats allowed, but $6,450 is about $1,950 over budget.",
+      "zpid": "20410417",
+      "photos": [
+        {
+          "src": "/media/housing/20410417/1.webp",
+          "thumb": "/media/housing/20410417/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/5a7e1ee7601ed3b2376c9141427b7b8e-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20410417/2.webp",
+          "thumb": "/media/housing/20410417/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/d05a825c40a67de833cabb04074cdb18-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20410417/3.webp",
+          "thumb": "/media/housing/20410417/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/cb78d477161396cebf8265cbcbb68255-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/5a7e1ee7601ed3b2376c9141427b7b8e-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/5a7e1ee7601ed3b2376c9141427b7b8e-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/d05a825c40a67de833cabb04074cdb18-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/cb78d477161396cebf8265cbcbb68255-p_e.jpg"
+      ]
+    },
+    {
+      "id": "616-esplanade-elements-616-redondo-beach",
+      "rank": 8,
       "score": 90,
       "address": "616 Esplanade (Elements 616)",
       "city": "Redondo Beach",
@@ -588,7 +666,7 @@
     },
     {
       "id": "2109481287",
-      "rank": 8,
+      "rank": 9,
       "score": 89,
       "address": "215 Avenue I Unit 204",
       "city": "Redondo Beach",
@@ -666,7 +744,7 @@
     },
     {
       "id": "2089514899",
-      "rank": 9,
+      "rank": 10,
       "score": 88,
       "address": "200 Virginia St APT 2",
       "city": "El Segundo",
@@ -745,7 +823,7 @@
     },
     {
       "id": "20425829",
-      "rank": 10,
+      "rank": 11,
       "score": 88,
       "address": "1707 Pacific Coast Hwy Unit 215",
       "city": "Hermosa Beach",
@@ -824,7 +902,7 @@
     },
     {
       "id": "21322936",
-      "rank": 11,
+      "rank": 12,
       "score": 87,
       "address": "709 Avenue D",
       "city": "Redondo Beach",
@@ -903,7 +981,7 @@
     },
     {
       "id": "2057621433",
-      "rank": 12,
+      "rank": 13,
       "score": 87,
       "address": "1003 11th St APT 1",
       "city": "Manhattan Beach",
@@ -982,7 +1060,7 @@
     },
     {
       "id": "2061673942",
-      "rank": 13,
+      "rank": 14,
       "score": 84,
       "address": "525 S Catalina Ave",
       "city": "Redondo Beach",
@@ -1060,7 +1138,7 @@
     },
     {
       "id": "72107347",
-      "rank": 14,
+      "rank": 15,
       "score": 84,
       "address": "320 Concord St #B",
       "city": "El Segundo",
@@ -1138,7 +1216,7 @@
     },
     {
       "id": "300-the-village-dr-ocean-club-redondo-beach",
-      "rank": 15,
+      "rank": 16,
       "score": 83,
       "address": "300 The Village Dr (Ocean Club)",
       "city": "Redondo Beach",
@@ -1216,7 +1294,7 @@
     },
     {
       "id": "466701993",
-      "rank": 16,
+      "rank": 17,
       "score": 81,
       "address": "1821 Pacific Coast Hwy #19A (Peppertree Apartments)",
       "city": "Hermosa Beach",
@@ -1294,7 +1372,7 @@
     },
     {
       "id": "21321539",
-      "rank": 17,
+      "rank": 18,
       "score": 80,
       "address": "428 Esplanade APT 103",
       "city": "Redondo Beach",
@@ -1373,7 +1451,7 @@
     },
     {
       "id": "2105932302",
-      "rank": 18,
+      "rank": 19,
       "score": 75,
       "address": "815 S Catalina Ave #A",
       "city": "Redondo Beach",
@@ -1451,7 +1529,7 @@
     },
     {
       "id": "343043687",
-      "rank": 19,
+      "rank": 20,
       "score": 75,
       "address": "524 N Juanita Ave APT 7",
       "city": "Redondo Beach",
@@ -1525,6 +1603,84 @@
         "https://photos.zillowstatic.com/fp/923c2cc50576d4a9369177e9ad7cfb39-p_e.jpg",
         "https://photos.zillowstatic.com/fp/a54bd6394bbca14c97f2837916026fba-p_e.jpg",
         "https://photos.zillowstatic.com/fp/f7b82dd64d525d370677904f2f8178ef-p_e.jpg"
+      ]
+    },
+    {
+      "id": "21325941",
+      "rank": 21,
+      "score": 49,
+      "address": "388 Paseo De Gracia",
+      "city": "Redondo Beach",
+      "lat": 33.815365,
+      "lng": -118.37578,
+      "rent_usd": 6500,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1415,
+      "type": "SINGLE_FAMILY",
+      "url": "https://www.zillow.com/homedetails/388-Paseo-De-Gracia-Redondo-Beach-CA-90277/21325941_zpid/",
+      "walk_min_to_beach": 24,
+      "drive_min_to_spacex": 18,
+      "cats_ok": true,
+      "parking": "5 spaces per Zillow facts (enough for 2 cars + motorcycle): attached garage plus open driveway",
+      "garage": true,
+      "yard": "Outdoor patio with sunset views (per description)",
+      "notes": "Relisted 2026-12-05 at $6,500 (on Zillow Aug-Oct 2026 at $6,750, then $6,500), about $2,000 over budget, though rent includes utilities. Furnished 3 bed / 2 bath, 1,415 sq ft house in the Lower Hollywood Riviera (south Redondo), about a mile from the beach (routed walk about 24 minutes, a bit over the 20-minute limit). Offered short term (one-month minimum) or long term. Zillow facts list 5 parking spaces (attached garage plus open driveway), so 2 cars and a motorcycle should fit. Cats and small dogs allowed. Outdoor patio with sunset views for a catio. No laundry listed. Available Jan 2, 2027. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. Not marked as an honorable mention: it misses on budget and also on beach walk and commute (each a bit over 20 minutes).",
+      "description": "Great short term furnished house (one month minimum) or long term for rent in the Lower Hollywood Riviera. Rent includes utilities. Relax with the whole family in the highly desired Hollywood Riviera. Take a short one mile walk to some of the best beaches in Los Angeles. Enjoy our spacious 3 bed/2 bath home with stunning sunsets from the beautiful outdoor patio and a delightful ocean breeze throughout the space. Great for the whole family--private, peaceful, and perfectly located. Beach living at its finest.",
+      "description_notes": "Parking: not in the text; Zillow facts list 5 attached garage spaces (attached garage, driveway, open), so room for the motorcycle is likely. Pets: not in the text; facts list Cats, Small Dogs. \"Beautiful outdoor patio\". Laundry: facts say None. Furnished; short term (1-month minimum) or long term; rent includes utilities. Available Jan 2, 2027.",
+      "status": "new",
+      "first_seen": "2026-12-05",
+      "days_on_market": 0,
+      "listed_date": "2026-12-05",
+      "recency_boost": 16,
+      "walk_km_to_beach": 1.81,
+      "drive_km_to_spacex": 16.02,
+      "drive_min_to_spacex_rush": 26,
+      "score_breakdown": {
+        "base": 50,
+        "rent": -10,
+        "beach_walk": -25,
+        "drive_rush": -5,
+        "home_type": 10,
+        "size": 3,
+        "baths": 0,
+        "cats": 5,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Esplanade beach access (Knob Hill area)",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "21325941",
+      "photos": [
+        {
+          "src": "/media/housing/21325941/1.webp",
+          "thumb": "/media/housing/21325941/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/8c93be825cbc5c78dac5e7c81d154813-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/21325941/2.webp",
+          "thumb": "/media/housing/21325941/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/7873067929b7c971e05410bb9e51406c-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/21325941/3.webp",
+          "thumb": "/media/housing/21325941/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/333617e7ed9969e782006856fb79498b-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/8c93be825cbc5c78dac5e7c81d154813-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/8c93be825cbc5c78dac5e7c81d154813-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/7873067929b7c971e05410bb9e51406c-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/333617e7ed9969e782006856fb79498b-p_e.jpg"
       ]
     },
     {
@@ -2005,7 +2161,7 @@
       "city": "El Segundo",
       "lat": 33.917427,
       "lng": -118.42031,
-      "rent_usd": 3100,
+      "rent_usd": 3050,
       "beds": 2,
       "baths": 2,
       "sqft": 1050,
@@ -2017,9 +2173,9 @@
       "parking": "Private attached garage (size not stated)",
       "garage": true,
       "yard": "Private balcony",
-      "notes": "Available now. Cats only, per earlier vetting (the current description does not restate the pet policy). Private attached garage included, but the size is not stated; confirm room for 2 cars + motorcycle. Private balcony (the previous yard value said patio). Shared on-site laundry. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
-      "description": "2BR/2BA in El Segundo | Garage Included\n\n$3,100/ month \n+ $55 per person/ month for water +\n$55 per month for trash\n | 2 Bedrooms | 2 Bathrooms | Approx. 1,050 Sq. Ft. | Private Garage | New stainless steel appliances \nWelcome home to El Segundo!\n\nCome see this bright and spacious 2-bedroom, 2-bathroom apartment located in a quiet residential neighborhood in El Segundo.\n\nRecently refreshed 1,050 sq. ft. apartment offers a comfortable layout with plenty of natural light and room to make the space your own.\n\nOne of the biggest perks? A private garage is included with the apartment at no additional monthly charge.\n\nEnjoy the El Segundo lifestyle\n\nLocated just steps from Candy Cane Park and close to the heart of El Segundo, you'll have easy access to local restaurants, coffee shops, shopping, parks and the beach while still enjoying a quieter residential setting.\n\nThe location also provides convenient access to the 105 freeway and surrounding South Bay communities, making commuting around the Los Angeles area easier.\n\nApartment Highlights\n\n2 bedrooms\n2 full bathrooms\nApproximately 1,050 sq. ft.\nFreshly painted\nBrand-new vinyl flooring\nNew stainless steel appliances\nBright, naturally lit living spaces\nPrivate garage included Garage\nShared on-site washer & dryer\nPrivate balcony\nFireplace (non-wood burning)\nQuiet residential neighborhood\nClose to parks, downtown El Segundo and the beach\nConvenient freeway access\n\nThis is a non-smoking unit. Tenant pays for electricity, gas, Internet.\nA water surcharge of $ 55 per person, per month is added to monthly rent.\nA $55 flat rate monthly is also implemented for refuse disposal costs.\n\nApplications will not be received through Zillow. A third-party application is used to screen tenants.",
-      "description_notes": "A private attached garage is included, but the size is not stated, so it is unclear whether two cars and a motorcycle would fit. The description does not repeat the pet policy; there is a private balcony (this conflicts with the previous yard value of patio), and laundry is shared on-site. Available now; tenant pays electric, gas, and internet, plus water and trash surcharges.",
+      "notes": "Available now. Cats only, per earlier vetting (the current description does not restate the pet policy). Private attached garage included, but the size is not stated; confirm room for 2 cars + motorcycle. Private balcony (the previous yard value said patio). Shared on-site laundry. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. 2026-12-05: Zillow search card now shows $3,050 (down from $3,100); description re-read: same text apart from the new price and a new \"$300 pet deposit\" line; still stale, so it stays unranked.",
+      "description": "2BR/2BA in El Segundo | Garage Included\n\n$3,050 per month \n+ $55 per person/ month for water +\n$55 per month for trash | $300 pet deposit \n | 2 Bedrooms | 2 Bathrooms | 1,050 Sq. Ft. | Private Garage | New stainless steel appliances \nWelcome home to El Segundo!\n\nCome see this bright and spacious 2-bedroom, 2-bathroom apartment located in a quiet residential neighborhood in El Segundo.\n\nRecently refreshed 1,050 sq. ft. apartment offers a comfortable layout with plenty of natural light and room to make the space your own.\n\nOne of the biggest perks? A private garage is included with the apartment at no additional monthly charge.\n\nEnjoy the El Segundo lifestyle\n\nLocated just steps from Candy Cane Park and close to the heart of El Segundo, you'll have easy access to local restaurants, coffee shops, shopping, parks and the beach while still enjoying a quieter residential setting.\n\nThe location also provides convenient access to the 105 freeway and surrounding South Bay communities, making commuting around the Los Angeles area easier.\n\nApartment Highlights\n\n2 bedrooms\n2 full bathrooms\nApproximately 1,050 sq. ft.\nFreshly painted\nBrand-new vinyl flooring\nNew stainless steel appliances\nBright, naturally lit living spaces\nPrivate garage included Garage\nShared on-site washer & dryer\nPrivate balcony\nFireplace (non-wood burning)\nQuiet residential neighborhood\nClose to parks, downtown El Segundo and the beach\nConvenient freeway access\n\nThis is a non-smoking unit. Tenant pays for electricity, gas, Internet.\nA water surcharge of $ 55 per person, per month is added to monthly rent.\nA $55 flat rate monthly is also implemented for refuse disposal costs.\n\nApplications will not be received through Zillow. A third-party application is used to screen tenants.",
+      "description_notes": "A private attached garage is included, but the size is not stated, so it is unclear whether two cars and a motorcycle would fit. The description now mentions a $300 pet deposit (Zillow facts list Cats, Small Dogs); there is a private balcony (this conflicts with the previous yard value of patio), and laundry is shared on-site. Available now; tenant pays electric, gas, and internet, plus water ($55/person/month) and trash ($55/month) surcharges. Rent now $3,050.",
       "status": "stale",
       "first_seen": "2026-11-21",
       "days_on_market": 19,
@@ -2030,7 +2186,7 @@
       "drive_min_to_spacex_rush": 15,
       "score_breakdown": {
         "base": 50,
-        "rent": 19.67,
+        "rent": 19.83,
         "beach_walk": 5,
         "drive_rush": 10,
         "home_type": 0,
