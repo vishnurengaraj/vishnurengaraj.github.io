@@ -125,8 +125,9 @@ for (const vp of VIEWPORTS) {
       await cal.getByRole("button", { name: "Mar", exact: true }).click();
       await expect(cal.locator(`.day[data-date="${data.race.date}"] .chip.race`)).toBeVisible();
 
-      // Readiness overlay toggles the per-day readiness marks.
-      await cal.getByRole("button", { name: "Nov", exact: true }).click();
+      // Readiness overlay toggles the per-day readiness marks on the as-of month.
+      const asOfMonth = new Date(Date.UTC(y, mo - 1, 1)).toLocaleString("en-US", { month: "short", timeZone: "UTC" });
+      await cal.getByRole("button", { name: asOfMonth, exact: true }).click();
       const withReady = Object.keys(data.ready).filter((d) => d.startsWith(data.asOf.slice(0, 7)));
       await expect(cal.locator(".rd:visible")).toHaveCount(0);
       await cal.getByLabel("Readiness overlay").check();
