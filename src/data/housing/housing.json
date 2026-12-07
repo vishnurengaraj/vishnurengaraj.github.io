@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:16-08:00",
+  "updated_at": "2026-12-06T22:48-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -273,8 +273,86 @@
       ]
     },
     {
-      "id": "308-n-catalina-ave-redondo-beach",
+      "id": "59277309",
       "rank": 4,
+      "score": 97,
+      "address": "520 Esplanade APT D",
+      "city": "Redondo Beach",
+      "lat": 33.834072,
+      "lng": -118.389015,
+      "rent_usd": 6995,
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 1900,
+      "type": "TOWNHOUSE",
+      "url": "https://www.zillow.com/homedetails/520-Esplanade-APT-D-Redondo-Beach-CA-90277/59277309_zpid/",
+      "walk_min_to_beach": 5,
+      "drive_min_to_spacex": 17,
+      "cats_ok": true,
+      "parking": "Attached 2-car side-by-side garage plus one dedicated off-street space (3 spaces, per description)",
+      "garage": true,
+      "yard": "Two covered balconies, no yard",
+      "notes": "Listed for rent 2026-12-06 at $6,995 (it was listed for sale in November at $1.85M, then $1.80M, and for rent at $7,300 in early November), about $2,500 over budget. 3 bed / 2.5 bath, 1,900 sq ft townhome on the Esplanade in South Redondo, steps from the sand, with a peekaboo ocean view. Two side-by-side garage spaces plus one off-street space, so 2 cars and a motorcycle should fit. Cats allowed per Zillow facts; pets considered for an extra monthly fee. In-unit washer/dryer. Available now. Zillow lists 3 baths; the description says 2.5. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Available Now | Spacious Coastal Townhome on Esplanade | 3 Bedrooms | 2.5 Baths | 3 Parking Spaces\n\nExperience the best of South Redondo Beach living in this spacious, beautifully appointed 3-bedroom, 2.5-bath townhome, ideally located on Esplanade, just steps from the sand, surf, and scenic coastal walking paths.\n\nDesigned for comfortable coastal living, this multi-level home features an open-concept upper floor with a generous living area, formal dining space, and a well-equipped kitchen featuring white maple cabinetry, stainless steel appliances, a wine refrigerator, and breakfast bar. Large sliding glass doors open to a covered balcony, creating an inviting indoor-outdoor living space with a peekaboo ocean view from the upper level.\n\nThe bedroom level features high ceilings, three generously sized bedrooms, and two full bathrooms. The spacious primary suite includes a walk-in closet, en-suite bathroom, and access to a large covered balcony shared with an additional bedroom.\n\nAdditional highlights include:\n\n- Three parking spaces: Two side-by-side spaces in the attached garage, plus one dedicated off-street guest parking space\n\n- Two covered balconies for outdoor relaxation\n\n- Two additional storage areas\n\n- Dedicated laundry room with washer and dryer included\n\nTrash and sewer utilities included\n\nPet-friendly, subject to owner approval and applicable restrictions\n\nEnjoy easy access to the beach, Veterans Park, Redondo Beach Pier, and the restaurants, cafes, and boutiques of Riviera Village. Located within the highly regarded Redondo Beach Unified School District.\n\nRental Details:\n\n- Available for immediate occupancy\n\n- Security deposit: One month's rent\n\n- Trash and sewer included; tenant responsible for other utilities\n\n- Pets considered with an additional monthly fee, subject to landlord approval\n\nA wonderful opportunity to enjoy spacious coastal living in one of South Redondo Beach's most desirable locations.\n\nOwner pays for Trash, sewer, and common complex area gardening and maintenance.\n\nDogs allowed based on landlord's discretion. Some breed restrictions may apply.",
+      "description_notes": "Parking: \"Two side-by-side spaces in the attached garage, plus one dedicated off-street guest parking space\". Pets: \"Pet-friendly, subject to owner approval\", extra monthly pet fee; facts list Cats, Small Dogs. Two covered balconies, no yard. Laundry room with W/D. Trash and sewer included. Available now. Baths conflict: Zillow field 3, description 2.5.",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "days_on_market": 0,
+      "listed_date": "2026-12-06",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.34,
+      "drive_km_to_spacex": 14.21,
+      "drive_min_to_spacex_rush": 24,
+      "score_breakdown": {
+        "base": 50,
+        "rent": -10,
+        "beach_walk": 20,
+        "drive_rush": 3,
+        "home_type": 5,
+        "size": 3,
+        "baths": 0,
+        "cats": 5,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Esplanade beach access (Ave A area)",
+      "honorable_mention": true,
+      "honorable_mention_reason": "A 3-bed Esplanade townhome steps from the sand with 3 off-street spaces (2-car garage plus one) and cats considered, but $6,995 is about $2,500 over budget.",
+      "zpid": "59277309",
+      "photos": [
+        {
+          "src": "/media/housing/59277309/1.webp",
+          "thumb": "/media/housing/59277309/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/5007d96e4c4bd871de5bda3ba007583f-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/59277309/2.webp",
+          "thumb": "/media/housing/59277309/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/e1d795bf0faa834f0f04bab6724144b3-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/59277309/3.webp",
+          "thumb": "/media/housing/59277309/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/80083624f14a968cbf70cbbf9520e27c-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/5007d96e4c4bd871de5bda3ba007583f-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/5007d96e4c4bd871de5bda3ba007583f-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/e1d795bf0faa834f0f04bab6724144b3-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/80083624f14a968cbf70cbbf9520e27c-p_e.jpg"
+      ]
+    },
+    {
+      "id": "308-n-catalina-ave-redondo-beach",
+      "rank": 5,
       "score": 97,
       "address": "308 N Catalina Ave",
       "city": "Redondo Beach",
@@ -354,7 +432,7 @@
     },
     {
       "id": "415-herondo-st-the-gallery-at-playa-pacifica-hermosa-beach",
-      "rank": 5,
+      "rank": 6,
       "score": 95,
       "address": "415 Herondo St (The Gallery at Playa Pacifica)",
       "city": "Hermosa Beach",
@@ -432,13 +510,13 @@
     },
     {
       "id": "20410417",
-      "rank": 6,
+      "rank": 7,
       "score": 94,
       "address": "1226 6th St",
       "city": "Hermosa Beach",
       "lat": 33.859966,
       "lng": -118.38609,
-      "rent_usd": 6450,
+      "rent_usd": 5950,
       "beds": 3,
       "baths": 2,
       "sqft": 1211,
@@ -450,7 +528,7 @@
       "parking": "Detached 2-car garage (per description; Zillow facts say attached garage, off street)",
       "garage": true,
       "yard": "Large deck off the living room/kitchen, plus a deck over the garage (Zillow facts: Patio)",
-      "notes": "Newly listed for rent 2026-12-05 at $6,450, about $1,950 over budget (it rented for $5,950-6,500 in Dec 2024-Jan 2025). Standalone 3 bed / 2 bath house, 1,211 sq ft, in east Hermosa Beach. Detached 2-car garage with a deck over it; ask whether the motorcycle fits too. Zillow facts allow cats and dogs. Large deck off the living room/kitchen, good for a catio. In-unit washer/dryer, fridge included, gardener included; tenant pays all utilities. Still occupied: available late December to early January (Zillow says Dec 21, 2026), with showings after the current tenants move out in early January. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "notes": "Newly listed for rent 2026-12-05 at $6,450 and cut to $5,950 on 2026-12-06, about $1,450 over budget (it rented for $5,950-6,500 in Dec 2024-Jan 2025). Standalone 3 bed / 2 bath house, 1,211 sq ft, in east Hermosa Beach. Detached 2-car garage with a deck over it; ask whether the motorcycle fits too. Zillow facts allow cats and dogs. Large deck off the living room/kitchen, good for a catio. In-unit washer/dryer, fridge included, gardener included; tenant pays all utilities. Still occupied: available late December to early January (Zillow says Dec 21, 2026), with showings after the current tenants move out in early January. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
       "description": "3 bedrooms, 2 full bathrooms, with large deck off living room/kitchen area that is perfect for entertaining. W/D, Fridge included. A few short blocks to the beach, piers, restaurants, shopping and a short drive to freeways and airport. Detached 2 car garage with overhead deck. Renter Criteria: Income, Background, and Credit Check required. AVAILABLE LATE DECEMBER TO EARLY JANUARY. Accepting applications now --will schedule showings after tenants move out in early January. Do not disturb current tenants -- the home is still occupied.\n\nlease required. Gardener included. Tenants pays all utilities",
       "description_notes": "Parking: \"Detached 2 car garage with overhead deck\"; Zillow facts say Attached Garage, Off Street (conflict on attached vs detached); motorcycle not mentioned. Pets: not mentioned in the text; facts list Cats, Dogs, Small Dogs. Large deck off living room/kitchen. W/D in unit, fridge included. Lease required; gardener included; tenant pays all utilities. Available late Dec to early Jan (facts: Dec 21, 2026); showings after tenants leave in early January.",
       "status": "new",
@@ -476,7 +554,7 @@
       },
       "nearest_beach_access": "Hermosa Beach 8th St / The Strand",
       "honorable_mention": true,
-      "honorable_mention_reason": "A standalone east Hermosa house with a 2-car garage, a large deck and cats allowed, but $6,450 is about $1,950 over budget.",
+      "honorable_mention_reason": "A standalone east Hermosa house with a 2-car garage, a large deck and cats allowed, but $5,950 (cut from $6,450) is about $1,450 over budget.",
       "zpid": "20410417",
       "photos": [
         {
@@ -510,7 +588,7 @@
     },
     {
       "id": "616-esplanade-elements-616-redondo-beach",
-      "rank": 7,
+      "rank": 8,
       "score": 90,
       "address": "616 Esplanade (Elements 616)",
       "city": "Redondo Beach",
@@ -588,7 +666,7 @@
     },
     {
       "id": "20426381",
-      "rank": 8,
+      "rank": 9,
       "score": 90,
       "address": "1402 Prospect Ave",
       "city": "Hermosa Beach",
@@ -666,7 +744,7 @@
     },
     {
       "id": "2109481287",
-      "rank": 9,
+      "rank": 10,
       "score": 89,
       "address": "215 Avenue I Unit 204",
       "city": "Redondo Beach",
@@ -744,7 +822,7 @@
     },
     {
       "id": "2089514899",
-      "rank": 10,
+      "rank": 11,
       "score": 88,
       "address": "200 Virginia St APT 2",
       "city": "El Segundo",
@@ -823,7 +901,7 @@
     },
     {
       "id": "20425829",
-      "rank": 11,
+      "rank": 12,
       "score": 88,
       "address": "1707 Pacific Coast Hwy Unit 215",
       "city": "Hermosa Beach",
@@ -901,8 +979,86 @@
       ]
     },
     {
+      "id": "21320685",
+      "rank": 13,
+      "score": 87,
+      "address": "503 S Maria Ave",
+      "city": "Redondo Beach",
+      "lat": 33.834793,
+      "lng": -118.376755,
+      "rent_usd": 6500,
+      "beds": 4,
+      "baths": 2.5,
+      "sqft": 2387,
+      "type": "SINGLE_FAMILY",
+      "url": "https://www.zillow.com/homedetails/503-S-Maria-Ave-Redondo-Beach-CA-90277/21320685_zpid/",
+      "walk_min_to_beach": 19,
+      "drive_min_to_spacex": 16,
+      "cats_ok": true,
+      "parking": "Attached 2-car garage (Zillow facts); no driveway or motorcycle space mentioned",
+      "garage": true,
+      "yard": "West-facing private rear patio with a peekaboo ocean view",
+      "notes": "Newly listed for rent 2026-12-06 at $6,500, about $2,000 over budget. Detached 4 bed / 2.5 bath house, 2,387 sq ft, in South Redondo near Riviera Village. Attached 2-car garage; ask about the motorcycle. Cats and small dogs allowed per Zillow facts. West-facing private patio good for a catio. W/D included. Available Dec 10, 2026; deposit $13,000. Zillow lists 3 baths; the description says 2.5. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "This detached single family home in Redondo Beach has 4 bedrooms, 2 1/2 bathrooms and about 2,387 square feet, with a peekaboo ocean view from the west facing private patio and the primary bedroom. With updated carpet and interior paint, it's clean, cheerful, filled with natural light and ready to move in. Cathedral ceilings and vaulted bedroom ceilings make the whole home feel open and airy. The large kitchen opens to a spacious great room that works well for entertaining or everyday living. The floor plan stands apart with a separate living room, which has a fireplace and access to the patio, and an elevated dining room. Upstairs are generously sized bedrooms and bathrooms, plus a dedicated laundry room with the washer and dryer included. Other highlights include direct access to the attached garage and a west facing rear patio for outdoor dining, relaxing and afternoon sun. The home sits in the Redondo Beach Unified School District, just minutes from the beach, the Strand, the Redondo Beach Pier, and the shops and restaurants of Riviera Village.",
+      "description_notes": "Parking: \"direct access to the attached garage\"; facts: 2 attached garage spaces; motorcycle not mentioned. Pets: not in the text; facts list Cats, Small Dogs. West-facing private rear patio. Laundry room with W/D. Available Dec 10, 2026. Baths conflict: Zillow field 3, description 2.5.",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "days_on_market": 0,
+      "listed_date": "2026-12-06",
+      "recency_boost": 16,
+      "walk_km_to_beach": 1.39,
+      "drive_km_to_spacex": 13.73,
+      "drive_min_to_spacex_rush": 22,
+      "score_breakdown": {
+        "base": 50,
+        "rent": -10,
+        "beach_walk": 5,
+        "drive_rush": 3,
+        "home_type": 10,
+        "size": 3,
+        "baths": 0,
+        "cats": 5,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Veterans Park / Esplanade access",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "21320685",
+      "photos": [
+        {
+          "src": "/media/housing/21320685/1.webp",
+          "thumb": "/media/housing/21320685/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/f78ba486af8b2c1da85c8e8d003d567e-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/21320685/2.webp",
+          "thumb": "/media/housing/21320685/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/022f0a9fe46af38c8b5b3115e3ec3066-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/21320685/3.webp",
+          "thumb": "/media/housing/21320685/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/79529b063bbb3cbfc2c3a409110c10d3-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/f78ba486af8b2c1da85c8e8d003d567e-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/f78ba486af8b2c1da85c8e8d003d567e-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/022f0a9fe46af38c8b5b3115e3ec3066-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/79529b063bbb3cbfc2c3a409110c10d3-p_e.jpg"
+      ]
+    },
+    {
       "id": "2057621433",
-      "rank": 12,
+      "rank": 14,
       "score": 87,
       "address": "1003 11th St APT 1",
       "city": "Manhattan Beach",
@@ -981,7 +1137,7 @@
     },
     {
       "id": "2061673942",
-      "rank": 13,
+      "rank": 15,
       "score": 84,
       "address": "525 S Catalina Ave",
       "city": "Redondo Beach",
@@ -1059,7 +1215,7 @@
     },
     {
       "id": "300-the-village-dr-ocean-club-redondo-beach",
-      "rank": 14,
+      "rank": 16,
       "score": 83,
       "address": "300 The Village Dr (Ocean Club)",
       "city": "Redondo Beach",
@@ -1137,7 +1293,7 @@
     },
     {
       "id": "21322936",
-      "rank": 15,
+      "rank": 17,
       "score": 83,
       "address": "709 Avenue D",
       "city": "Redondo Beach",
@@ -1216,7 +1372,7 @@
     },
     {
       "id": "466701993",
-      "rank": 16,
+      "rank": 18,
       "score": 81,
       "address": "1821 Pacific Coast Hwy #19A (Peppertree Apartments)",
       "city": "Hermosa Beach",
@@ -1294,7 +1450,7 @@
     },
     {
       "id": "21321539",
-      "rank": 17,
+      "rank": 19,
       "score": 80,
       "address": "428 Esplanade APT 103",
       "city": "Redondo Beach",
@@ -1373,7 +1529,7 @@
     },
     {
       "id": "72107347",
-      "rank": 18,
+      "rank": 20,
       "score": 80,
       "address": "320 Concord St #B",
       "city": "El Segundo",
@@ -1451,7 +1607,7 @@
     },
     {
       "id": "343043687",
-      "rank": 19,
+      "rank": 21,
       "score": 71,
       "address": "524 N Juanita Ave APT 7",
       "city": "Redondo Beach",
@@ -1528,8 +1684,87 @@
       ]
     },
     {
+      "id": "2086765069",
+      "rank": 22,
+      "score": 67,
+      "address": "1309 Beryl St APT C",
+      "city": "Redondo Beach",
+      "lat": 33.8551,
+      "lng": -118.37953,
+      "rent_usd": 3195,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1000,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/1309-Beryl-St-APT-C-Redondo-Beach-CA-90277/2086765069_zpid/",
+      "walk_min_to_beach": 24,
+      "drive_min_to_spacex": 14,
+      "cats_ok": true,
+      "parking": "One-car private garage only (description)",
+      "garage": true,
+      "yard": "unknown",
+      "notes": "Newly listed for rent 2026-12-06 at $3,195. Remodeled upstairs 2 bed / 2 bath unit in a 4-unit building in North Redondo. Only a one-car private garage, short of the 2 cars plus motorcycle. Pets welcome (Zillow facts: cats, dogs). Shared laundry; owner pays trash, water and gardening. Available now. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Completely remodeled with brand new luxury plank vinyl flooring, kitchen cabinets, granite, stainless sleel appliances, bathrooms, flooring, windows, blinds, lighting, forced air heating, ceiling fans. One car private garage, shared laundry room, 4 unit bldg, upstairs unit, pets welcome\n\nOwner pays trash, water and gardening",
+      "description_notes": "Parking: \"One car private garage\" (facts say attached garage, capacity 0), so not enough for 2 cars plus a motorcycle. Pets: \"pets welcome\"; facts list Cats, Dogs, Small Dogs. Outdoor space not mentioned. Shared laundry room; upstairs unit in a 4-unit building. Owner pays trash, water, gardening.",
+      "status": "new",
+      "first_seen": "2026-12-06",
+      "days_on_market": 0,
+      "listed_date": "2026-12-06",
+      "recency_boost": 16,
+      "walk_km_to_beach": 1.78,
+      "drive_km_to_spacex": 10.94,
+      "drive_min_to_spacex_rush": 19,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 19.35,
+        "beach_walk": -25,
+        "drive_rush": 10,
+        "home_type": 0,
+        "size": 0,
+        "baths": 0,
+        "cats": 5,
+        "parking": -8,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "King Harbor / Seaside Lagoon",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "2086765069",
+      "type_note": "Description says it is an upstairs unit in a 4-unit building.",
+      "photos": [
+        {
+          "src": "/media/housing/2086765069/1.webp",
+          "thumb": "/media/housing/2086765069/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/40c0934a9272a7d7e40f392a209d2ab3-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2086765069/2.webp",
+          "thumb": "/media/housing/2086765069/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/fa99227b5e5fd6aba6ce84187787dc55-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2086765069/3.webp",
+          "thumb": "/media/housing/2086765069/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/f43ee9d7fc0b3e060cb115250a9c04d9-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/40c0934a9272a7d7e40f392a209d2ab3-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/40c0934a9272a7d7e40f392a209d2ab3-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/fa99227b5e5fd6aba6ce84187787dc55-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/f43ee9d7fc0b3e060cb115250a9c04d9-p_e.jpg"
+      ]
+    },
+    {
       "id": "21325941",
-      "rank": 20,
+      "rank": 23,
       "score": 49,
       "address": "388 Paseo De Gracia",
       "city": "Redondo Beach",
@@ -3392,6 +3627,84 @@
         "https://photos.zillowstatic.com/fp/8b3b53762bbf5a9eac9301074385bd90-p_e.jpg",
         "https://photos.zillowstatic.com/fp/3acea1414fa660902e62d5805d0f88ff-p_e.jpg",
         "https://photos.zillowstatic.com/fp/de904b8a7d169596ab5a2c26cdf1fe77-p_e.jpg"
+      ]
+    },
+    {
+      "id": "21319671",
+      "rank": null,
+      "score": 47,
+      "address": "114 S Guadalupe Ave APT D",
+      "city": "Redondo Beach",
+      "lat": 33.84119,
+      "lng": -118.38236,
+      "rent_usd": 4400,
+      "beds": 2,
+      "baths": 3,
+      "sqft": 1298,
+      "type": "TOWNHOUSE",
+      "url": "https://www.zillow.com/homedetails/114-S-Guadalupe-Ave-APT-D-Redondo-Beach-CA-90277/21319671_zpid/",
+      "walk_min_to_beach": 15,
+      "drive_min_to_spacex": 16,
+      "cats_ok": false,
+      "parking": "Attached private 2-car garage (description and Zillow facts)",
+      "garage": true,
+      "yard": "Balcony off the kitchen and a deck off one bedroom (Zillow facts: Patio); no yard",
+      "notes": "Newly listed for rent 2026-12-06 at $4,400, within budget. 2 bed / 3 bath townhouse, 1,298 sq ft plus a bonus room downstairs, in South Redondo a few blocks from the pier. Attached 2-car garage with laundry; ask whether a motorcycle fits beside the cars. Zillow facts say No Pets, which is the dealbreaker. Available now; deposit $6,600. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Imagine living just moments from the beach and the iconic Redondo Beach Pier. Tucked away in South Redondo, 114 S Guadalupe Avenue #D is a beautifully designed townhome that perfectly balances a coastal lifestyle with a thoughtful, intuitive floor plan.\r\r\nThe top floor is the heart of the home, where soaring ceilings and an open-concept living area create an airy, light-filled retreat. It's a space built for easy living, featuring a cozy fireplace and a built-in wet bar. The large, updated kitchen offers plenty of counter space, an adjacent dining area and a balcony. The main level boasts two spacious bedrooms, each with its own private ensuite bathroom. One bedroom opens to a nice-sized deck. \r\r\nDownstairs, you'll find a versatile bonus room, perfect for a home office or gym, along with an attached two-car garage with laundry. Terrific location close to all amenities. This home puts the beach lifestyle right at your doorstep.\r\r\n**Bonus room not included in square footage!",
+      "description_notes": "Parking: \"attached two-car garage with laundry\"; facts: 2 attached garage spaces; motorcycle not mentioned. Pets: not in the text; facts say No Pets. Balcony off the kitchen and a deck off one bedroom. Laundry in the garage. Bonus room (office/gym) not counted in sq ft. Available now.",
+      "status": "rejected",
+      "first_seen": "2026-12-06",
+      "days_on_market": 0,
+      "listed_date": "2026-12-06",
+      "recency_boost": 16,
+      "walk_km_to_beach": 1.09,
+      "drive_km_to_spacex": 13.37,
+      "drive_min_to_spacex_rush": 23,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 15.33,
+        "beach_walk": 10,
+        "drive_rush": 3,
+        "home_type": 5,
+        "size": 3,
+        "baths": 0,
+        "cats": -60,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Redondo Beach Pier",
+      "honorable_mention": true,
+      "honorable_mention_reason": "An in-budget $4,400 South Redondo townhouse near the pier with an attached 2-car garage, two decks and a bonus room, but the listing says no pets; worth asking about one cat.",
+      "zpid": "21319671",
+      "photos": [
+        {
+          "src": "/media/housing/21319671/1.webp",
+          "thumb": "/media/housing/21319671/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/90b899a16380df8775831907e335bf94-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/21319671/2.webp",
+          "thumb": "/media/housing/21319671/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/6144e162113b454c32160615adba5cba-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/21319671/3.webp",
+          "thumb": "/media/housing/21319671/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/94da6d51886cf0cd2ee7e7fcd62cb78b-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/90b899a16380df8775831907e335bf94-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/90b899a16380df8775831907e335bf94-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/6144e162113b454c32160615adba5cba-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/94da6d51886cf0cd2ee7e7fcd62cb78b-p_e.jpg"
       ]
     },
     {
