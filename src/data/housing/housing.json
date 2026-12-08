@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:13-08:00",
+  "updated_at": "2026-12-07T22:46:39-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -116,87 +116,8 @@
       ]
     },
     {
-      "id": "340346568",
-      "rank": 2,
-      "score": 104,
-      "address": "431 Bayview Dr #4",
-      "city": "Hermosa Beach",
-      "lat": 33.85716,
-      "lng": -118.396996,
-      "rent_usd": 4400,
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1100,
-      "type": "APARTMENT",
-      "url": "https://www.zillow.com/homedetails/431-Bayview-Dr-4-Hermosa-Beach-CA-90254/340346568_zpid/",
-      "walk_min_to_beach": 4,
-      "drive_min_to_spacex": 15,
-      "cats_ok": "unknown",
-      "parking": "2 spaces: 1 space in a garage shared with one other unit, plus 1 carport space (per description)",
-      "garage": true,
-      "yard": "Large shared rooftop deck with ocean views; Zillow facts list a deck/patio (no private yard mentioned)",
-      "notes": "Newly listed 2026-12-02 at $4,400. Freshly remodeled 2 bed / 2 bath, 1,100 sq ft detached townhouse-style unit in a quiet 4-unit building, 3 blocks from the beach in south Hermosa, with no one above or below. Parking is one space in a shared garage plus one carport space, so 2 cars fit; ask about room for the motorcycle. Pet policy conflicts: the description only says \"no dogs\", but Zillow facts say \"No Pets\", so ask whether a cat is OK. Private washer/dryer in the garage. Available Jan 1, 2027; one-year lease minimum. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
-      "description": "3 blocks to the Beach on a street with mostly Single family homes. Detached townhouse style unit in a 4 unit building. No one above or below you. Quiet building in the best part of Hermosa Beach. Just finished the remodel. LARGE shared rooftop deck with panoramic views of ocean and santa monica mountains. 1 garage parking (shared garage with one other unit) , and also one carport parking. Private washer dryer in garage. The other unit has their own washer dryer inside their unit. Brand new white washed flooring and kitchen cabinets. Large windows, You can hear the ocean (: .\n\nWalking distance to many cafes and granny's groceries.\n\nOwner pays for gardner and water/sewer\none year lease minimum\nno dogs",
-      "description_notes": "Parking: \"1 garage parking (shared garage with one other unit), and also one carport parking\" (2 spaces); motorcycle not mentioned. Pets: description says \"no dogs\" (silent on cats), but Zillow facts say No Pets; conflict, so cats are unknown. Large shared rooftop deck with ocean and mountain views; no private yard mentioned. Private washer/dryer in the garage. Owner pays gardener and water/sewer. One-year lease minimum. Available Jan 1, 2027.",
-      "status": "new",
-      "first_seen": "2026-12-02",
-      "days_on_market": 5,
-      "listed_date": "2026-12-02",
-      "recency_boost": 8,
-      "walk_km_to_beach": 0.31,
-      "drive_km_to_spacex": 12.47,
-      "drive_min_to_spacex_rush": 22,
-      "score_breakdown": {
-        "base": 50,
-        "rent": 15.33,
-        "beach_walk": 20,
-        "drive_rush": 3,
-        "home_type": 0,
-        "size": 3,
-        "baths": 0,
-        "cats": 0,
-        "parking": 5,
-        "unvetted": 0,
-        "freshness": 8
-      },
-      "nearest_beach_access": "Hermosa Beach 3rd St / The Strand",
-      "honorable_mention": false,
-      "honorable_mention_reason": "",
-      "zpid": "340346568",
-      "type_note": "The description calls it a detached townhouse-style unit in a 4-unit building, so it is scored as a multi-unit apartment.",
-      "photos": [
-        {
-          "src": "/media/housing/340346568/1.webp",
-          "thumb": "/media/housing/340346568/1.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/1d3ca8100e52c92f91e2854c47a33f9f-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/340346568/2.webp",
-          "thumb": "/media/housing/340346568/2.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/713f071658e1af0cc515d511356e73cc-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/340346568/3.webp",
-          "thumb": "/media/housing/340346568/3.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/53b9a1d6cdd959c0f159011169d0a964-p_e.jpg"
-        }
-      ],
-      "photo_source_url": "https://photos.zillowstatic.com/fp/1d3ca8100e52c92f91e2854c47a33f9f-p_e.jpg",
-      "photo_source_urls": [
-        "https://photos.zillowstatic.com/fp/1d3ca8100e52c92f91e2854c47a33f9f-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/713f071658e1af0cc515d511356e73cc-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/53b9a1d6cdd959c0f159011169d0a964-p_e.jpg"
-      ]
-    },
-    {
       "id": "concord-st-near-franklin-ave-el-segundo",
-      "rank": 3,
+      "rank": 2,
       "score": 103,
       "address": "Concord St near Franklin Ave",
       "city": "El Segundo",
@@ -274,7 +195,7 @@
     },
     {
       "id": "59277309",
-      "rank": 4,
+      "rank": 3,
       "score": 97,
       "address": "520 Esplanade APT D",
       "city": "Redondo Beach",
@@ -352,7 +273,7 @@
     },
     {
       "id": "308-n-catalina-ave-redondo-beach",
-      "rank": 5,
+      "rank": 4,
       "score": 97,
       "address": "308 N Catalina Ave",
       "city": "Redondo Beach",
@@ -432,7 +353,7 @@
     },
     {
       "id": "415-herondo-st-the-gallery-at-playa-pacifica-hermosa-beach",
-      "rank": 6,
+      "rank": 5,
       "score": 95,
       "address": "415 Herondo St (The Gallery at Playa Pacifica)",
       "city": "Hermosa Beach",
@@ -510,7 +431,7 @@
     },
     {
       "id": "616-esplanade-elements-616-redondo-beach",
-      "rank": 7,
+      "rank": 6,
       "score": 90,
       "address": "616 Esplanade (Elements 616)",
       "city": "Redondo Beach",
@@ -588,7 +509,7 @@
     },
     {
       "id": "20426381",
-      "rank": 8,
+      "rank": 7,
       "score": 90,
       "address": "1402 Prospect Ave",
       "city": "Hermosa Beach",
@@ -666,7 +587,7 @@
     },
     {
       "id": "20410417",
-      "rank": 9,
+      "rank": 8,
       "score": 90,
       "address": "1226 6th St",
       "city": "Hermosa Beach",
@@ -744,7 +665,7 @@
     },
     {
       "id": "2109481287",
-      "rank": 10,
+      "rank": 9,
       "score": 89,
       "address": "215 Avenue I Unit 204",
       "city": "Redondo Beach",
@@ -822,7 +743,7 @@
     },
     {
       "id": "2089514899",
-      "rank": 11,
+      "rank": 10,
       "score": 88,
       "address": "200 Virginia St APT 2",
       "city": "El Segundo",
@@ -901,7 +822,7 @@
     },
     {
       "id": "20425829",
-      "rank": 12,
+      "rank": 11,
       "score": 88,
       "address": "1707 Pacific Coast Hwy Unit 215",
       "city": "Hermosa Beach",
@@ -980,7 +901,7 @@
     },
     {
       "id": "21320685",
-      "rank": 13,
+      "rank": 12,
       "score": 87,
       "address": "503 S Maria Ave",
       "city": "Redondo Beach",
@@ -1058,7 +979,7 @@
     },
     {
       "id": "2057621433",
-      "rank": 14,
+      "rank": 13,
       "score": 87,
       "address": "1003 11th St APT 1",
       "city": "Manhattan Beach",
@@ -1136,86 +1057,8 @@
       ]
     },
     {
-      "id": "2061673942",
-      "rank": 15,
-      "score": 84,
-      "address": "525 S Catalina Ave",
-      "city": "Redondo Beach",
-      "lat": 33.833775,
-      "lng": -118.38847,
-      "rent_usd": 6300,
-      "beds": 3,
-      "baths": 3,
-      "sqft": 1656,
-      "type": "TOWNHOUSE",
-      "url": "https://www.zillow.com/homedetails/525-S-Catalina-Ave-Redondo-Beach-CA-90277/2061673942_zpid/",
-      "walk_min_to_beach": 5,
-      "drive_min_to_spacex": 17,
-      "cats_ok": true,
-      "parking": "Attached garage (size not stated)",
-      "garage": true,
-      "yard": "Small private front yard plus a wraparound deck",
-      "notes": "Newly listed 2026-11-30 at $6,300, $1,800 over budget. South Redondo 3 bed / 3 bath front-unit townhome steps from the Topaz jetty beach and a walk to Riviera Village. Attached garage (number of spaces not stated; confirm 2 cars + motorcycle). Pets accepted (Zillow facts list cats). Small private front yard and wraparound deck for a catio. In-unit washer/dryer, central A/C. Owner pays internet, water and trash. Available Dec 9, 2026. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
-      "description": "Unfurnished spacious South Redondo 3 bedroom 3 bath front unit townhome steps to popular Topaz jetty beach. Wrap around deck provides indoor-outdoor living. Vaulted ceilings in living, dining and master bedroom make home feel much larger!\n\nUpstairs primary bedroom includes ensuite bathroom with large bench rain shower, dual vanities, make-up vanity, and his/hers side by side closets complete with built-ins. Second upstairs bedroom perfect for a children's room or office. \nDownstairs bedroom offers its own ensuite remodeled bathroom and french doors to front yard. \n\nHardwood floors, wood burning fireplace, stainless steel appliances, air conditioning/forced heat, washer/dryer and attached garage with plenty of storage space for all your beach gear and bikes. \n\nSmall private front yard. \n\nLocated in critically acclaimed blue ribbon school district (Alta Vista, Tulita, Parras and Redondo Union High). Location ideal for walking to Riviera Village and Redondo Beach Pier. \n\nChild Friendly Pets Accepted\n\nOwner pays for Internet, Water and Trash. \n\nNo Smoking Allowed.",
-      "description_notes": "Parking: \"attached garage with plenty of storage space for all your beach gear and bikes\"; number of spaces and motorcycle room not stated. Pets: \"Pets Accepted\"; facts list Cats, Dogs, Small Dogs. Small private front yard and a wraparound deck. In-unit washer/dryer, A/C. Owner pays internet, water and trash. Available Dec 9, 2026.",
-      "status": "new",
-      "first_seen": "2026-11-30",
-      "days_on_market": 7,
-      "listed_date": "2026-11-30",
-      "recency_boost": 8,
-      "walk_km_to_beach": 0.34,
-      "drive_km_to_spacex": 14.17,
-      "drive_min_to_spacex_rush": 24,
-      "score_breakdown": {
-        "base": 50,
-        "rent": -10,
-        "beach_walk": 20,
-        "drive_rush": 3,
-        "home_type": 5,
-        "size": 3,
-        "baths": 0,
-        "cats": 5,
-        "parking": 0,
-        "unvetted": 0,
-        "freshness": 8
-      },
-      "nearest_beach_access": "Esplanade beach access (Ave A area)",
-      "honorable_mention": true,
-      "honorable_mention_reason": "A roomy South Redondo townhome steps from the Topaz jetty beach with an attached garage, a front yard and wraparound deck for a catio, and pets accepted, but $6,300 is $1,800 over budget.",
-      "zpid": "2061673942",
-      "photos": [
-        {
-          "src": "/media/housing/2061673942/1.webp",
-          "thumb": "/media/housing/2061673942/1.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/bafde68b0faab73484cde541f26b2ba7-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/2061673942/2.webp",
-          "thumb": "/media/housing/2061673942/2.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/acf6f6baf990a17e8b331c7369e42b01-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/2061673942/3.webp",
-          "thumb": "/media/housing/2061673942/3.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/ac89962c618a6dfc877754cd7dbc2160-p_e.jpg"
-        }
-      ],
-      "photo_source_url": "https://photos.zillowstatic.com/fp/bafde68b0faab73484cde541f26b2ba7-p_e.jpg",
-      "photo_source_urls": [
-        "https://photos.zillowstatic.com/fp/bafde68b0faab73484cde541f26b2ba7-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/acf6f6baf990a17e8b331c7369e42b01-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/ac89962c618a6dfc877754cd7dbc2160-p_e.jpg"
-      ]
-    },
-    {
       "id": "300-the-village-dr-ocean-club-redondo-beach",
-      "rank": 16,
+      "rank": 14,
       "score": 83,
       "address": "300 The Village Dr (Ocean Club)",
       "city": "Redondo Beach",
@@ -1293,7 +1136,7 @@
     },
     {
       "id": "21322936",
-      "rank": 17,
+      "rank": 15,
       "score": 83,
       "address": "709 Avenue D",
       "city": "Redondo Beach",
@@ -1372,7 +1215,7 @@
     },
     {
       "id": "466701993",
-      "rank": 18,
+      "rank": 16,
       "score": 81,
       "address": "1821 Pacific Coast Hwy #19A (Peppertree Apartments)",
       "city": "Hermosa Beach",
@@ -1450,7 +1293,7 @@
     },
     {
       "id": "21321539",
-      "rank": 19,
+      "rank": 17,
       "score": 80,
       "address": "428 Esplanade APT 103",
       "city": "Redondo Beach",
@@ -1529,7 +1372,7 @@
     },
     {
       "id": "72107347",
-      "rank": 20,
+      "rank": 18,
       "score": 80,
       "address": "320 Concord St #B",
       "city": "El Segundo",
@@ -1607,7 +1450,7 @@
     },
     {
       "id": "343043687",
-      "rank": 21,
+      "rank": 19,
       "score": 71,
       "address": "524 N Juanita Ave APT 7",
       "city": "Redondo Beach",
@@ -1685,7 +1528,7 @@
     },
     {
       "id": "2086765069",
-      "rank": 22,
+      "rank": 20,
       "score": 67,
       "address": "1309 Beryl St APT C",
       "city": "Redondo Beach",
@@ -1764,7 +1607,7 @@
     },
     {
       "id": "21325941",
-      "rank": 23,
+      "rank": 21,
       "score": 45,
       "address": "388 Paseo De Gracia",
       "city": "Redondo Beach",
@@ -1838,6 +1681,85 @@
         "https://photos.zillowstatic.com/fp/8c93be825cbc5c78dac5e7c81d154813-p_e.jpg",
         "https://photos.zillowstatic.com/fp/7873067929b7c971e05410bb9e51406c-p_e.jpg",
         "https://photos.zillowstatic.com/fp/333617e7ed9969e782006856fb79498b-p_e.jpg"
+      ]
+    },
+    {
+      "id": "340346568",
+      "rank": null,
+      "score": 104,
+      "address": "431 Bayview Dr #4",
+      "city": "Hermosa Beach",
+      "lat": 33.85716,
+      "lng": -118.396996,
+      "rent_usd": 4400,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1100,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/431-Bayview-Dr-4-Hermosa-Beach-CA-90254/340346568_zpid/",
+      "walk_min_to_beach": 4,
+      "drive_min_to_spacex": 15,
+      "cats_ok": "unknown",
+      "parking": "2 spaces: 1 space in a garage shared with one other unit, plus 1 carport space (per description)",
+      "garage": true,
+      "yard": "Large shared rooftop deck with ocean views; Zillow facts list a deck/patio (no private yard mentioned)",
+      "notes": "Newly listed 2026-12-02 at $4,400. Freshly remodeled 2 bed / 2 bath, 1,100 sq ft detached townhouse-style unit in a quiet 4-unit building, 3 blocks from the beach in south Hermosa, with no one above or below. Parking is one space in a shared garage plus one carport space, so 2 cars fit; ask about room for the motorcycle. Pet policy conflicts: the description only says \"no dogs\", but Zillow facts say \"No Pets\", so ask whether a cat is OK. Private washer/dryer in the garage. Available Jan 1, 2027; one-year lease minimum. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. Taken off Zillow by 2026-12-07 (detail page shows no active rental listing).",
+      "description": "3 blocks to the Beach on a street with mostly Single family homes. Detached townhouse style unit in a 4 unit building. No one above or below you. Quiet building in the best part of Hermosa Beach. Just finished the remodel. LARGE shared rooftop deck with panoramic views of ocean and santa monica mountains. 1 garage parking (shared garage with one other unit) , and also one carport parking. Private washer dryer in garage. The other unit has their own washer dryer inside their unit. Brand new white washed flooring and kitchen cabinets. Large windows, You can hear the ocean (: .\n\nWalking distance to many cafes and granny's groceries.\n\nOwner pays for gardner and water/sewer\none year lease minimum\nno dogs",
+      "description_notes": "Parking: \"1 garage parking (shared garage with one other unit), and also one carport parking\" (2 spaces); motorcycle not mentioned. Pets: description says \"no dogs\" (silent on cats), but Zillow facts say No Pets; conflict, so cats are unknown. Large shared rooftop deck with ocean and mountain views; no private yard mentioned. Private washer/dryer in the garage. Owner pays gardener and water/sewer. One-year lease minimum. Available Jan 1, 2027.",
+      "status": "off_market",
+      "first_seen": "2026-12-02",
+      "days_on_market": 5,
+      "listed_date": "2026-12-02",
+      "recency_boost": 8,
+      "walk_km_to_beach": 0.31,
+      "drive_km_to_spacex": 12.47,
+      "drive_min_to_spacex_rush": 22,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 15.33,
+        "beach_walk": 20,
+        "drive_rush": 3,
+        "home_type": 0,
+        "size": 3,
+        "baths": 0,
+        "cats": 0,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 8
+      },
+      "nearest_beach_access": "Hermosa Beach 3rd St / The Strand",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "340346568",
+      "type_note": "The description calls it a detached townhouse-style unit in a 4-unit building, so it is scored as a multi-unit apartment.",
+      "photos": [
+        {
+          "src": "/media/housing/340346568/1.webp",
+          "thumb": "/media/housing/340346568/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/1d3ca8100e52c92f91e2854c47a33f9f-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/340346568/2.webp",
+          "thumb": "/media/housing/340346568/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/713f071658e1af0cc515d511356e73cc-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/340346568/3.webp",
+          "thumb": "/media/housing/340346568/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/53b9a1d6cdd959c0f159011169d0a964-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/1d3ca8100e52c92f91e2854c47a33f9f-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/1d3ca8100e52c92f91e2854c47a33f9f-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/713f071658e1af0cc515d511356e73cc-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/53b9a1d6cdd959c0f159011169d0a964-p_e.jpg"
       ]
     },
     {
@@ -2547,6 +2469,84 @@
       "source": "zillow",
       "description_source_url": "https://www.zillow.com/homedetails/222-Loma-Vista-St-APT-C-El-Segundo-CA-90245/443612441_zpid/",
       "type_note": "Description says it is an upstairs unit in a 4-unit building."
+    },
+    {
+      "id": "2061673942",
+      "rank": null,
+      "score": 84,
+      "address": "525 S Catalina Ave",
+      "city": "Redondo Beach",
+      "lat": 33.833775,
+      "lng": -118.38847,
+      "rent_usd": 6300,
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1656,
+      "type": "TOWNHOUSE",
+      "url": "https://www.zillow.com/homedetails/525-S-Catalina-Ave-Redondo-Beach-CA-90277/2061673942_zpid/",
+      "walk_min_to_beach": 5,
+      "drive_min_to_spacex": 17,
+      "cats_ok": true,
+      "parking": "Attached garage (size not stated)",
+      "garage": true,
+      "yard": "Small private front yard plus a wraparound deck",
+      "notes": "Newly listed 2026-11-30 at $6,300, $1,800 over budget. South Redondo 3 bed / 3 bath front-unit townhome steps from the Topaz jetty beach and a walk to Riviera Village. Attached garage (number of spaces not stated; confirm 2 cars + motorcycle). Pets accepted (Zillow facts list cats). Small private front yard and wraparound deck for a catio. In-unit washer/dryer, central A/C. Owner pays internet, water and trash. Available Dec 9, 2026. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. Taken off Zillow by 2026-12-07 (detail page shows no active rental listing).",
+      "description": "Unfurnished spacious South Redondo 3 bedroom 3 bath front unit townhome steps to popular Topaz jetty beach. Wrap around deck provides indoor-outdoor living. Vaulted ceilings in living, dining and master bedroom make home feel much larger!\n\nUpstairs primary bedroom includes ensuite bathroom with large bench rain shower, dual vanities, make-up vanity, and his/hers side by side closets complete with built-ins. Second upstairs bedroom perfect for a children's room or office. \nDownstairs bedroom offers its own ensuite remodeled bathroom and french doors to front yard. \n\nHardwood floors, wood burning fireplace, stainless steel appliances, air conditioning/forced heat, washer/dryer and attached garage with plenty of storage space for all your beach gear and bikes. \n\nSmall private front yard. \n\nLocated in critically acclaimed blue ribbon school district (Alta Vista, Tulita, Parras and Redondo Union High). Location ideal for walking to Riviera Village and Redondo Beach Pier. \n\nChild Friendly Pets Accepted\n\nOwner pays for Internet, Water and Trash. \n\nNo Smoking Allowed.",
+      "description_notes": "Parking: \"attached garage with plenty of storage space for all your beach gear and bikes\"; number of spaces and motorcycle room not stated. Pets: \"Pets Accepted\"; facts list Cats, Dogs, Small Dogs. Small private front yard and a wraparound deck. In-unit washer/dryer, A/C. Owner pays internet, water and trash. Available Dec 9, 2026.",
+      "status": "off_market",
+      "first_seen": "2026-11-30",
+      "days_on_market": 7,
+      "listed_date": "2026-11-30",
+      "recency_boost": 8,
+      "walk_km_to_beach": 0.34,
+      "drive_km_to_spacex": 14.17,
+      "drive_min_to_spacex_rush": 24,
+      "score_breakdown": {
+        "base": 50,
+        "rent": -10,
+        "beach_walk": 20,
+        "drive_rush": 3,
+        "home_type": 5,
+        "size": 3,
+        "baths": 0,
+        "cats": 5,
+        "parking": 0,
+        "unvetted": 0,
+        "freshness": 8
+      },
+      "nearest_beach_access": "Esplanade beach access (Ave A area)",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "2061673942",
+      "photos": [
+        {
+          "src": "/media/housing/2061673942/1.webp",
+          "thumb": "/media/housing/2061673942/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/bafde68b0faab73484cde541f26b2ba7-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2061673942/2.webp",
+          "thumb": "/media/housing/2061673942/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/acf6f6baf990a17e8b331c7369e42b01-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2061673942/3.webp",
+          "thumb": "/media/housing/2061673942/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/ac89962c618a6dfc877754cd7dbc2160-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/bafde68b0faab73484cde541f26b2ba7-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/bafde68b0faab73484cde541f26b2ba7-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/acf6f6baf990a17e8b331c7369e42b01-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/ac89962c618a6dfc877754cd7dbc2160-p_e.jpg"
+      ]
     },
     {
       "id": "464696667",
