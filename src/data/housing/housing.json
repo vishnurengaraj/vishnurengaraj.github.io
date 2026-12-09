@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:17:14-08:00",
+  "updated_at": "2026-12-08T22:40:25-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -38,8 +38,87 @@
   },
   "listings": [
     {
-      "id": "21317452",
+      "id": "2110055899",
       "rank": 1,
+      "score": 108,
+      "address": "726 5th St",
+      "city": "Hermosa Beach",
+      "lat": 33.85838,
+      "lng": -118.39183,
+      "rent_usd": 4275,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1200,
+      "type": "DUPLEX",
+      "url": "https://www.zillow.com/homedetails/726-5th-St-Hermosa-Beach-CA-90254/2110055899_zpid/",
+      "walk_min_to_beach": 13,
+      "drive_min_to_spacex": 15,
+      "cats_ok": true,
+      "parking": "Private attached 2-car garage with storage (Zillow facts: 2 attached garage spaces); motorcycle room not mentioned",
+      "garage": true,
+      "yard": "Peek-a-boo ocean-view balcony; Zillow facts list a patio (no private yard mentioned)",
+      "notes": "Listed on Zillow 2026-12-08 at $4,275, under budget. Front 2-bed, 2-bath unit a few blocks from the Hermosa beach with a private attached 2-car garage, in-unit washer/dryer, and cats allowed (Zillow facts: cats, small dogs). Confirm room for the motorcycle in or beside the garage and the move-in date. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Welcome to 726 5th St, where coastal living meets everyday convenience. This is a spacious 2-Bedroom, 2-Bath, ~1,200 Sq.Ft FRONT Unit in the heart of Hermosa Beach, offering a bright and comfortable home just blocks from the ocean. Step inside to an open living space designed for modern living, with NEW Paint, Lamniate Flooring, and a Peek-a-boo Ocean-view Balcony, perfect for relaxing after a long day. This functional layout includes two generously sized bedrooms, each with walk-in closets, and two full bathrooms both Newly updated with Quartz Countertops & New Vanities! This is the perfect set-up ideal for roommates, work-from-home living, or anyone wanting an extra room. Included for convenience is your own in-unit Washer & Dryer, PLUS Private 2-CAR GARAGE with great storage space. Walk or bike to the beach in minutes enjoy morning surf sessions, beach walks, or sunset views along The Strand. Just a short stroll to Hermosa Pier, shops, cafes, restaurants, gyms, and local nightlife. Close to neighborhood parks, including Noble Park and South Park. Easy access to major streets and transportation, making commuting simple while keeping you close to all the best Hermosa has to offer. Whether you're looking for a laid-back beach lifestyle, access to vibrant city amenities, or a quiet retreat near the coast, this 2-bedroom unit offers the perfect balance of comfort and location.",
+      "description_notes": "Parking: private attached 2-car garage with storage space; motorcycle not mentioned. Pets: Zillow facts list cats and small dogs. Outdoor: peek-a-boo ocean-view balcony (facts also list a patio), no yard mentioned. In-unit washer/dryer. Newly updated baths, new paint and laminate floors. Availability date not stated. Deposit $4,275.",
+      "status": "new",
+      "first_seen": "2026-12-08",
+      "days_on_market": 0,
+      "listed_date": "2026-12-08",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.98,
+      "drive_km_to_spacex": 12.57,
+      "drive_min_to_spacex_rush": 21,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 15.75,
+        "beach_walk": 10,
+        "drive_rush": 3,
+        "home_type": 0,
+        "size": 3,
+        "baths": 0,
+        "cats": 5,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Hermosa Beach 3rd St / The Strand",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "2110055899",
+      "type_note": "Zillow tags it MULTI_FAMILY and the description calls it the FRONT unit of the property, so it is a unit in a small multi-unit building rather than a standalone house.",
+      "photos": [
+        {
+          "src": "/media/housing/2110055899/1.webp",
+          "thumb": "/media/housing/2110055899/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/89c2510db0eaf9e3e056390417e5a285-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2110055899/2.webp",
+          "thumb": "/media/housing/2110055899/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/b9287dbae9f008bad425699621a80399-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2110055899/3.webp",
+          "thumb": "/media/housing/2110055899/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/ed6c8cab08173caac60966578b27a069-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/89c2510db0eaf9e3e056390417e5a285-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/89c2510db0eaf9e3e056390417e5a285-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/b9287dbae9f008bad425699621a80399-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/ed6c8cab08173caac60966578b27a069-p_e.jpg"
+      ]
+    },
+    {
+      "id": "21317452",
+      "rank": 2,
       "score": 105,
       "address": "714 N Irena Ave Unit C",
       "city": "Redondo Beach",
@@ -117,7 +196,7 @@
     },
     {
       "id": "concord-st-near-franklin-ave-el-segundo",
-      "rank": 2,
+      "rank": 3,
       "score": 103,
       "address": "Concord St near Franklin Ave",
       "city": "El Segundo",
@@ -195,7 +274,7 @@
     },
     {
       "id": "308-n-catalina-ave-redondo-beach",
-      "rank": 3,
+      "rank": 4,
       "score": 97,
       "address": "308 N Catalina Ave",
       "city": "Redondo Beach",
@@ -275,7 +354,7 @@
     },
     {
       "id": "415-herondo-st-the-gallery-at-playa-pacifica-hermosa-beach",
-      "rank": 4,
+      "rank": 5,
       "score": 95,
       "address": "415 Herondo St (The Gallery at Playa Pacifica)",
       "city": "Hermosa Beach",
@@ -353,7 +432,7 @@
     },
     {
       "id": "59277309",
-      "rank": 5,
+      "rank": 6,
       "score": 93,
       "address": "520 Esplanade APT D",
       "city": "Redondo Beach",
@@ -431,7 +510,7 @@
     },
     {
       "id": "616-esplanade-elements-616-redondo-beach",
-      "rank": 6,
+      "rank": 7,
       "score": 90,
       "address": "616 Esplanade (Elements 616)",
       "city": "Redondo Beach",
@@ -509,7 +588,7 @@
     },
     {
       "id": "20410417",
-      "rank": 7,
+      "rank": 8,
       "score": 90,
       "address": "1226 6th St",
       "city": "Hermosa Beach",
@@ -587,7 +666,7 @@
     },
     {
       "id": "2109481287",
-      "rank": 8,
+      "rank": 9,
       "score": 89,
       "address": "215 Avenue I Unit 204",
       "city": "Redondo Beach",
@@ -665,7 +744,7 @@
     },
     {
       "id": "2089514899",
-      "rank": 9,
+      "rank": 10,
       "score": 88,
       "address": "200 Virginia St APT 2",
       "city": "El Segundo",
@@ -744,7 +823,7 @@
     },
     {
       "id": "20425829",
-      "rank": 10,
+      "rank": 11,
       "score": 88,
       "address": "1707 Pacific Coast Hwy Unit 215",
       "city": "Hermosa Beach",
@@ -823,7 +902,7 @@
     },
     {
       "id": "2057621433",
-      "rank": 11,
+      "rank": 12,
       "score": 87,
       "address": "1003 11th St APT 1",
       "city": "Manhattan Beach",
@@ -902,7 +981,7 @@
     },
     {
       "id": "20426381",
-      "rank": 12,
+      "rank": 13,
       "score": 86,
       "address": "1402 Prospect Ave",
       "city": "Hermosa Beach",
@@ -980,7 +1059,7 @@
     },
     {
       "id": "300-the-village-dr-ocean-club-redondo-beach",
-      "rank": 13,
+      "rank": 14,
       "score": 83,
       "address": "300 The Village Dr (Ocean Club)",
       "city": "Redondo Beach",
@@ -1058,7 +1137,7 @@
     },
     {
       "id": "21320685",
-      "rank": 14,
+      "rank": 15,
       "score": 83,
       "address": "503 S Maria Ave",
       "city": "Redondo Beach",
@@ -1136,7 +1215,7 @@
     },
     {
       "id": "466701993",
-      "rank": 15,
+      "rank": 16,
       "score": 81,
       "address": "1821 Pacific Coast Hwy #19A (Peppertree Apartments)",
       "city": "Hermosa Beach",
@@ -1214,7 +1293,7 @@
     },
     {
       "id": "21321539",
-      "rank": 16,
+      "rank": 17,
       "score": 80,
       "address": "428 Esplanade APT 103",
       "city": "Redondo Beach",
@@ -1293,7 +1372,7 @@
     },
     {
       "id": "21322936",
-      "rank": 17,
+      "rank": 18,
       "score": 79,
       "address": "709 Avenue D",
       "city": "Redondo Beach",
@@ -1372,7 +1451,7 @@
     },
     {
       "id": "72107347",
-      "rank": 18,
+      "rank": 19,
       "score": 76,
       "address": "320 Concord St #B",
       "city": "El Segundo",
@@ -1450,7 +1529,7 @@
     },
     {
       "id": "343043687",
-      "rank": 19,
+      "rank": 20,
       "score": 71,
       "address": "524 N Juanita Ave APT 7",
       "city": "Redondo Beach",
@@ -1528,7 +1607,7 @@
     },
     {
       "id": "2086765069",
-      "rank": 20,
+      "rank": 21,
       "score": 63,
       "address": "1309 Beryl St APT C",
       "city": "Redondo Beach",
@@ -1607,7 +1686,7 @@
     },
     {
       "id": "21325941",
-      "rank": 21,
+      "rank": 22,
       "score": 45,
       "address": "388 Paseo De Gracia",
       "city": "Redondo Beach",
@@ -2153,6 +2232,84 @@
         "https://photos.zillowstatic.com/fp/076d5dfbabb6abb5f492001ceec1929e-p_e.jpg"
       ],
       "type_note": "Zillow tags it single family, but the description says upper duplex unit."
+    },
+    {
+      "id": "20428327",
+      "rank": null,
+      "score": 91,
+      "address": "447 Herondo St Unit 103",
+      "city": "Hermosa Beach",
+      "lat": 33.85397,
+      "lng": -118.39414,
+      "rent_usd": 4875,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1398,
+      "type": "CONDO",
+      "url": "https://www.zillow.com/homedetails/447-Herondo-St-UNIT-103-Hermosa-Beach-CA-90254/20428327_zpid/",
+      "walk_min_to_beach": 6,
+      "drive_min_to_spacex": 15,
+      "cats_ok": true,
+      "parking": "2 assigned spaces in a secured community garage, plus guest spaces (not a private garage)",
+      "garage": true,
+      "yard": "Private patio with gas hookup; across from the greenbelt",
+      "notes": "Zillow price history shows it first listed 2026-11-16 at $4,800, removed 2026-11-18, and relisted 2026-12-08 at $4,875, so it is more than 14 days old (stale) even though Zillow shows 0 days on the site. Condo 2 blocks from the beach with 2 assigned spaces in a secured garage, cats allowed, in-unit laundry, and gas, water, trash, DirecTV and Fios included. Available 2026-12-10, so a Jan/Feb start would need negotiating. Confirm motorcycle parking. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Huge Pet Friendly 2 bedroom / 2 bathroom condo located within 2 blocks of the beach in a resort-style community. This home has a gorgeous interior with hardwood floors, crown moldings, and a washer and dryer in unit. The large kitchen provides ample storage and pantry space, and is equipped with a refrigerator, stove, microwave, and dishwasher. Two sizable bedrooms and tons of closets throughout. Private patio with gas hookup, perfect for grilling and taking in ocean breezes. Formal dining room opens into the expansive living area featuring a gas fireplace. Gas, water, trash, DirecTV and Verizon Fios included in the rent. Parking for 2 cars in secured garage with guest spaces available as well. Directly across the street from the jogging path of the greenbelt, and close to shopping, fine dining, and world class entertainment found at the Hermosa & Redondo Piers. Make this home yours.\n\nCopyright The MLS. All rights reserved. Information is deemed reliable but not guaranteed.",
+      "description_notes": "Parking: 2 cars in a secured garage (Zillow facts: 2 assigned spaces, no private garage) plus guest spaces; motorcycle not mentioned. Pets: described as pet friendly; facts list cats, dogs, small dogs. Outdoor: private patio with gas hookup, across from the greenbelt jogging path. In-unit washer/dryer; gas fireplace. Gas, water, trash, DirecTV and Verizon Fios included. Available Dec 10, 2026.",
+      "status": "stale",
+      "first_seen": "2026-12-08",
+      "days_on_market": 22,
+      "listed_date": "2026-11-16",
+      "recency_boost": 0,
+      "walk_km_to_beach": 0.46,
+      "drive_km_to_spacex": 12.21,
+      "drive_min_to_spacex_rush": 21,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 5,
+        "beach_walk": 15,
+        "drive_rush": 3,
+        "home_type": 5,
+        "size": 3,
+        "baths": 0,
+        "cats": 5,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 0
+      },
+      "nearest_beach_access": "Herondo St / The Strand",
+      "honorable_mention": true,
+      "honorable_mention_reason": "A pet-friendly 2-bed, 2-bath condo two blocks from the beach with a private patio, 2 spaces in a secured garage, and many utilities included for $4,875, but it was first listed Nov 16 and relisted, so it is past the 14-day cutoff.",
+      "zpid": "20428327",
+      "photos": [
+        {
+          "src": "/media/housing/20428327/1.webp",
+          "thumb": "/media/housing/20428327/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/bc47e22cf2c03ca2b6c8f7e60f68dc37-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20428327/2.webp",
+          "thumb": "/media/housing/20428327/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/361118bde26e57f6ebd28aed70744213-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20428327/3.webp",
+          "thumb": "/media/housing/20428327/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/296c89134cc3feb1d04371ab30a5228c-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/bc47e22cf2c03ca2b6c8f7e60f68dc37-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/bc47e22cf2c03ca2b6c8f7e60f68dc37-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/361118bde26e57f6ebd28aed70744213-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/296c89134cc3feb1d04371ab30a5228c-p_e.jpg"
+      ]
     },
     {
       "id": "2101388827",
@@ -4017,6 +4174,85 @@
         "https://photos.zillowstatic.com/fp/00098d943a68752c9057de2eb6ec4110-p_e.jpg",
         "https://photos.zillowstatic.com/fp/a1056c6e517975187ef9a98be551b271-p_e.jpg",
         "https://photos.zillowstatic.com/fp/ed81a856615fa8bc226eb53fe9f1febc-p_e.jpg"
+      ]
+    },
+    {
+      "id": "441622843",
+      "rank": null,
+      "score": 28,
+      "address": "521 1/2 Manhattan Beach Blvd",
+      "city": "Manhattan Beach",
+      "lat": 33.886251,
+      "lng": -118.407182,
+      "rent_usd": 4895,
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": 1040,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/apartments/manhattan-beach-ca/t521/CjgFHP/",
+      "walk_min_to_beach": 8,
+      "drive_min_to_spacex": 13,
+      "cats_ok": false,
+      "parking": "1-car garage with opener and EV charger plus driveway space",
+      "garage": true,
+      "yard": "unknown",
+      "notes": "Listed on Zillow 2026-12-08 at $4,895. Two-story 2-bed, 2.5-bath unit at the back of the lot just east of Valley Dr, a short walk to downtown and the beach. No pets allowed, so no cat. Parking is a 1-car garage plus driveway space. 1-year lease; owner pays water and trash. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Two story 2 bed, 2 1/2 bath just East of Valley. Steps to the vibrant downtown Manhattan Beach and a short walk to the beach! This unit is nestled in the back of the property, away from the noise of Manhattan Beach Blvd. Includes stainless steel stove, refrigerator, dishwasher, wine cooler. 1 car garage with opener + driveway space.\n\nElectric vehicle charger in garage\n1 year lease. \nGood credit required.\nOwner pays W/T. \nNo pets allowed. \nNo smoking.",
+      "description_notes": "Pets: no pets allowed. Parking: 1-car garage with opener and EV charger plus driveway space (likely 2 cars tandem; motorcycle not mentioned). Outdoor space not described. Owner pays water and trash. 1-year lease, good credit required, no smoking.",
+      "status": "rejected",
+      "first_seen": "2026-12-08",
+      "days_on_market": 0,
+      "listed_date": "2026-12-08",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.6,
+      "drive_km_to_spacex": 11.4,
+      "drive_min_to_spacex_rush": 18,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 5,
+        "beach_walk": 15,
+        "drive_rush": 10,
+        "home_type": 0,
+        "size": 0,
+        "baths": 0,
+        "cats": -60,
+        "parking": -8,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Manhattan Beach Pier / The Strand",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "441622843",
+      "type_note": "Zillow lists it as unit 521 1/2 at the back of a multi-unit property on Manhattan Beach Blvd.",
+      "photos": [
+        {
+          "src": "/media/housing/441622843/1.webp",
+          "thumb": "/media/housing/441622843/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/f77d59681b131954a22c8d90d52884ab-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/441622843/2.webp",
+          "thumb": "/media/housing/441622843/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/4d70c5505f2eb9c78ba80a0cdb4fe819-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/441622843/3.webp",
+          "thumb": "/media/housing/441622843/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/0a414950f4daf95302ed1ccde6a0661e-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/f77d59681b131954a22c8d90d52884ab-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/f77d59681b131954a22c8d90d52884ab-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/4d70c5505f2eb9c78ba80a0cdb4fe819-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/0a414950f4daf95302ed1ccde6a0661e-p_e.jpg"
       ]
     },
     {
