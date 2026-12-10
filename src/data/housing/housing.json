@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:14:21-08:00",
+  "updated_at": "2026-12-09T22:44:03-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -38,8 +38,87 @@
   },
   "listings": [
     {
-      "id": "21317452",
+      "id": "2110055899",
       "rank": 1,
+      "score": 108,
+      "address": "726 5th St",
+      "city": "Hermosa Beach",
+      "lat": 33.85838,
+      "lng": -118.39183,
+      "rent_usd": 4275,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1200,
+      "type": "DUPLEX",
+      "url": "https://www.zillow.com/homedetails/726-5th-St-Hermosa-Beach-CA-90254/2110055899_zpid/",
+      "walk_min_to_beach": 13,
+      "drive_min_to_spacex": 15,
+      "cats_ok": true,
+      "parking": "Private attached 2-car garage with storage (Zillow facts: 2 attached garage spaces); motorcycle room not mentioned",
+      "garage": true,
+      "yard": "Peek-a-boo ocean-view balcony; Zillow facts list a patio (no private yard mentioned)",
+      "notes": "Listed on Zillow 2026-12-08 at $4,275, under budget. Front 2-bed, 2-bath unit a few blocks from the Hermosa beach with a private attached 2-car garage, in-unit washer/dryer, and cats allowed (Zillow facts: cats, small dogs). Confirm room for the motorcycle in or beside the garage and the move-in date. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. Briefly dropped off Zillow on 2026-12-09, then relisted the same day at the same $4,275 (detail page: active for rent, available now).",
+      "description": "Welcome to 726 5th St, where coastal living meets everyday convenience. This is a spacious 2-Bedroom, 2-Bath, ~1,200 Sq.Ft FRONT Unit in the heart of Hermosa Beach, offering a bright and comfortable home just blocks from the ocean. Step inside to an open living space designed for modern living, with NEW Paint, Lamniate Flooring, and a Peek-a-boo Ocean-view Balcony, perfect for relaxing after a long day. This functional layout includes two generously sized bedrooms, each with walk-in closets, and two full bathrooms both Newly updated with Quartz Countertops & New Vanities! This is the perfect set-up ideal for roommates, work-from-home living, or anyone wanting an extra room. Included for convenience is your own in-unit Washer & Dryer, PLUS Private 2-CAR GARAGE with great storage space. Walk or bike to the beach in minutes enjoy morning surf sessions, beach walks, or sunset views along The Strand. Just a short stroll to Hermosa Pier, shops, cafes, restaurants, gyms, and local nightlife. Close to neighborhood parks, including Noble Park and South Park. Easy access to major streets and transportation, making commuting simple while keeping you close to all the best Hermosa has to offer. Whether you're looking for a laid-back beach lifestyle, access to vibrant city amenities, or a quiet retreat near the coast, this 2-bedroom unit offers the perfect balance of comfort and location.",
+      "description_notes": "Parking: private attached 2-car garage with storage space; motorcycle not mentioned. Pets: Zillow facts list cats and small dogs. Outdoor: peek-a-boo ocean-view balcony (facts also list a patio), no yard mentioned. In-unit washer/dryer. Newly updated baths, new paint and laminate floors. Availability date not stated. Deposit $4,275.",
+      "status": "new",
+      "first_seen": "2026-12-08",
+      "days_on_market": 1,
+      "listed_date": "2026-12-08",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.98,
+      "drive_km_to_spacex": 12.57,
+      "drive_min_to_spacex_rush": 21,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 15.75,
+        "beach_walk": 10,
+        "drive_rush": 3,
+        "home_type": 0,
+        "size": 3,
+        "baths": 0,
+        "cats": 5,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Hermosa Beach 3rd St / The Strand",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "2110055899",
+      "type_note": "Zillow tags it MULTI_FAMILY and the description calls it the FRONT unit of the property, so it is a unit in a small multi-unit building rather than a standalone house.",
+      "photos": [
+        {
+          "src": "/media/housing/2110055899/1.webp",
+          "thumb": "/media/housing/2110055899/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/89c2510db0eaf9e3e056390417e5a285-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2110055899/2.webp",
+          "thumb": "/media/housing/2110055899/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/b9287dbae9f008bad425699621a80399-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2110055899/3.webp",
+          "thumb": "/media/housing/2110055899/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/ed6c8cab08173caac60966578b27a069-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/89c2510db0eaf9e3e056390417e5a285-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/89c2510db0eaf9e3e056390417e5a285-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/b9287dbae9f008bad425699621a80399-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/ed6c8cab08173caac60966578b27a069-p_e.jpg"
+      ]
+    },
+    {
+      "id": "21317452",
+      "rank": 2,
       "score": 105,
       "address": "714 N Irena Ave Unit C",
       "city": "Redondo Beach",
@@ -117,7 +196,7 @@
     },
     {
       "id": "concord-st-near-franklin-ave-el-segundo",
-      "rank": 2,
+      "rank": 3,
       "score": 103,
       "address": "Concord St near Franklin Ave",
       "city": "El Segundo",
@@ -195,7 +274,7 @@
     },
     {
       "id": "415-herondo-st-the-gallery-at-playa-pacifica-hermosa-beach",
-      "rank": 3,
+      "rank": 4,
       "score": 95,
       "address": "415 Herondo St (The Gallery at Playa Pacifica)",
       "city": "Hermosa Beach",
@@ -273,7 +352,7 @@
     },
     {
       "id": "59277309",
-      "rank": 4,
+      "rank": 5,
       "score": 93,
       "address": "520 Esplanade APT D",
       "city": "Redondo Beach",
@@ -351,7 +430,7 @@
     },
     {
       "id": "616-esplanade-elements-616-redondo-beach",
-      "rank": 5,
+      "rank": 6,
       "score": 90,
       "address": "616 Esplanade (Elements 616)",
       "city": "Redondo Beach",
@@ -429,7 +508,7 @@
     },
     {
       "id": "2089514899",
-      "rank": 6,
+      "rank": 7,
       "score": 88,
       "address": "200 Virginia St APT 2",
       "city": "El Segundo",
@@ -507,8 +586,86 @@
       "source": "zillow"
     },
     {
+      "id": "2061764862",
+      "rank": 8,
+      "score": 86,
+      "address": "60 10th St",
+      "city": "Hermosa Beach",
+      "lat": 33.86038,
+      "lng": -118.39997,
+      "rent_usd": 6100,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1000,
+      "type": "SINGLE_FAMILY",
+      "url": "https://www.zillow.com/homedetails/60-10th-St-Hermosa-Beach-CA-90254/2061764862_zpid/",
+      "walk_min_to_beach": 3,
+      "drive_min_to_spacex": 16,
+      "cats_ok": true,
+      "parking": "1-car attached garage only; description says a Hermosa street parking permit can be bought for anything else",
+      "garage": true,
+      "yard": "Outdoor patio for BBQ and a fire pit (no yard mentioned)",
+      "notes": "Listed on Zillow 2026-12-09 at $6,100, about $1,600 over budget. Fully remodeled 2-bed, 2-bath place half a block from the Strand and one block from the Hermosa Pier, with an outdoor patio, in-unit washer/dryer, and a small dog or cat allowed. Parking is only a 1-car garage, which falls short of 2 cars plus a motorcycle. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Beach Living in World Famous Hermosa Beach \nhalf a block to the Strand and One Block to Hermosa Pier\nThis property is completely remodeled. \nNew LVP Floors\nNew Paint\nNew Light Fixtures\nNew Windows\nNew Kitchen Cabinets and Cesar Stone Countertops\nKitchen comes with Refrigerator and Gas Range\nEat In Kitchen with Dining area with Great Storage\nStackable Washer and Dryer Included\nOutdoor patio, perfect for BBQ, fire pit with family and friends\nand It Comes with a 1 Car garage\n\nSmall Dog or Cat with a $500.00 Pet Deposit\nNo Smoking on the Property \nTenant pays Gas, Electric, Cable, Internet and Renters Insurance\nTenant can also purchase a parking permit from the City Of Hermosa Beach\n1 year lease\n700 Fico score or better\n$30 Credit Check Fee Per Applicant",
+      "description_notes": "Parking: 1-car attached garage only; tenant can buy a city street parking permit (Vishnu does not want to rely on street parking). Pets: small dog or cat OK with a $500 pet deposit. Outdoor: patio for BBQ and a fire pit. Stackable washer/dryer in unit. Available now. Tenant pays gas, electric, cable and internet; 1-year lease, 700+ FICO.",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "days_on_market": 0,
+      "listed_date": "2026-12-09",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.23,
+      "drive_km_to_spacex": 13.64,
+      "drive_min_to_spacex_rush": 22,
+      "score_breakdown": {
+        "base": 50,
+        "rent": -10,
+        "beach_walk": 20,
+        "drive_rush": 3,
+        "home_type": 10,
+        "size": 0,
+        "baths": 0,
+        "cats": 5,
+        "parking": -8,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Hermosa Beach 8th St / The Strand",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "2061764862",
+      "photos": [
+        {
+          "src": "/media/housing/2061764862/1.webp",
+          "thumb": "/media/housing/2061764862/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/40ee9e427a07eaa82c0085b2aca49f10-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2061764862/2.webp",
+          "thumb": "/media/housing/2061764862/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/f6983944bcd4878fe7ae91273d83ab4e-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2061764862/3.webp",
+          "thumb": "/media/housing/2061764862/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/50a393cc71d35a7696d2aa6dbd3753a6-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/40ee9e427a07eaa82c0085b2aca49f10-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/40ee9e427a07eaa82c0085b2aca49f10-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/f6983944bcd4878fe7ae91273d83ab4e-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/50a393cc71d35a7696d2aa6dbd3753a6-p_e.jpg"
+      ]
+    },
+    {
       "id": "20426381",
-      "rank": 7,
+      "rank": 9,
       "score": 86,
       "address": "1402 Prospect Ave",
       "city": "Hermosa Beach",
@@ -586,7 +743,7 @@
     },
     {
       "id": "20410417",
-      "rank": 8,
+      "rank": 10,
       "score": 86,
       "address": "1226 6th St",
       "city": "Hermosa Beach",
@@ -664,7 +821,7 @@
     },
     {
       "id": "2109481287",
-      "rank": 9,
+      "rank": 11,
       "score": 85,
       "address": "215 Avenue I Unit 204",
       "city": "Redondo Beach",
@@ -742,7 +899,7 @@
     },
     {
       "id": "20425829",
-      "rank": 10,
+      "rank": 12,
       "score": 84,
       "address": "1707 Pacific Coast Hwy Unit 215",
       "city": "Hermosa Beach",
@@ -821,7 +978,7 @@
     },
     {
       "id": "300-the-village-dr-ocean-club-redondo-beach",
-      "rank": 11,
+      "rank": 13,
       "score": 83,
       "address": "300 The Village Dr (Ocean Club)",
       "city": "Redondo Beach",
@@ -899,7 +1056,7 @@
     },
     {
       "id": "21320685",
-      "rank": 12,
+      "rank": 14,
       "score": 83,
       "address": "503 S Maria Ave",
       "city": "Redondo Beach",
@@ -977,7 +1134,7 @@
     },
     {
       "id": "466701993",
-      "rank": 13,
+      "rank": 15,
       "score": 81,
       "address": "1821 Pacific Coast Hwy #19A (Peppertree Apartments)",
       "city": "Hermosa Beach",
@@ -1055,7 +1212,7 @@
     },
     {
       "id": "21321539",
-      "rank": 14,
+      "rank": 16,
       "score": 80,
       "address": "428 Esplanade APT 103",
       "city": "Redondo Beach",
@@ -1134,7 +1291,7 @@
     },
     {
       "id": "21322936",
-      "rank": 15,
+      "rank": 17,
       "score": 79,
       "address": "709 Avenue D",
       "city": "Redondo Beach",
@@ -1212,8 +1369,86 @@
       ]
     },
     {
+      "id": "20425367",
+      "rank": 18,
+      "score": 79,
+      "address": "1228 20th St",
+      "city": "Hermosa Beach",
+      "lat": 33.870327,
+      "lng": -118.3905,
+      "rent_usd": 4695,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1435,
+      "type": "SINGLE_FAMILY",
+      "url": "https://www.zillow.com/homedetails/1228-20th-St-Hermosa-Beach-CA-90254/20425367_zpid/",
+      "walk_min_to_beach": 21,
+      "drive_min_to_spacex": 13,
+      "cats_ok": true,
+      "parking": "Double (2-car) attached garage; motorcycle room not mentioned",
+      "garage": true,
+      "yard": "unknown",
+      "notes": "Listed on Zillow 2026-12-09 at $4,695, slightly over budget. A 2-bed, 2-bath, 1,435 sq ft Hermosa house with a double garage, brick fireplace, freshly painted, and washer/dryer hookups; cats allowed per Zillow facts. Available Jan 12, 2027, which fits a January move. Yard or patio not described; confirm outdoor space and motorcycle room. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Introducing the Hermosa Beach 2 Bedroom Home, a stunning residence nestled in the sought-after location of Hermosa Beach, CA. This charming house offers a comfortable and stylish living space with its impeccable design and modern amenities. Step into the inviting kitchen, adorned with beautiful white shaker cabinets and sleek quartz countertops, creating a perfect space for culinary enthusiasts. The stainless steel appliances add a touch of elegance and functionality to this culinary haven. The cozy living room features a brick fireplace, providing a warm and inviting atmosphere for relaxation and gatherings. The double car garage ensures ample parking space and convenient storage. Dark wood floors throughout the house add a touch of sophistication and complement any decor. The entire house has been freshly painted, giving it a clean and vibrant look. Additionally, washer and dryer hookups are available, offering the convenience of in-house laundry facilities. Located in the desirable Hermosa Beach, this 2 bedroom, 2 bathroom home is perfect for those seeking a comfortable and modern living space. With its impeccable features and prime location, this residence is an ideal choice for anyone looking to enjoy the best of beachside living. Don't miss the opportunity to make this Hermosa Beach 2 Bedroom Home your own and experience the epitome of coastal living.",
+      "description_notes": "Parking: double-car attached garage; motorcycle not mentioned. Pets: Zillow facts list cats, dogs and small dogs. Outdoor space not described. Washer/dryer hookups only (bring your own). Available Jan 12, 2027. Deposit $4,000.",
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "days_on_market": 0,
+      "listed_date": "2026-12-09",
+      "recency_boost": 16,
+      "walk_km_to_beach": 1.59,
+      "drive_km_to_spacex": 11.62,
+      "drive_min_to_spacex_rush": 19,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 5,
+        "beach_walk": -25,
+        "drive_rush": 10,
+        "home_type": 10,
+        "size": 3,
+        "baths": 0,
+        "cats": 5,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Hermosa Beach 28th St / The Strand",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "20425367",
+      "photos": [
+        {
+          "src": "/media/housing/20425367/1.webp",
+          "thumb": "/media/housing/20425367/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/52e6978d11b628b42b3f31a5b8ee9283-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20425367/2.webp",
+          "thumb": "/media/housing/20425367/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/3a445014c6adbc600d95ecabf5903778-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20425367/3.webp",
+          "thumb": "/media/housing/20425367/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/9bc72423768cc3bab120ccd740e3f41c-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/52e6978d11b628b42b3f31a5b8ee9283-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/52e6978d11b628b42b3f31a5b8ee9283-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/3a445014c6adbc600d95ecabf5903778-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/9bc72423768cc3bab120ccd740e3f41c-p_e.jpg"
+      ]
+    },
+    {
       "id": "72107347",
-      "rank": 16,
+      "rank": 19,
       "score": 76,
       "address": "320 Concord St #B",
       "city": "El Segundo",
@@ -1291,7 +1526,7 @@
     },
     {
       "id": "343043687",
-      "rank": 17,
+      "rank": 20,
       "score": 71,
       "address": "524 N Juanita Ave APT 7",
       "city": "Redondo Beach",
@@ -1369,7 +1604,7 @@
     },
     {
       "id": "2086765069",
-      "rank": 18,
+      "rank": 21,
       "score": 63,
       "address": "1309 Beryl St APT C",
       "city": "Redondo Beach",
@@ -1448,7 +1683,7 @@
     },
     {
       "id": "21325941",
-      "rank": 19,
+      "rank": 22,
       "score": 41,
       "address": "388 Paseo De Gracia",
       "city": "Redondo Beach",
@@ -1522,85 +1757,6 @@
         "https://photos.zillowstatic.com/fp/8c93be825cbc5c78dac5e7c81d154813-p_e.jpg",
         "https://photos.zillowstatic.com/fp/7873067929b7c971e05410bb9e51406c-p_e.jpg",
         "https://photos.zillowstatic.com/fp/333617e7ed9969e782006856fb79498b-p_e.jpg"
-      ]
-    },
-    {
-      "id": "2110055899",
-      "rank": null,
-      "score": 108,
-      "address": "726 5th St",
-      "city": "Hermosa Beach",
-      "lat": 33.85838,
-      "lng": -118.39183,
-      "rent_usd": 4275,
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1200,
-      "type": "DUPLEX",
-      "url": "https://www.zillow.com/homedetails/726-5th-St-Hermosa-Beach-CA-90254/2110055899_zpid/",
-      "walk_min_to_beach": 13,
-      "drive_min_to_spacex": 15,
-      "cats_ok": true,
-      "parking": "Private attached 2-car garage with storage (Zillow facts: 2 attached garage spaces); motorcycle room not mentioned",
-      "garage": true,
-      "yard": "Peek-a-boo ocean-view balcony; Zillow facts list a patio (no private yard mentioned)",
-      "notes": "Listed on Zillow 2026-12-08 at $4,275, under budget. Front 2-bed, 2-bath unit a few blocks from the Hermosa beach with a private attached 2-car garage, in-unit washer/dryer, and cats allowed (Zillow facts: cats, small dogs). Confirm room for the motorcycle in or beside the garage and the move-in date. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. Taken off Zillow by 2026-12-09 (detail page shows no active rental listing; it no longer appears in rental search).",
-      "description": "Welcome to 726 5th St, where coastal living meets everyday convenience. This is a spacious 2-Bedroom, 2-Bath, ~1,200 Sq.Ft FRONT Unit in the heart of Hermosa Beach, offering a bright and comfortable home just blocks from the ocean. Step inside to an open living space designed for modern living, with NEW Paint, Lamniate Flooring, and a Peek-a-boo Ocean-view Balcony, perfect for relaxing after a long day. This functional layout includes two generously sized bedrooms, each with walk-in closets, and two full bathrooms both Newly updated with Quartz Countertops & New Vanities! This is the perfect set-up ideal for roommates, work-from-home living, or anyone wanting an extra room. Included for convenience is your own in-unit Washer & Dryer, PLUS Private 2-CAR GARAGE with great storage space. Walk or bike to the beach in minutes enjoy morning surf sessions, beach walks, or sunset views along The Strand. Just a short stroll to Hermosa Pier, shops, cafes, restaurants, gyms, and local nightlife. Close to neighborhood parks, including Noble Park and South Park. Easy access to major streets and transportation, making commuting simple while keeping you close to all the best Hermosa has to offer. Whether you're looking for a laid-back beach lifestyle, access to vibrant city amenities, or a quiet retreat near the coast, this 2-bedroom unit offers the perfect balance of comfort and location.",
-      "description_notes": "Parking: private attached 2-car garage with storage space; motorcycle not mentioned. Pets: Zillow facts list cats and small dogs. Outdoor: peek-a-boo ocean-view balcony (facts also list a patio), no yard mentioned. In-unit washer/dryer. Newly updated baths, new paint and laminate floors. Availability date not stated. Deposit $4,275.",
-      "status": "off_market",
-      "first_seen": "2026-12-08",
-      "days_on_market": 1,
-      "listed_date": "2026-12-08",
-      "recency_boost": 16,
-      "walk_km_to_beach": 0.98,
-      "drive_km_to_spacex": 12.57,
-      "drive_min_to_spacex_rush": 21,
-      "score_breakdown": {
-        "base": 50,
-        "rent": 15.75,
-        "beach_walk": 10,
-        "drive_rush": 3,
-        "home_type": 0,
-        "size": 3,
-        "baths": 0,
-        "cats": 5,
-        "parking": 5,
-        "unvetted": 0,
-        "freshness": 16
-      },
-      "nearest_beach_access": "Hermosa Beach 3rd St / The Strand",
-      "honorable_mention": false,
-      "honorable_mention_reason": "",
-      "zpid": "2110055899",
-      "type_note": "Zillow tags it MULTI_FAMILY and the description calls it the FRONT unit of the property, so it is a unit in a small multi-unit building rather than a standalone house.",
-      "photos": [
-        {
-          "src": "/media/housing/2110055899/1.webp",
-          "thumb": "/media/housing/2110055899/1.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/89c2510db0eaf9e3e056390417e5a285-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/2110055899/2.webp",
-          "thumb": "/media/housing/2110055899/2.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/b9287dbae9f008bad425699621a80399-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/2110055899/3.webp",
-          "thumb": "/media/housing/2110055899/3.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/ed6c8cab08173caac60966578b27a069-p_e.jpg"
-        }
-      ],
-      "photo_source_url": "https://photos.zillowstatic.com/fp/89c2510db0eaf9e3e056390417e5a285-p_e.jpg",
-      "photo_source_urls": [
-        "https://photos.zillowstatic.com/fp/89c2510db0eaf9e3e056390417e5a285-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/b9287dbae9f008bad425699621a80399-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/ed6c8cab08173caac60966578b27a069-p_e.jpg"
       ]
     },
     {
@@ -3940,6 +4096,85 @@
         "https://photos.zillowstatic.com/fp/90b899a16380df8775831907e335bf94-p_e.jpg",
         "https://photos.zillowstatic.com/fp/6144e162113b454c32160615adba5cba-p_e.jpg",
         "https://photos.zillowstatic.com/fp/94da6d51886cf0cd2ee7e7fcd62cb78b-p_e.jpg"
+      ]
+    },
+    {
+      "id": "20425105",
+      "rank": null,
+      "score": 42,
+      "address": "1522 Loma Dr",
+      "city": "Hermosa Beach",
+      "lat": 33.86529,
+      "lng": -118.39806,
+      "rent_usd": 4745,
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": 1161,
+      "type": "TOWNHOUSE",
+      "url": "https://www.zillow.com/homedetails/1522-Loma-Dr-Hermosa-Beach-CA-90254/20425105_zpid/",
+      "walk_min_to_beach": 6,
+      "drive_min_to_spacex": 15,
+      "cats_ok": false,
+      "parking": "2-car attached garage with an extra storage room; motorcycle room not mentioned",
+      "garage": true,
+      "yard": "Private patio off the top-floor living room plus a shared patio between the bedrooms; no yard",
+      "notes": "Listed on Zillow 2026-12-09 at $4,745. Front-facing multi-level townhouse two blocks from the Strand, just north of Pier Ave, with a 2-car garage plus a storage room, washer and dryer, west-facing ocean views and a private patio, available Jan 1, 2027. Zillow facts say no pets, so no cat unless the landlord makes an exception. Baths: the description says 2.5 (Zillow field says 3). Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Perfectly situated on quiet street in Hermosa Beach just north of Pier Avenue within walking distance to Hermosa Ave shops and restaurants! Front facing multi-level townhouse with a 2-car garage with additional storage room, laundry room with washer & dryer, 2 bedrooms, and 2 1/2 bathrooms, hardwood floors throughout, walk-in closets, shared patio between bedrooms on 2nd floor, and the top floor is an expansive living room with west facing ocean views, 2 sliding glass doors out to the private patio, gas fireplace with flat screen tv mounted above, open kitchen overlooking the living room and dining area with crystal chandelier, tons of sunlight, plantation shutters throughout, and each bedroom has a flat screen tv mounted in them. Tenant only pays gas & electric. Two blocks to strand/beach...great place to call home! \n\n \n\nAPPLICATION REQUIREMENTS\n\nProperty must be viewed in person before applying; application fees are non-refundable. Everyone 18+ who will reside at the property must submit a separate application.\n\nMinimum qualifications: 650+ FICO score, gross monthly income at least 3x the rent (combined if multiple applicants), no accounts in collections, and no evictions or bankruptcies in the past 5 years. Income verification requires the last 3 months of pay stubs and bank statements, submitted as PDFs downloaded directly from your bank app or bank account online.\n\nWe are an equal housing opportunity provider and comply with all federal, California, and local fair housing laws.",
+      "description_notes": "Parking: 2-car attached garage with an additional storage room; motorcycle not mentioned. Pets: Zillow facts say No Pets (description silent). Outdoor: private patio off the top-floor living room (ocean views) plus a shared patio between the bedrooms. Laundry room with washer and dryer. Available Jan 1, 2027. Tenant pays only gas and electric. Baths: description says 2.5, Zillow field says 3. Must view in person before applying; 650+ FICO, income 3x rent.",
+      "status": "rejected",
+      "first_seen": "2026-12-09",
+      "days_on_market": 0,
+      "listed_date": "2026-12-09",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.47,
+      "drive_km_to_spacex": 13.18,
+      "drive_min_to_spacex_rush": 21,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 5,
+        "beach_walk": 15,
+        "drive_rush": 3,
+        "home_type": 5,
+        "size": 3,
+        "baths": 0,
+        "cats": -60,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "Hermosa Beach 15th St / The Strand",
+      "honorable_mention": true,
+      "honorable_mention_reason": "A $4,745 ocean-view townhouse two blocks from the Hermosa beach with a 2-car garage, a private patio and a Jan 1 start, but Zillow says no pets, so it would need an exception for the cat.",
+      "zpid": "20425105",
+      "type_note": "Zillow tags it SINGLE_FAMILY, but the description calls it a front-facing multi-level townhouse.",
+      "photos": [
+        {
+          "src": "/media/housing/20425105/1.webp",
+          "thumb": "/media/housing/20425105/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/2c0a912058ec786657d4c1f057182b66-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20425105/2.webp",
+          "thumb": "/media/housing/20425105/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/5a0489f7e239ae2901e9aab4dc1b8863-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/20425105/3.webp",
+          "thumb": "/media/housing/20425105/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/a79cb202407dbddbea1b3bb689bb62fd-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/2c0a912058ec786657d4c1f057182b66-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/2c0a912058ec786657d4c1f057182b66-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/5a0489f7e239ae2901e9aab4dc1b8863-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/a79cb202407dbddbea1b3bb689bb62fd-p_e.jpg"
       ]
     },
     {
