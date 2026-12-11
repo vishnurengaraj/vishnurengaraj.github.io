@@ -1,0 +1,19 @@
+{
+  "id": "21305013753",
+  "stravaId": "21305013753",
+  "city": "la",
+  "title": "Night Run",
+  "type": "Run",
+  "date": "2026-12-10T00:00:00.000Z",
+  "distanceM": 6732.79,
+  "movingS": 2245,
+  "elevM": 6,
+  "mid": [
+    -118.333623,
+    33.887517
+  ],
+  "photos": [],
+  "companions": [],
+  "sample": false,
+  "elapsedS": 2324
+}
