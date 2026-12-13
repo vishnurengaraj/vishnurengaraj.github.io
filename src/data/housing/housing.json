@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:14:13-08:00",
+  "updated_at": "2026-12-12T22:42:54-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -281,7 +281,7 @@
       "city": "Hermosa Beach",
       "lat": 33.85411,
       "lng": -118.39494,
-      "rent_usd": 4045,
+      "rent_usd": 3994,
       "beds": 2,
       "baths": null,
       "sqft": null,
@@ -293,9 +293,9 @@
       "parking": "Garage lot and surface lot (spaces per unit not clearly stated)",
       "garage": true,
       "yard": "unknown",
-      "notes": "Cats allowed (confirm pet fees with leasing; the listing posts conflicting amounts). Garage and surface-lot parking, but spaces per unit are not clearly stated. In-unit laundry. 2-bed units available now from $4,045. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "notes": "Cats allowed (confirm pet fees with leasing; the listing posts conflicting amounts). Garage and surface-lot parking, but spaces per unit are not clearly stated. In-unit laundry. 2-bed units available now from $3,994 (unit P237, 2 bed / 2 bath, 910 sq ft; was $4,045 at the earlier check; larger 1,120 sq ft 2x2 units run $4,747-4,801). Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
       "description": "Luxury Living at The Gallery at Playa Pacifica\n\nTwo blocks from the beach and right next door to some of the city's best bars and restaurants, The Gallery at Playa Pacifica Apartments offers everything for those who crave an active and healthy California lifestyle. These homes are smoke free, pet friendly and feature everything from swimming pools to in-home washer and dryers for added convenience. The Gallery at Playa Pacifica Apartments is a beautiful residential community that defines the joys of living in Hermosa Beach.",
-      "description_notes": "The building has a garage lot and a surface lot; a listing badge says “Garage parking + 1,” but spaces per unit are not clearly stated, and motorcycle parking is not mentioned. Cats are allowed, up to two, though the posted fees conflict ($55 vs $110 monthly pet rent, and $500 vs $1,000 deposit — confirm with leasing). In-unit washer and dryer; 2-bed units are available now from $4,045, with no private outdoor space mentioned.",
+      "description_notes": "The building has a garage lot and a surface lot; a listing badge says “Garage parking + 1,” but spaces per unit are not clearly stated, and motorcycle parking is not mentioned. Cats are allowed, up to two, though the posted fees conflict ($55 vs $110 monthly pet rent, and $500 vs $1,000 deposit — confirm with leasing). In-unit washer and dryer; 2-bed units are available now from $3,994 (unit P237, 910 sq ft, per the Zillow building page re-checked 2026-12-12 evening; was $4,045), with no private outdoor space mentioned.",
       "status": "new",
       "first_seen": "2026-11-21",
       "days_on_market": null,
@@ -306,7 +306,7 @@
       "drive_min_to_spacex_rush": 21,
       "score_breakdown": {
         "base": 50,
-        "rent": 16.52,
+        "rent": 16.69,
         "beach_walk": 20,
         "drive_rush": 3,
         "home_type": 0,
@@ -2543,6 +2543,85 @@
         "https://photos.zillowstatic.com/fp/5a8d5db4d39b312a2ee41c28b1528f24-p_e.jpg",
         "https://photos.zillowstatic.com/fp/03a7dc8c8ba004facb9eed277663e952-p_e.jpg",
         "https://photos.zillowstatic.com/fp/046181ab919e4c63abab4d9b340dfebf-p_e.jpg"
+      ]
+    },
+    {
+      "id": "461190017",
+      "rank": null,
+      "score": 88,
+      "address": "702 Manhattan Beach Blvd #J",
+      "city": "Manhattan Beach",
+      "lat": 33.88652,
+      "lng": -118.405075,
+      "rent_usd": 4395,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1100,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/702-Manhattan-Beach-Blvd-J-Manhattan-Beach-CA-90266/461190017_zpid/",
+      "walk_min_to_beach": 11,
+      "drive_min_to_spacex": 13,
+      "cats_ok": "unknown",
+      "parking": "Private attached garage (space count not stated; parking capacity listed as 0/contact manager); motorcycle not mentioned",
+      "garage": true,
+      "yard": "Patio (per Zillow facts); no yard described",
+      "notes": "Zillow shows it as new today (0 days), but the price history shows it first listed for rent 2026-10-22 at $4,595, briefly removed Nov 13-20, and cut to $4,395 on 2026-12-02, so it is more than 14 days old (stale); it has also been listed on and off since March 2026 at $4,995. Remodeled 2-bed, 2-bath, 1,100 sq ft unit with hardwood floors and a private attached garage, 2 blocks from downtown MB and 4 blocks from the pier and Strand, at $4,395 (under budget). Pet policy: Zillow facts list only small dogs, so a cat is unconfirmed; ask. Garage size not stated, so 2 cars plus a motorcycle is doubtful. Shared laundry; patio. One-year minimum lease; possible move-in specials. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Remodeled unfurnished 2 bd, 2 ba, hardwood floors, private garage, walk 2 blocks to MB shops and restaurants, 4 blocks to the Pier, Beach and Strand. The only apartment building on the street (Highview) where neighboring houses sell for $5 million or more. Possible move-in specials. One year minimum lease. Call Leonard.\n\nOne year.",
+      "description_notes": "Parking: private attached garage per description and facts; number of spaces not stated (capacity 0 / contact manager), motorcycle not mentioned. Pets: Zillow facts say small dogs only; description silent on cats. Outdoor: patio per Zillow facts. Laundry: shared. One-year minimum lease, possible move-in specials. Deposit $4,395.",
+      "status": "stale",
+      "first_seen": "2026-12-12",
+      "days_on_market": 51,
+      "listed_date": "2026-10-22",
+      "recency_boost": 0,
+      "walk_km_to_beach": 0.8,
+      "drive_km_to_spacex": 11.25,
+      "drive_min_to_spacex_rush": 18,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 15.35,
+        "beach_walk": 10,
+        "drive_rush": 10,
+        "home_type": 0,
+        "size": 3,
+        "baths": 0,
+        "cats": 0,
+        "parking": 0,
+        "unvetted": 0,
+        "freshness": 0
+      },
+      "nearest_beach_access": "Manhattan Beach Pier / The Strand",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "461190017",
+      "type_note": "Unit in the Highview, a small apartment building on Manhattan Beach Blvd, not a standalone home.",
+      "photos": [
+        {
+          "src": "/media/housing/461190017/1.webp",
+          "thumb": "/media/housing/461190017/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/4f84435f825de1a8ff86918e538f6e98-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/461190017/2.webp",
+          "thumb": "/media/housing/461190017/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/535f8b2ede6d0cb7f30ba44650640c5f-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/461190017/3.webp",
+          "thumb": "/media/housing/461190017/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/3a922941c98dcd5bfabb86b10106f4b4-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/4f84435f825de1a8ff86918e538f6e98-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/4f84435f825de1a8ff86918e538f6e98-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/535f8b2ede6d0cb7f30ba44650640c5f-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/3a922941c98dcd5bfabb86b10106f4b4-p_e.jpg"
       ]
     },
     {
