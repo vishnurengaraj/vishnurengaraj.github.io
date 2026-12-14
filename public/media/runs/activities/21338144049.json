@@ -1,0 +1,38 @@
+{
+  "id": "21338144049",
+  "stravaId": "21338144049",
+  "city": "la",
+  "title": "Afternoon Hike",
+  "type": "Hike",
+  "date": "2026-12-13T00:00:00.000Z",
+  "distanceM": 12220.06,
+  "movingS": 10324,
+  "elevM": 470,
+  "mid": [
+    -118.098589,
+    34.243274
+  ],
+  "photos": [
+    {
+      "src": "/media/runs/photos/21338144049/1.webp",
+      "w": 1600,
+      "h": 1200,
+      "sample": false
+    },
+    {
+      "src": "/media/runs/photos/21338144049/2.webp",
+      "w": 1600,
+      "h": 1200,
+      "sample": false
+    },
+    {
+      "src": "/media/runs/photos/21338144049/3.webp",
+      "w": 1200,
+      "h": 1600,
+      "sample": false
+    }
+  ],
+  "companions": [],
+  "sample": false,
+  "elapsedS": 11515
+}
