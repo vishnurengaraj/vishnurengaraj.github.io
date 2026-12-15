@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:13-08:00",
+  "updated_at": "2026-12-14T22:48:27-08:00",
   "source": "shortlist",
   "criteria": {
     "beds_min": 2,
@@ -430,8 +430,168 @@
       ]
     },
     {
-      "id": "59277309",
+      "id": "467091043",
       "rank": 6,
+      "score": 89,
+      "address": "216-218 N Catalina Ave #218C (Catalina Residences)",
+      "city": "Redondo Beach",
+      "lat": 33.84433,
+      "lng": -118.39007,
+      "rent_usd": 4795,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/216-218-N-Catalina-Ave-218C-Redondo-Beach-CA-90277/467091043_zpid/",
+      "walk_min_to_beach": 6,
+      "drive_min_to_spacex": 15,
+      "cats_ok": "unknown",
+      "parking": "Parking available for an additional fee (count and type not stated); listing stresses ample street parking; motorcycle not mentioned",
+      "garage": false,
+      "yard": "Large private patio",
+      "notes": "Brand-new listing (2026-12-14). Lower-level 2 bed / 2 bath with two suite-style bedrooms in the same restored historic building as #218A, across from Czuleger Park and steps to the beach and the Redondo Pier. Large private patio, in-unit laundry, A/C. Off-street parking costs extra and the count is not stated, and the listing leans on street parking, so 2 cars plus a motorcycle is doubtful. Pet policy not stated; ask about a cat. $4,795, slightly over budget. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Kape Property Management is pleased to present this spacious lower-level 2 bedroom, 2 bathroom residence at 218 N Catalina, just steps from the Pacific.\n\nThis beautifully redesigned home has a brand-new luxury interior unlike anything else in Redondo Beach, in an unbeatable coastal location.\n\nInside, extra-high ceilings set an open, airy tone. The kitchen has high-end finishes and appliances. Each bedroom feels like its own suite, with a closet and a private spa-like bathroom with artisanal tile and luxury plumbing fixtures. A full in-unit laundry center adds everyday convenience.\n\nStep outside to a large private patio, perfect for BBQs, entertaining or relaxing in the coastal breeze.\n\nHighlights include:\n\nLarge patio, perfect for BBQ and entertaining\nTwo suite-style bedrooms, each with a closet and private bathroom\n2 spa-like full bathrooms\nFull in-unit laundry center\nAir conditioning and heating\nHigh-end kitchen\nExtra-high ceilings\nSteps to the ocean, Czuleger Park and the Redondo Beach Pier\nParking available for an additional fee\nAmple street parking available for residents\n\nCzuleger Park is right across the street, and its scenic walkway leads straight to the Redondo Beach Pier and waterfront.\n\nThe property is professionally managed, so you get peace of mind along with a lifestyle steps from the sand, the park and the best dining the South Bay has to offer.",
+      "description_notes": "Parking: \"available for an additional fee\", count not stated; \"ample street parking\" pitched (Zillow facts: contact manager, no garage). Pets: not mentioned. Outdoor: large private patio. Laundry: in unit. Steps to Czuleger Park and the pier.",
+      "status": "new",
+      "first_seen": "2026-12-14",
+      "days_on_market": 0,
+      "listed_date": "2026-12-14",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.46,
+      "drive_km_to_spacex": 12.78,
+      "drive_min_to_spacex_rush": 22,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 5,
+        "beach_walk": 15,
+        "drive_rush": 3,
+        "home_type": 0,
+        "size": 0,
+        "baths": 0,
+        "cats": 0,
+        "parking": 0,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "King Harbor / International Boardwalk",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "467091043",
+      "type_note": "Unit in Catalina Residences, a small historic multi-unit building at 216-218 N Catalina Ave (Kape Property Management), not a standalone home.",
+      "source": "zillow",
+      "photos": [
+        {
+          "src": "/media/housing/467091043/1.webp",
+          "thumb": "/media/housing/467091043/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/0052fc7f87014fff8ab08bd4955af81d-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/467091043/2.webp",
+          "thumb": "/media/housing/467091043/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/2bdcc07d3868b9bd402a733253c123d7-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/467091043/3.webp",
+          "thumb": "/media/housing/467091043/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/3be9f57fec635880ac87f8051d08b5c1-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/0052fc7f87014fff8ab08bd4955af81d-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/0052fc7f87014fff8ab08bd4955af81d-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/2bdcc07d3868b9bd402a733253c123d7-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/3be9f57fec635880ac87f8051d08b5c1-p_e.jpg"
+      ]
+    },
+    {
+      "id": "467091042",
+      "rank": 7,
+      "score": 89,
+      "address": "216-218 N Catalina Ave #218A (Catalina Residences)",
+      "city": "Redondo Beach",
+      "lat": 33.84433,
+      "lng": -118.39007,
+      "rent_usd": 4995,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/216-218-N-Catalina-Ave-218A-Redondo-Beach-CA-90277/467091042_zpid/",
+      "walk_min_to_beach": 6,
+      "drive_min_to_spacex": 15,
+      "cats_ok": "unknown",
+      "parking": "Parking included (number of spaces and type not stated; Zillow says contact manager); motorcycle not mentioned",
+      "garage": false,
+      "yard": "Private outdoor space in front and rear",
+      "notes": "Brand-new listing (2026-12-14). Ground-level 2 bed / 2 bath in a restored ~1895 historic building that lives like a single-family home (shares one wall), with ocean views, directly across from Czuleger Park, steps to the sand and the Redondo Pier. Chef's kitchen, in-unit laundry, A/C. Parking is included but the number of spaces is not stated, so ask about 2 cars plus a motorcycle. Pet policy not stated; ask about a cat. $4,995, about $500 over budget. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Kape Property Management is pleased to present this one-of-a-kind, ground-level 2 bedroom, 2 bathroom residence that lives like a single-family house and shares just one wall with a neighbor.\n\nExperience the marriage of 19th-century soul and 21st-century luxury at 218 N Catalina. Built in ~1895, this historic property has been fully restored on the outside and completely redesigned within. It pairs landmark character with a brand-new luxury interior unlike anything else in Redondo Beach.\n\nInside, extra-high ceilings open onto a stunning chef's kitchen that flows into the living area. The kitchen has custom black cabinetry, brass hardware and high-end appliances. Both full bathrooms feel like a spa, with artisanal tile and luxury plumbing fixtures. Every detail reflects a sophisticated, designer aesthetic.\n\nHighlights include:\n\n- Ocean views!\n- Fully restored historic exterior\n- Extra-high ceilings \n- Private outdoor space in front and rear\n- Parking included\n- In-unit laundry\n- Air conditioning and heating \n- Open-concept chef's kitchen\n- 2 spa-like full bathrooms\n- Directly across from Czuleger Park\n\nThe home sits in a prime coastal spot, with views of the Pacific Ocean and of the greenery of Czuleger Park right across the street. The park's scenic walkway leads straight to the Redondo Beach Pier and waterfront.\n\nThe property is professionally managed, so you get peace of mind along with its prestigious pedigree. Part of Redondo Beach history, steps from the sand, the park and the best dining the South Bay has to offer.",
+      "description_notes": "Parking: \"parking included\", count and type not stated (Zillow facts: contact manager, no garage). Pets: not mentioned. Outdoor: private outdoor space in front and rear. Laundry: in unit. Ocean views; across from Czuleger Park. Shares one wall with a neighbor.",
+      "status": "new",
+      "first_seen": "2026-12-14",
+      "days_on_market": 0,
+      "listed_date": "2026-12-14",
+      "recency_boost": 16,
+      "walk_km_to_beach": 0.46,
+      "drive_km_to_spacex": 12.78,
+      "drive_min_to_spacex_rush": 22,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 5,
+        "beach_walk": 15,
+        "drive_rush": 3,
+        "home_type": 0,
+        "size": 0,
+        "baths": 0,
+        "cats": 0,
+        "parking": 0,
+        "unvetted": 0,
+        "freshness": 16
+      },
+      "nearest_beach_access": "King Harbor / International Boardwalk",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "467091042",
+      "type_note": "Unit in Catalina Residences, a small historic multi-unit building at 216-218 N Catalina Ave (Kape Property Management), not a standalone home.",
+      "source": "zillow",
+      "photos": [
+        {
+          "src": "/media/housing/467091042/1.webp",
+          "thumb": "/media/housing/467091042/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/0052fc7f87014fff8ab08bd4955af81d-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/467091042/2.webp",
+          "thumb": "/media/housing/467091042/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/09d888ab4feefe3e7c388f66159b335d-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/467091042/3.webp",
+          "thumb": "/media/housing/467091042/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/d7d70df366b912875f78cc480cfd6b4c-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/0052fc7f87014fff8ab08bd4955af81d-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/0052fc7f87014fff8ab08bd4955af81d-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/09d888ab4feefe3e7c388f66159b335d-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/d7d70df366b912875f78cc480cfd6b4c-p_e.jpg"
+      ]
+    },
+    {
+      "id": "59277309",
+      "rank": 8,
       "score": 85,
       "address": "520 Esplanade APT D",
       "city": "Redondo Beach",
@@ -509,7 +669,7 @@
     },
     {
       "id": "2109481287",
-      "rank": 7,
+      "rank": 9,
       "score": 85,
       "address": "215 Avenue I Unit 204",
       "city": "Redondo Beach",
@@ -587,7 +747,7 @@
     },
     {
       "id": "20425829",
-      "rank": 8,
+      "rank": 10,
       "score": 84,
       "address": "1707 Pacific Coast Hwy Unit 215",
       "city": "Hermosa Beach",
@@ -666,7 +826,7 @@
     },
     {
       "id": "300-the-village-dr-ocean-club-redondo-beach",
-      "rank": 9,
+      "rank": 11,
       "score": 83,
       "address": "300 The Village Dr (Ocean Club)",
       "city": "Redondo Beach",
@@ -744,7 +904,7 @@
     },
     {
       "id": "20426381",
-      "rank": 10,
+      "rank": 12,
       "score": 82,
       "address": "1402 Prospect Ave",
       "city": "Hermosa Beach",
@@ -822,7 +982,7 @@
     },
     {
       "id": "20410417",
-      "rank": 11,
+      "rank": 13,
       "score": 82,
       "address": "1226 6th St",
       "city": "Hermosa Beach",
@@ -900,7 +1060,7 @@
     },
     {
       "id": "466701993",
-      "rank": 12,
+      "rank": 14,
       "score": 81,
       "address": "1821 Pacific Coast Hwy #19A (Peppertree Apartments)",
       "city": "Hermosa Beach",
@@ -978,7 +1138,7 @@
     },
     {
       "id": "2061764862",
-      "rank": 13,
+      "rank": 15,
       "score": 78,
       "address": "60 10th St",
       "city": "Hermosa Beach",
@@ -1056,7 +1216,7 @@
     },
     {
       "id": "21322936",
-      "rank": 14,
+      "rank": 16,
       "score": 75,
       "address": "709 Avenue D",
       "city": "Redondo Beach",
@@ -1135,7 +1295,7 @@
     },
     {
       "id": "21320685",
-      "rank": 15,
+      "rank": 17,
       "score": 75,
       "address": "503 S Maria Ave",
       "city": "Redondo Beach",
@@ -1213,7 +1373,7 @@
     },
     {
       "id": "72107347",
-      "rank": 16,
+      "rank": 18,
       "score": 72,
       "address": "320 Concord St #B",
       "city": "El Segundo",
@@ -1291,7 +1451,7 @@
     },
     {
       "id": "20425367",
-      "rank": 17,
+      "rank": 19,
       "score": 71,
       "address": "1228 20th St",
       "city": "Hermosa Beach",
@@ -1369,7 +1529,7 @@
     },
     {
       "id": "343043687",
-      "rank": 18,
+      "rank": 20,
       "score": 67,
       "address": "524 N Juanita Ave APT 7",
       "city": "Redondo Beach",
@@ -1447,7 +1607,7 @@
     },
     {
       "id": "20392251",
-      "rank": 19,
+      "rank": 21,
       "score": 65,
       "address": "770 W Imperial Ave Unit 80",
       "city": "El Segundo",
@@ -1526,7 +1686,7 @@
     },
     {
       "id": "2086765069",
-      "rank": 20,
+      "rank": 22,
       "score": 55,
       "address": "1309 Beryl St APT C",
       "city": "Redondo Beach",
@@ -1605,7 +1765,7 @@
     },
     {
       "id": "21325941",
-      "rank": 21,
+      "rank": 23,
       "score": 37,
       "address": "388 Paseo De Gracia",
       "city": "Redondo Beach",
@@ -3578,6 +3738,84 @@
       ]
     },
     {
+      "id": "2118591200",
+      "rank": null,
+      "score": 75,
+      "address": "128 Palos Verdes Blvd Apt 2",
+      "city": "Redondo Beach",
+      "lat": 33.817146,
+      "lng": -118.3838,
+      "rent_usd": 4500,
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "type": "APARTMENT",
+      "url": "https://www.zillow.com/homedetails/128-Palos-Verdes-Blvd-APT-2-Redondo-Beach-CA-90277/2118591200_zpid/",
+      "walk_min_to_beach": 13,
+      "drive_min_to_spacex": 19,
+      "cats_ok": "unknown",
+      "parking": "Private garage plus a dedicated spot in front (2 off-street spaces)",
+      "garage": true,
+      "yard": "Private patio",
+      "notes": "Available now. Price cut to $4,500 on 2026-12-14 (was $4,795). Private garage plus a dedicated spot in front (2 off-street spaces); confirm whether a motorcycle also fits. Pet policy not stated; ask about a cat. Private patio and in-unit laundry. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
+      "description": "Coastal Luxury in Hollywood Riviera | 128 Palos Verdes Blvd, Unit 2, Redondo Beach | $4,795/mo | Available Now\n\nExperience elevated beach-town living in this bright 2-bedroom, 2-bathroom residence with a private patio and peek-a-boo ocean views in South Redondo's premier Hollywood Riviera. Available now, every detail exudes luxury, featuring individual climate control in each bedroom and the living room, a sleek kitchen with brand-new appliances, and in-unit laundry with a brand-new washer and dryer. Parking is effortless with a private garage plus a dedicated spot right in front.\n\nSituated 0.5 miles from Riviera Village's upscale boutiques and 0.7 miles from the sand at Torrance and Redondo Beach, you are steps from the South Bay's best dining. Savor handmade pasta at Bettolino Kitchen, fresh seafood at Salt & Pearl, or patio dining at H.T. Grill and Riviera Mexican Grill.\nSchedule a private tour today to claim this coastal sanctuary! Situated 0.5 miles from Riviera Village's u...",
+      "description_notes": "A private garage plus a dedicated spot in front (two off-street spaces); motorcycle parking is not mentioned. Pet policy is not stated; there is a private patio and in-unit laundry with a new washer and dryer. Available now.",
+      "status": "stale",
+      "first_seen": "2026-11-21",
+      "days_on_market": 25,
+      "listed_date": "2026-11-19",
+      "recency_boost": 0,
+      "walk_km_to_beach": 0.95,
+      "drive_km_to_spacex": 16.4,
+      "drive_min_to_spacex_rush": 26,
+      "score_breakdown": {
+        "base": 50,
+        "rent": 15,
+        "beach_walk": 10,
+        "drive_rush": -5,
+        "home_type": 0,
+        "size": 0,
+        "baths": 0,
+        "cats": 0,
+        "parking": 5,
+        "unvetted": 0,
+        "freshness": 0
+      },
+      "nearest_beach_access": "Esplanade beach access (Knob Hill area)",
+      "honorable_mention": false,
+      "honorable_mention_reason": "",
+      "zpid": "2118591200",
+      "photos": [
+        {
+          "src": "/media/housing/2118591200/1.webp",
+          "thumb": "/media/housing/2118591200/1.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/2e2df08c8c9d86ac7e2c00103bcc5546-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2118591200/2.webp",
+          "thumb": "/media/housing/2118591200/2.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/738e99fea7b1801b37cdd3ae69716fdb-p_e.jpg"
+        },
+        {
+          "src": "/media/housing/2118591200/3.webp",
+          "thumb": "/media/housing/2118591200/3.thumb.webp",
+          "w": 596,
+          "h": 446,
+          "source": "https://photos.zillowstatic.com/fp/7bd7259e1f7b0690c1162804fba5b4d1-p_e.jpg"
+        }
+      ],
+      "photo_source_url": "https://photos.zillowstatic.com/fp/2e2df08c8c9d86ac7e2c00103bcc5546-p_e.jpg",
+      "photo_source_urls": [
+        "https://photos.zillowstatic.com/fp/2e2df08c8c9d86ac7e2c00103bcc5546-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/738e99fea7b1801b37cdd3ae69716fdb-p_e.jpg",
+        "https://photos.zillowstatic.com/fp/7bd7259e1f7b0690c1162804fba5b4d1-p_e.jpg"
+      ]
+    },
+    {
       "id": "2105932302",
       "rank": null,
       "score": 71,
@@ -3809,84 +4047,6 @@
         "https://photos.zillowstatic.com/fp/550fe39e5737a6d9ede0f7eba89a2ec5-p_e.jpg",
         "https://photos.zillowstatic.com/fp/2c8041c1bffb7571ea2a8f88ae28974b-p_e.jpg",
         "https://photos.zillowstatic.com/fp/c522365d0054d15e9f6c0848ea45e78a-p_e.jpg"
-      ]
-    },
-    {
-      "id": "2118591200",
-      "rank": null,
-      "score": 65,
-      "address": "128 Palos Verdes Blvd Apt 2",
-      "city": "Redondo Beach",
-      "lat": 33.817146,
-      "lng": -118.3838,
-      "rent_usd": 4795,
-      "beds": 2,
-      "baths": 2,
-      "sqft": null,
-      "type": "APARTMENT",
-      "url": "https://www.zillow.com/homedetails/128-Palos-Verdes-Blvd-APT-2-Redondo-Beach-CA-90277/2118591200_zpid/",
-      "walk_min_to_beach": 13,
-      "drive_min_to_spacex": 19,
-      "cats_ok": "unknown",
-      "parking": "Private garage plus a dedicated spot in front (2 off-street spaces)",
-      "garage": true,
-      "yard": "Private patio",
-      "notes": "Available now. Private garage plus a dedicated spot in front (2 off-street spaces); confirm whether a motorcycle also fits. Pet policy not stated; ask about a cat. Private patio and in-unit laundry. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring.",
-      "description": "Coastal Luxury in Hollywood Riviera | 128 Palos Verdes Blvd, Unit 2, Redondo Beach | $4,795/mo | Available Now\n\nExperience elevated beach-town living in this bright 2-bedroom, 2-bathroom residence with a private patio and peek-a-boo ocean views in South Redondo's premier Hollywood Riviera. Available now, every detail exudes luxury, featuring individual climate control in each bedroom and the living room, a sleek kitchen with brand-new appliances, and in-unit laundry with a brand-new washer and dryer. Parking is effortless with a private garage plus a dedicated spot right in front.\n\nSituated 0.5 miles from Riviera Village's upscale boutiques and 0.7 miles from the sand at Torrance and Redondo Beach, you are steps from the South Bay's best dining. Savor handmade pasta at Bettolino Kitchen, fresh seafood at Salt & Pearl, or patio dining at H.T. Grill and Riviera Mexican Grill.\nSchedule a private tour today to claim this coastal sanctuary! Situated 0.5 miles from Riviera Village's u...",
-      "description_notes": "A private garage plus a dedicated spot in front (two off-street spaces); motorcycle parking is not mentioned. Pet policy is not stated; there is a private patio and in-unit laundry with a new washer and dryer. Available now.",
-      "status": "stale",
-      "first_seen": "2026-11-21",
-      "days_on_market": 25,
-      "listed_date": "2026-11-19",
-      "recency_boost": 0,
-      "walk_km_to_beach": 0.95,
-      "drive_km_to_spacex": 16.4,
-      "drive_min_to_spacex_rush": 26,
-      "score_breakdown": {
-        "base": 50,
-        "rent": 5,
-        "beach_walk": 10,
-        "drive_rush": -5,
-        "home_type": 0,
-        "size": 0,
-        "baths": 0,
-        "cats": 0,
-        "parking": 5,
-        "unvetted": 0,
-        "freshness": 0
-      },
-      "nearest_beach_access": "Esplanade beach access (Knob Hill area)",
-      "honorable_mention": false,
-      "honorable_mention_reason": "",
-      "zpid": "2118591200",
-      "photos": [
-        {
-          "src": "/media/housing/2118591200/1.webp",
-          "thumb": "/media/housing/2118591200/1.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/2e2df08c8c9d86ac7e2c00103bcc5546-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/2118591200/2.webp",
-          "thumb": "/media/housing/2118591200/2.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/738e99fea7b1801b37cdd3ae69716fdb-p_e.jpg"
-        },
-        {
-          "src": "/media/housing/2118591200/3.webp",
-          "thumb": "/media/housing/2118591200/3.thumb.webp",
-          "w": 596,
-          "h": 446,
-          "source": "https://photos.zillowstatic.com/fp/7bd7259e1f7b0690c1162804fba5b4d1-p_e.jpg"
-        }
-      ],
-      "photo_source_url": "https://photos.zillowstatic.com/fp/2e2df08c8c9d86ac7e2c00103bcc5546-p_e.jpg",
-      "photo_source_urls": [
-        "https://photos.zillowstatic.com/fp/2e2df08c8c9d86ac7e2c00103bcc5546-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/738e99fea7b1801b37cdd3ae69716fdb-p_e.jpg",
-        "https://photos.zillowstatic.com/fp/7bd7259e1f7b0690c1162804fba5b4d1-p_e.jpg"
       ]
     },
     {
@@ -4496,12 +4656,12 @@
     {
       "id": "2076871105",
       "rank": null,
-      "score": 29,
+      "score": 30,
       "address": "613 N Juanita Ave #1",
       "city": "Redondo Beach",
       "lat": 33.850475,
       "lng": -118.38498,
-      "rent_usd": 4195,
+      "rent_usd": 3995,
       "beds": 3,
       "baths": 2,
       "sqft": 1625,
@@ -4513,8 +4673,8 @@
       "parking": "Detached private 2-car garage",
       "garage": true,
       "yard": "Patio and balcony",
-      "notes": "No pets allowed. Detached private 2-car garage; motorcycle parking is not mentioned. Expansive balcony from two bedrooms, and the listing also tags a patio. Shared laundry; garbage included. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. Price dropped from $4,350 to $4,195 on 2026-11-23; the listing still says no pets.",
-      "description": "Don't miss the opportunity to make this spacious, two-story townhouse-style residence your home! This beautifully updated 3-bedroom, 2-bathroom unit features a fresh, modern interior with elegant light bone-colored walls, crisp white trim, and brand-new light tan wood-look luxury vinyl plank flooring throughout.\n\nThe kitchen has been refreshed with brand-new quartz countertops and stainless steel appliances, creating a clean, contemporary space perfect for everyday living and entertaining. The spacious layout offers one full bathroom and a primary bedroom with its own private bathroom featuring a shower stall.\n\nEnjoy the added luxury of an expansive balcony accessible from two separate bedrooms, providing the perfect outdoor retreat to relax and take in the refreshing coastal breezes. Additional conveniences include a detached, private two-car garage.\n\nIdeally located just a 7-minute drive from the Redondo Beach Pier and approximately one mile from the beautiful shores of Hermosa Beach. Redondo Shores Shopping Center is also just a 9-minute walk away, offering convenient access to grocery stores, restaurants, shopping, and everyday essentials.\n\nEnjoy spacious townhouse-style living, modern upgrades, and the best of coastal living all in one place!\n\n*Sorry, no pets allowed.*\n\nApplication Fee: $50 per adult 18+\n\nResident Benefits $10 per month included in rent price\n\n11 months\nGarbage included\n\n4+ Inch Base Boards\nGarage Detached\nGardener\nLarge Bedrooms\nLaundry\nNew Carpet\nOn Street Parking\nQuartz\nRange Oven\nShower Doors\nTrash\nVinyl Planks",
+      "notes": "No pets allowed. Price cut to $3,995 on 2026-12-14 (was $4,195; listed at $4,350 on 2026-11-14); move-in special of $1,000 off the second month. Detached private 2-car garage; motorcycle parking is not mentioned. Expansive balcony from two bedrooms, and the listing also tags a patio. Shared laundry; garbage included. Walk times are OSRM pedestrian routes to the nearest beach access; drive times are OSRM free-flow, with a ×1.4 rush-hour estimate used for scoring. Price dropped from $4,350 to $4,195 on 2026-11-23; the listing still says no pets.",
+      "description": "MOVE IN SPECIAL: $1000 OFF SECOND MONTH'S RENT\n\nDon't miss the opportunity to make this spacious, two-story townhouse-style residence your home! This beautifully updated 3-bedroom, 2-bathroom unit features a fresh, modern interior with elegant light bone-colored walls, crisp white trim, and brand-new light tan wood-look luxury vinyl plank flooring throughout.\n\nThe kitchen has been refreshed with brand-new quartz countertops and stainless steel appliances, creating a clean, contemporary space perfect for everyday living and entertaining. The spacious layout offers one full bathroom and a primary bedroom with its own private bathroom featuring a shower stall.\n\nEnjoy the added luxury of an expansive balcony accessible from two separate bedrooms, providing the perfect outdoor retreat to relax and take in the refreshing coastal breezes. Additional conveniences include a detached, private two-car garage.\n\nIdeally located just a 7-minute drive from the Redondo Beach Pier and approximately one mile from the beautiful shores of Hermosa Beach. Redondo Shores Shopping Center is also just a 9-minute walk away, offering convenient access to grocery stores, restaurants, shopping, and everyday essentials.\n\nEnjoy spacious townhouse-style living, modern upgrades, and the best of coastal living all in one place!\n\n*Sorry, no pets allowed.*\n\nApplication Fee: $50 per adult 18+\n\nResident Benefits $10 per month included in rent price\n\n11 months\nGarbage included\n\n4+ Inch Base Boards\nGarage Detached\nGardener\nLarge Bedrooms\nLaundry\nNew Carpet\nOn Street Parking\nQuartz\nRange Oven\nShower Doors\nTrash\nVinyl Planks",
       "description_notes": "A detached private two-car garage; motorcycle parking is not mentioned, though the amenity list also includes on-street parking. No pets allowed; there is an expansive balcony from two bedrooms, and the listing also tags a patio. Laundry is listed as a building amenity (shared, per the facts); garbage is included.",
       "status": "rejected",
       "first_seen": "2026-11-21",
@@ -4526,7 +4686,7 @@
       "drive_min_to_spacex_rush": 20,
       "score_breakdown": {
         "base": 50,
-        "rent": 16.02,
+        "rent": 16.68,
         "beach_walk": 5,
         "drive_rush": 10,
         "home_type": 0,
@@ -4539,7 +4699,7 @@
       },
       "nearest_beach_access": "King Harbor / Seaside Lagoon",
       "honorable_mention": true,
-      "honorable_mention_reason": "No pets allowed, but it has a detached private 2-car garage, a patio and balcony, and 1,625 sq ft for $4,195.",
+      "honorable_mention_reason": "No pets allowed, but it has a detached private 2-car garage, a patio and balcony, and 1,625 sq ft for $3,995.",
       "zpid": "2076871105",
       "photos": [
         {
