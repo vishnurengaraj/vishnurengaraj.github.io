@@ -2,7 +2,9 @@
  * /training key-session rule. Pure function tests; no browser page.
  * Run: npx playwright test qa/training-rules.spec.js --project=chromium
  */
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
+import { parseCsv } from "../scripts/travel/csv.mjs";
 import { expect, test } from "@playwright/test";
 import { keySession, weekDates, weekProgress } from "../src/training/progress.js";
 
@@ -87,6 +89,61 @@ test.describe("key session rule", () => {
         expect(a.ft).toBe(s.elevation_ft);
         expect(a.date).toBe(s.date);
       }
+    }
+  });
+
+  test("built data: morning check-ins come from daily-log or API summaries, never invented", () => {
+    test.skip(!existsSync("/workspace/garmin/daily-log.csv"), "Garmin sources only exist on the build box");
+    const data = JSON.parse(readFileSync(new URL("../src/data/training/training.json", import.meta.url), "utf8"));
+    const rows = parseCsv(readFileSync("/workspace/garmin/daily-log.csv", "utf8")).filter((r) => r.length > 1);
+    const head = rows[0];
+    const col = (name) => head.indexOf(name);
+    const num = (r, name) => {
+      const v = r[col(name)];
+      return v === "" || v == null ? null : +v;
+    };
+    const fromRow = (r) => ({
+      score: num(r, "training_readiness_score"),
+      hrv: num(r, "hrv_7d_avg_ms"),
+      sleep: num(r, "sleep_score"),
+      sleepMin: num(r, "sleep_duration_min"),
+      rhr: num(r, "resting_hr_bpm"),
+    });
+    const daily = new Map();
+    for (const r of rows.slice(1)) daily.set(r[col("date")], fromRow(r));
+    const api = new Map();
+    const apiDir = "/workspace/garmin/api";
+    if (existsSync(apiDir)) {
+      for (const name of readdirSync(apiDir)) {
+        const match = /^(\d{4}-\d{2}-\d{2})\.summary\.json$/.exec(name);
+        if (!match) continue;
+        const summary = JSON.parse(readFileSync(path.join(apiDir, name), "utf8"));
+        const row = summary.daily_row;
+        if (!row || (row.date && row.date !== match[1])) continue;
+        const val = (k) => (row[k] === "" || row[k] == null ? null : +row[k]);
+        api.set(match[1], {
+          score: val("training_readiness_score"),
+          hrv: val("hrv_7d_avg_ms"),
+          sleep: val("sleep_score"),
+          sleepMin: val("sleep_duration_min"),
+          rhr: val("resting_hr_bpm"),
+        });
+      }
+    }
+    for (const [date, r] of Object.entries(data.ready)) {
+      expect(date <= data.asOf).toBe(true);
+      const src = daily.has(date) ? daily.get(date) : api.get(date);
+      expect(src, `no source for ${date}`).toBeTruthy();
+      expect(r.score).toBe(src.score);
+      expect(r.hrv).toBe(src.hrv);
+      expect(r.sleep).toBe(src.sleep);
+      expect(r.sleepMin).toBe(src.sleepMin);
+      expect(r.rhr).toBe(src.rhr);
+      if (src.score == null) expect(r.level).toBe("");
+    }
+    // Dates with no daily-log row and no API summary must not appear.
+    for (const date of ["2026-12-01", "2026-12-02", "2026-12-04"]) {
+      if (!daily.has(date) && !api.has(date)) expect(data.ready[date], date).toBeUndefined();
     }
   });
 });

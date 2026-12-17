@@ -27,9 +27,11 @@ const when = computed(() => (props.date < props.m.asOf ? "past" : props.date ===
     <template v-if="r">
       <h3 class="dd-h">Morning check-in</h3>
       <p class="ready-line num">
-        Readiness {{ r.score }}<template v-if="r.level"> ({{ r.level }})</template>
-        <template v-if="r.hrv"> · HRV 7-day {{ r.hrv }} ms</template>
-        <template v-if="r.sleep"> · Sleep {{ r.sleep }}, {{ sleepText(r.sleepMin) }}</template>
+        <template v-if="r.score != null">Readiness {{ r.score }}<template v-if="r.level"> ({{ r.level }})</template></template>
+        <template v-else>Readiness unavailable</template>
+        <template v-if="r.hrv"> · HRV 7-day {{ r.hrv }} ms<template v-if="r.hrvStatus">, {{ r.hrvStatus.toLowerCase() }}</template></template>
+        <template v-if="r.sleep"> · Sleep {{ r.sleep }}<template v-if="r.sleepMin != null">, {{ sleepText(r.sleepMin) }}</template></template>
+        <template v-if="r.rhr"> · RHR {{ r.rhr }}</template>
       </p>
     </template>
   </div>
