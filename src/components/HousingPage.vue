@@ -2,7 +2,6 @@
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { useHead } from "@unhead/vue";
-import data from "../data/housing/housing.json";
 import { occlusionPadding } from "../runs/frame.js";
 import {
   HIDDEN_STATUSES,
@@ -40,7 +39,30 @@ import {
   walkMapsUrl,
   driveMapsUrl,
 } from "../housing/format.js";
+import {
+  AREAS,
+  areaFocus,
+  areaFromQuery,
+  areaHref,
+  areaQuery,
+  formatTrail,
+  loadRedmond,
+  redmondCriteria,
+  redmondPlaces,
+  redmondView,
+  sourceHost,
+} from "../housing/areas.js";
 import "../styles/housing.css";
+
+const props = defineProps({
+  data: { type: Object, required: true },
+  areaId: { type: String, default: "southbay" },
+  notice: { type: String, default: "" },
+});
+// HousingRoute remounts this component (keyed by area) on every switch, so plain constants are safe.
+const data = props.data;
+const isRedmond = props.areaId === "redmond";
+const rv = isRedmond ? redmondView(data) : null;
 
 const route = useRoute();
 const router = useRouter();
@@ -58,25 +80,51 @@ const openCount = allListings.filter((l) => !isHiddenStatus(l.status)).length;
 const hiddenCount = allListings.length - openCount;
 const maxAge = Number(data.criteria?.max_listing_age_days) || 14;
 const sortKey = ref("rank");
-const sortOptions = [
-  { id: "rank", label: "Rank" },
-  { id: "score", label: "Score" },
-  { id: "rent", label: "Rent" },
-  { id: "walk", label: "Walk to beach" },
-  { id: "drive", label: "Drive to SpaceX" },
-];
-const rentCaps = [
-  { id: "any", label: "Any", value: null },
-  { id: "3500", label: "$3,500", value: 3500 },
-  { id: "4000", label: "$4,000", value: 4000 },
-  { id: "4500", label: "$4,500", value: 4500 },
-];
-const walkCaps = [
-  { id: "any", label: "Any", value: null },
-  { id: "10", label: "10 min", value: 10 },
-  { id: "15", label: "15 min", value: 15 },
-  { id: "20", label: "20 min", value: 20 },
-];
+const sortOptions = isRedmond
+  ? [
+      { id: "rank", label: "Rank" },
+      { id: "score", label: "Score" },
+      { id: "rent", label: "Rent" },
+      { id: "commute", label: "Rush-hour drive to SpaceX" },
+      { id: "seattle", label: "Drive to Seattle" },
+      { id: "trail", label: "Walk to a trail" },
+    ]
+  : [
+      { id: "rank", label: "Rank" },
+      { id: "score", label: "Score" },
+      { id: "rent", label: "Rent" },
+      { id: "walk", label: "Walk to beach" },
+      { id: "drive", label: "Drive to SpaceX" },
+    ];
+const rentCaps = isRedmond
+  ? [
+      { id: "any", label: "Any", value: null },
+      { id: "2000", label: "$2,000", value: 2000 },
+      { id: "2500", label: "$2,500", value: 2500 },
+      { id: "3000", label: "$3,000", value: 3000 },
+    ]
+  : [
+      { id: "any", label: "Any", value: null },
+      { id: "3500", label: "$3,500", value: 3500 },
+      { id: "4000", label: "$4,000", value: 4000 },
+      { id: "4500", label: "$4,500", value: 4500 },
+    ];
+const walkCaps = isRedmond
+  ? [
+      { id: "any", label: "Any", value: null },
+      { id: "15", label: "15 min", value: 15 },
+      { id: "20", label: "20 min", value: 20 },
+      { id: "25", label: "25 min", value: 25 },
+    ]
+  : [
+      { id: "any", label: "Any", value: null },
+      { id: "10", label: "10 min", value: 10 },
+      { id: "15", label: "15 min", value: 15 },
+      { id: "20", label: "20 min", value: 20 },
+    ];
+const walkField = isRedmond ? "drive_min_to_spacex_rush" : "walk_min_to_beach";
+const walkLegend = isRedmond ? "Max rush-hour drive to SpaceX" : "Max walk to beach";
+const walkName = isRedmond ? "housing-commute" : "housing-walk";
 const statusOptions = [
   { id: "all", label: "All open" },
   ...STATUSES.filter((s) => !HIDDEN_STATUSES.has(s)).map((id) => ({ id, label: STATUS_LABELS[id] })),
@@ -102,6 +150,7 @@ const visible = computed(() =>
     filterListings(allListings, {
       maxRent: maxRent.value,
       maxWalk: maxWalk.value,
+      walkField,
       status: statusFilter.value,
       showHidden: showHidden.value,
       types: selectedTypes.value,
@@ -117,6 +166,7 @@ const typeOptions = computed(() => {
     ...filterListings(allListings, {
       maxRent: maxRent.value,
       maxWalk: maxWalk.value,
+      walkField,
       status: statusFilter.value,
       showHidden: showHidden.value,
     }).map((listing) => listing.id),
@@ -138,7 +188,12 @@ function listingById(id) {
   return allListings.find((l) => l.id === id) || null;
 }
 
-const selectedId = ref(listingById(String(queryValue("id") || ""))?.id || "");
+/** The route can briefly point at the other area while this instance is being replaced. */
+function routeIsMine() {
+  return areaFromQuery(route.query.area) === props.areaId;
+}
+
+const selectedId = ref(routeIsMine() ? listingById(String(queryValue("id") || ""))?.id || "" : "");
 const selected = computed(() => listingById(selectedId.value));
 const navList = computed(() => {
   const seen = new Set();
@@ -164,9 +219,33 @@ const cardDescriptionParas = computed(() => descriptionParagraphs(cardDescriptio
 if (selected.value && isHiddenStatus(selected.value.status) && !isHonorable(selected.value)) showHidden.value = true;
 
 const asOf = computed(() => formatUpdatedAt(data.updated_at));
-const criteriaLines = computed(() => criteriaSummary(data.criteria));
-const criteriaWhere = computed(() => criteriaPlaces(data.criteria));
+const criteriaLines = computed(() => (isRedmond ? redmondCriteria(data.criteria) : criteriaSummary(data.criteria)));
+const criteriaWhere = computed(() => (isRedmond ? redmondPlaces(data.criteria) : criteriaPlaces(data.criteria)));
 const fixtureBuild = data.source === "fixture";
+const mapLabel = isRedmond
+  ? `Map of rental listings and ${rv.facilityName}`
+  : "Map of rental listings, the beach, and SpaceX";
+const MAP_CENTER = isRedmond ? [-122.13, 47.67] : [-118.39, 33.87];
+const sourceLinks = isRedmond
+  ? Object.entries(data.sources || {})
+      .filter(([, text]) => typeof text === "string" && text)
+      .map(([key, text]) => ({ key, label: { zillow: "Zillow", craigslist: "Craigslist", redfin: "Redfin", apartments_com: "Apartments.com" }[key] || key, text }))
+  : [];
+
+const pendingArea = ref(props.areaId);
+
+function onAreaClick(event, id) {
+  if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  if (id === props.areaId) return;
+  pendingArea.value = id;
+  areaFocus.pending = true;
+  router.push({ name: "housing", query: areaQuery(id) }).catch(() => {});
+}
+
+function prefetchArea(id) {
+  if (id === "redmond") loadRedmond().catch(() => {});
+}
 
 function listedAgo(listing) {
   return formatListedAgo(daysOnMarket(listing));
@@ -207,13 +286,12 @@ function kmBetween(a, b) {
 }
 
 function contextPoints(listing) {
-  if (!listing) return [];
+  if (!listing || listing.lat == null || listing.lng == null) return [];
   const pts = [{ lat: listing.lat, lng: listing.lng }];
   const extras = [];
-  const beach = data.landmarks?.beach;
-  const spacex = data.landmarks?.spacex;
-  if (beach?.lat != null && beach?.lng != null) extras.push({ lat: beach.lat, lng: beach.lng, d: kmBetween(listing, beach) });
-  if (spacex?.lat != null && spacex?.lng != null) extras.push({ lat: spacex.lat, lng: spacex.lng, d: kmBetween(listing, spacex) });
+  for (const place of Object.values(data.landmarks || {})) {
+    if (place?.lat != null && place?.lng != null) extras.push({ lat: place.lat, lng: place.lng, d: kmBetween(listing, place) });
+  }
   extras.sort((a, b) => a.d - b.d);
   for (const extra of extras) {
     if (pts.length === 1 || extra.d <= 10) pts.push(extra);
@@ -258,7 +336,14 @@ const headTitle = computed(() =>
 const headDescription = computed(() => {
   if (selected.value) {
     const l = selected.value;
+    if (isRedmond) {
+      return `${l.address}, ${l.city}. ${formatRent(l.rent_usd)}/mo, ${formatBedsBaths(l.beds, l.baths)}, ${formatMins(l.drive_min_to_spacex_rush)} rush-hour drive to ${rv.facilityName}.`;
+    }
     return `${l.address}, ${l.city}. ${formatRent(l.rent_usd)}/mo, ${formatBedsBaths(l.beds, l.baths)}, ${formatMins(l.walk_min_to_beach)} walk to the beach.`;
+  }
+  if (isRedmond) {
+    const budget = data.criteria?.budget_usd != null ? `a ${formatRent(data.criteria.budget_usd)} budget` : "a budget";
+    return `Redmond rental shortlist: ${openCount} places near ${rv.facilityName}, scored against ${budget}, the rush-hour drive, the drive to downtown Seattle, and the walk to a trail.`;
   }
   return `Rental shortlist: ${openCount} places, scored against a $4,500 budget, a 20-minute walk to the ocean, and a 20-minute drive to SpaceX.`;
 });
@@ -322,6 +407,7 @@ function framePadding(extra = 0) {
 }
 
 function syncUrl() {
+  if (!routeIsMine()) return;
   const query = {};
   for (const [key, value] of Object.entries(route.query)) {
     if (key === "id") continue;
@@ -462,6 +548,7 @@ async function startMap() {
   try {
     mapApi = await mountHousingMap(mapEl.value, {
       listings: allListings,
+      center: MAP_CENTER,
       landmarks: data.landmarks,
       maxAge,
       onPick: (id) => pick(id, { from: mapEl.value }),
@@ -499,6 +586,7 @@ watch([visible, mentions], () => {
 watch(
   () => queryValue("id"),
   (id) => {
+    if (!routeIsMine()) return;
     const want = listingById(String(id || ""))?.id || "";
     if (want === selectedId.value) return;
     if (want) pick(want, { instant: true });
@@ -511,6 +599,10 @@ onMounted(() => {
   window.addEventListener("keydown", onKey);
   window.addEventListener("resize", onResize);
   nextTick(syncHeadVar);
+  if (areaFocus.pending) {
+    areaFocus.pending = false;
+    nextTick(() => focusEl(pageEl.value?.querySelector(".area-seg [aria-current='page']")));
+  }
   startMap();
 });
 
@@ -528,16 +620,35 @@ onUnmounted(() => {
   <div
     ref="pageEl"
     class="housing"
+    :data-area="areaId"
     :class="{ 'no-anim': !motionOn, 'card-open': !!selected, 'list-open': listOpen, 'head-open': headerOpen }"
   >
-    <div id="housing-map" ref="mapEl" tabindex="-1" role="region" aria-label="Map of rental listings, the beach, and SpaceX"></div>
+    <div id="housing-map" ref="mapEl" tabindex="-1" role="region" :aria-label="mapLabel"></div>
     <p v-if="loadError" class="map-error" role="status">{{ loadError }}</p>
+    <p v-if="notice" class="map-error area-error" role="status">{{ notice }}</p>
 
     <div class="side">
       <header class="topbar" :class="{ 'is-open': headerOpen }">
         <div class="head-line">
           <h1>Housing</h1>
           <p class="count">{{ openCount }} open</p>
+          <nav class="area-seg" aria-label="Search area">
+            <a
+              v-for="opt in AREAS"
+              :key="opt.id"
+              :href="areaHref(opt.id)"
+              :class="{ on: pendingArea === opt.id }"
+              :aria-current="areaId === opt.id ? 'page' : undefined"
+              @click="onAreaClick($event, opt.id)"
+              @pointerenter="prefetchArea(opt.id)"
+              @focus="prefetchArea(opt.id)"
+            >
+              <svg class="seg-check" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>{{ opt.label }}</span>
+            </a>
+          </nav>
           <button
             type="button"
             class="head-toggle"
@@ -588,9 +699,9 @@ onUnmounted(() => {
             </label>
           </fieldset>
           <fieldset class="pills">
-            <legend>Max walk to beach</legend>
+            <legend>{{ walkLegend }}</legend>
             <label v-for="opt in walkCaps" :key="opt.id" :class="{ on: maxWalk === opt.value }">
-              <input type="radio" name="housing-walk" :checked="maxWalk === opt.value" @change="maxWalk = opt.value" />
+              <input type="radio" :name="walkName" :checked="maxWalk === opt.value" @change="maxWalk = opt.value" />
               <span>{{ opt.label }}</span>
             </label>
           </fieldset>
@@ -649,7 +760,11 @@ onUnmounted(() => {
                   <span class="rank-score" :aria-label="`Score ${listing.score}`">{{ listing.score }}</span>
                   <span class="rank-cost">{{ formatRent(listing.rent_usd) }}</span>
                   <span class="rank-tag">{{ formatType(listing.type) }}</span>
-                  <span class="rank-tag">{{ formatMins(listing.walk_min_to_beach) }} walk</span>
+                  <template v-if="isRedmond">
+                    <span class="rank-tag">{{ formatMins(listing.drive_min_to_spacex_rush) }} to SpaceX</span>
+                    <span v-if="listing.walk_min_to_trail != null" class="rank-tag">{{ formatMins(listing.walk_min_to_trail) }} to a trail</span>
+                  </template>
+                  <span v-else class="rank-tag">{{ formatMins(listing.walk_min_to_beach) }} walk</span>
                   <span v-if="listedAgo(listing)" class="rank-tag">{{ listedAgo(listing) }}</span>
                   <span v-if="isHiddenStatus(listing.status)" class="rank-tag warn">{{ STATUS_LABELS[listing.status] || listing.status }}</span>
                 </span>
@@ -688,7 +803,11 @@ onUnmounted(() => {
                     <span class="rank-score" :aria-label="`Score ${listing.score}`">{{ listing.score }}</span>
                     <span class="rank-cost">{{ formatRent(listing.rent_usd) }}</span>
                     <span class="rank-tag">{{ formatType(listing.type) }}</span>
-                    <span class="rank-tag">{{ formatMins(listing.walk_min_to_beach) }} walk</span>
+                    <template v-if="isRedmond">
+                      <span class="rank-tag">{{ formatMins(listing.drive_min_to_spacex_rush) }} to SpaceX</span>
+                      <span v-if="listing.walk_min_to_trail != null" class="rank-tag">{{ formatMins(listing.walk_min_to_trail) }} to a trail</span>
+                    </template>
+                    <span v-else class="rank-tag">{{ formatMins(listing.walk_min_to_beach) }} walk</span>
                     <span v-if="isHiddenStatus(listing.status)" class="rank-tag warn">{{ STATUS_LABELS[listing.status] || listing.status }}</span>
                   </span>
                   <span v-if="listing.honorable_mention_reason" class="mention-reason">{{ listing.honorable_mention_reason }}</span>
@@ -711,13 +830,19 @@ onUnmounted(() => {
             <span class="fresh-bar"></span>
             <span>{{ maxAge }}+ days</span>
           </div>
-          <p class="asof">
+          <p v-if="isRedmond" class="asof">
+            Pins are numbered by rank. Drive times are to {{ rv.facilityName }}<template v-if="rv.facilityAddress">, {{ rv.facilityAddress }}</template>.
+            <template v-if="rv.rushFactor">Rush-hour times are the free-flow time × {{ rv.rushFactor }}.</template>
+            Seattle times are to downtown. Walk times are to the nearest named park or trail.
+          </p>
+          <p v-else class="asof">
             Pins are numbered by rank. The pier marks the coast; walk times are to the nearest sand, not the pier.
             Drive times are to 1 Rocket Rd, Hawthorne.
           </p>
           <details v-if="data.scoring_notes" class="method">
             <summary>How these are scored</summary>
             <p>{{ data.scoring_notes }}</p>
+            <p v-for="src in sourceLinks" :key="src.key"><strong>{{ src.label }}.</strong> {{ src.text }}</p>
           </details>
         </footer>
       </section>
@@ -780,6 +905,52 @@ onUnmounted(() => {
         <p class="score-line"><span class="num">{{ selected.score }}</span> score · {{ formatBedsBaths(selected.beds, selected.baths) }}<template v-if="selected.sqft"> · {{ formatSqft(selected.sqft) }}</template></p>
 
         <dl class="facts">
+          <template v-if="isRedmond">
+            <div>
+              <dt>Drive to SpaceX</dt>
+              <dd>
+                <a v-if="rv.spacexHref(selected)" class="map-link" :href="rv.spacexHref(selected)" target="_blank" rel="noopener">
+                  {{ rv.spacexLine(selected) }}
+                  <svg class="ext" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true">
+                    <path d="M14 5h5v5M19 5l-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M19 13v6a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span class="sr-only"> (driving directions to {{ rv.facilityName }} in Google Maps, opens in a new tab)</span>
+                </a>
+                <span v-else>{{ rv.spacexLine(selected) }}</span>
+              </dd>
+            </div>
+            <div>
+              <dt>Drive to Seattle</dt>
+              <dd>
+                <a v-if="rv.seattleHref(selected)" class="map-link" :href="rv.seattleHref(selected)" target="_blank" rel="noopener">
+                  {{ rv.seattleLine(selected) }}
+                  <svg class="ext" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true">
+                    <path d="M14 5h5v5M19 5l-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M19 13v6a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span class="sr-only"> (driving directions to downtown Seattle in Google Maps, opens in a new tab)</span>
+                </a>
+                <span v-else>{{ rv.seattleLine(selected) }}</span>
+              </dd>
+            </div>
+            <div class="span">
+              <dt>Walk to a trail</dt>
+              <dd>
+                <a v-if="rv.trailHref(selected)" class="map-link" :href="rv.trailHref(selected)" target="_blank" rel="noopener">
+                  {{ rv.trailLine(selected) }}
+                  <svg class="ext" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true">
+                    <path d="M14 5h5v5M19 5l-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M19 13v6a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span class="sr-only"> (walking directions in Google Maps, opens in a new tab)</span>
+                </a>
+                <span v-else>{{ rv.trailLine(selected) }}</span>
+                <span v-if="formatTrail(selected.nearest_trail_or_park)" class="access">{{ formatTrail(selected.nearest_trail_or_park) }}</span>
+              </dd>
+            </div>
+          </template>
+          <template v-else>
           <div :class="{ span: !!formatBeachAccess(selected.nearest_beach_access) }">
             <dt>Walk to beach</dt>
             <dd>
@@ -807,6 +978,7 @@ onUnmounted(() => {
               </a>
             </dd>
           </div>
+          </template>
           <div>
             <dt>Cats</dt>
             <dd><span class="badge" :class="factBadge(selected.cats_ok).kind">{{ factBadge(selected.cats_ok).label }}</span></dd>
@@ -840,7 +1012,7 @@ onUnmounted(() => {
 
         <div class="card-actions">
           <a class="pill primary" :href="selected.url" target="_blank" rel="noopener noreferrer">
-            Open on Zillow<span class="sr-only"> (opens in a new tab)</span>
+            Open on {{ sourceHost(selected.url) }}<span class="sr-only"> (opens in a new tab)</span>
           </a>
         </div>
         <nav class="card-step" aria-label="Other listings">

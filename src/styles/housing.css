@@ -388,6 +388,101 @@ html:has(.housing) #app {
   display: none;
 }
 
+/* Area switch: an M3 outlined segmented button. Links, so each area has a real URL.
+   Desktop: right side of the title row, so the shortlist keeps its height. Phone: its own row. */
+.housing .area-seg {
+  display: flex;
+  flex: none;
+  align-self: center;
+  width: 216px;
+  margin-left: auto;
+  border: 1px solid rgba(45, 29, 122, 0.5);
+  border-radius: 999px;
+  background: #fff;
+}
+
+.housing .area-seg a {
+  position: relative;
+  display: inline-flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+  min-height: 36px;
+  padding: 0 10px;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    transform 0.16s var(--ease-out);
+}
+
+.housing .area-seg a:first-child {
+  border-radius: 999px 0 0 999px;
+}
+
+.housing .area-seg a:last-child {
+  border-left: 1px solid rgba(45, 29, 122, 0.5);
+  border-radius: 0 999px 999px 0;
+}
+
+.housing .area-seg a.on {
+  background: var(--primary);
+  color: #fff;
+}
+
+.housing .area-seg .seg-check {
+  display: none;
+  flex: none;
+}
+
+.housing .area-seg a.on .seg-check {
+  display: block;
+}
+
+.housing .area-seg a:focus-visible {
+  z-index: 1;
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.housing .area-seg a:active {
+  transform: scale(0.97);
+}
+
+@media (hover: hover) {
+  .housing .area-seg a:not(.on):hover {
+    background: var(--primary-soft);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .housing .area-seg a {
+    transition:
+      background-color 0.15s ease,
+      color 0.15s ease;
+  }
+
+  .housing .area-seg a:active {
+    transform: none;
+  }
+}
+
+.housing .area-error {
+  bottom: 88px;
+}
+
+/* Set by index.html for /housing?area=redmond until the Redmond view replaces the prerendered one. */
+html[data-housing-area="redmond"] .housing[data-area="southbay"] > * {
+  visibility: hidden;
+}
+
 .housing .sub {
   margin: 4px 0 8px;
   color: var(--muted);
@@ -1348,6 +1443,23 @@ html:has(.housing) #app {
   .housing .head-line {
     align-items: center;
     min-height: 44px;
+  }
+
+  .housing .head-line {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+
+  .housing .area-seg {
+    order: 3;
+    width: auto;
+    flex: 1 0 100%;
+    margin: 0 10px 6px 0;
+  }
+
+  .housing .area-seg a {
+    min-height: 40px;
+    font-size: 14px;
   }
 
   .housing h1 {

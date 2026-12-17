@@ -18,6 +18,10 @@
     <meta property="og:type" content="profile" />
     <script>
       document.documentElement.classList.add("js");
+      // /housing?area=redmond prerenders as South Bay; hide it until the Redmond view mounts.
+      if (/^\/housing\/?$/.test(location.pathname) && /(?:^|[?&])area=redmond(?:&|$)/.test(location.search)) {
+        document.documentElement.dataset.housingArea = "redmond";
+      }
       document.addEventListener(
         "click",
         function (event) {
