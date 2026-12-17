@@ -306,3 +306,71 @@ test("build keeps description and description_notes, including when missing", ()
   assert.equal(data.listings[1].description, "");
   assert.equal(data.listings[1].description_notes, "");
 });
+
+test("--area redmond writes its own JSON, keeps list-only hidden rows, and maps the facility", () => {
+  const dir = mkdtempSync(path.join(tmpdir(), "housing-redmond-"));
+  const input = path.join(dir, "shortlist.json");
+  const out = path.join(dir, "redmond.json");
+  const base = {
+    score: 90,
+    city: "Kirkland",
+    rent_usd: 2400,
+    beds: 1,
+    type: "ADU",
+    first_seen: "2026-12-16",
+  };
+  writeFileSync(
+    input,
+    JSON.stringify({
+      updated_at: "2026-12-16T22:21-08:00",
+      facility: { name: "SpaceX Redmond", address: "22630 NE Marketplace Dr, Redmond, WA 98053", lat: 47.69546, lng: -122.03782 },
+      criteria: { budget_usd: 2500, commute: "about 25 minutes or less at rush hour (rush = OSRM free-flow x 1.4)" },
+      sources: { zillow: "1 result" },
+      listings: [
+        { ...base, zpid: "1", rank: 1, address: "1 A St", lat: 47.68, lng: -122.16, url: "https://www.zillow.com/homedetails/1_zpid/", status: "new", drive_min_to_spacex_rush: 23, walk_min_to_trail: 13, nearest_trail_or_park: "PSE Trail (trail)" },
+        { ...base, address: "2 B St", lat: 47.7, lng: -122.2, url: "https://seattle.craigslist.org/est/apa/d/x/1.html", status: "new", rank: 2 },
+        { ...base, zpid: "3", address: "(Undisclosed Address)", lat: null, lng: null, url: "https://www.zillow.com/homedetails/3_zpid/", status: "rejected" },
+        { ...base, zpid: "4", address: "4 C St", lat: null, lng: null, url: "https://www.zillow.com/homedetails/4_zpid/", status: "new", rank: 3 },
+      ],
+    }),
+  );
+  const res = build(["--area", "redmond", "--in", input, "--out", out, "--media", path.join(dir, "media")]);
+  assert.equal(res.status, 0, res.stderr);
+  const data = JSON.parse(readFileSync(out, "utf8"));
+  assert.equal(data.area, "redmond");
+  assert.deepEqual(data.landmarks.spacex, {
+    id: "spacex",
+    label: "SpaceX Redmond",
+    address: "22630 NE Marketplace Dr, Redmond, WA 98053",
+    lat: 47.69546,
+    lng: -122.03782,
+  });
+  assert.equal(data.landmarks.beach, undefined);
+  assert.deepEqual(
+    data.listings.map((l) => l.address),
+    ["1 A St", "2 B St", "(Undisclosed Address)"],
+    "open rows need coordinates; hidden rows may be list-only",
+  );
+  assert.equal(data.listings[2].lat, null);
+  assert.equal(data.listings[0].walk_min_to_trail, 13);
+  assert.doesNotMatch(res.stderr, /craigslist.*not a/i);
+});
+
+test("--area redmond with no shortlist writes nothing", () => {
+  const dir = mkdtempSync(path.join(tmpdir(), "housing-redmond-missing-"));
+  const out = path.join(dir, "redmond.json");
+  const res = build(["--area", "redmond", "--in", path.join(dir, "nope.json"), "--out", out]);
+  assert.notEqual(res.status, 0);
+  assert.equal(existsSync(out), false);
+});
+
+test("Redmond sort keys and commute filter", () => {
+  const rows = [
+    { id: "a", rank: 1, score: 9, rent_usd: 1, status: "new", drive_min_to_spacex_rush: 29, drive_min_to_downtown_seattle: 20, walk_min_to_trail: 3 },
+    { id: "b", rank: 2, score: 8, rent_usd: 1, status: "new", drive_min_to_spacex_rush: 12, drive_min_to_downtown_seattle: 35, walk_min_to_trail: 9 },
+  ];
+  assert.deepEqual(sortListings(rows, "commute").map((r) => r.id), ["b", "a"]);
+  assert.deepEqual(sortListings(rows, "seattle").map((r) => r.id), ["a", "b"]);
+  assert.deepEqual(sortListings(rows, "trail").map((r) => r.id), ["a", "b"]);
+  assert.deepEqual(filterListings(rows, { maxWalk: 20, walkField: "drive_min_to_spacex_rush" }).map((r) => r.id), ["b"]);
+});

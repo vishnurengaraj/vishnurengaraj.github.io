@@ -4,11 +4,18 @@
  *   node scripts/build-housing.mjs
  *   node scripts/build-housing.mjs --in /workspace/house-hunt/shortlist.json
  *   node scripts/build-housing.mjs --in qa/housing.fixture.json --out src/data/housing/housing.json
+ *   node scripts/build-housing.mjs --area redmond
+ *   npm run build:housing:all      (South Bay, then Redmond; the nightly data-only rebuild)
  *
- * Reads House Hunter's shortlist (default: /workspace/house-hunt/shortlist.json).
- * That file is owned by another agent — this script only reads it.
- * If the file is missing, the clearly labeled sample at qa/housing.fixture.json
- * is used and a warning is printed.
+ * --area southbay (default) reads /workspace/house-hunt/shortlist.json and writes
+ * src/data/housing/housing.json plus public/media/housing/<key>/.
+ * --area redmond reads /workspace/house-hunt/redmond/shortlist.json and writes
+ * src/data/housing/redmond.json plus public/media/housing-redmond/<key>/. Redmond
+ * photo paths are relative to the folder that holds its shortlist.
+ * Both files are owned by another agent; this script only reads them.
+ * If the South Bay file is missing, the clearly labeled sample at
+ * qa/housing.fixture.json is used and a warning is printed. If the Redmond file is
+ * missing, the script exits without writing anything.
  *
  * Optional listing fields may be missing, null, "unknown", or "unverified".
  * Extra fields (including zpid) are kept. Schema issues are reported to stderr.
@@ -26,9 +33,38 @@ const flag = (name, fallback) => {
   return i >= 0 ? args[i + 1] : fallback;
 };
 
-const DEFAULT_IN = "/workspace/house-hunt/shortlist.json";
 const FIXTURE = path.join(ROOT, "qa/housing.fixture.json");
-const DEFAULT_OUT = path.join(ROOT, "src/data/housing/housing.json");
+
+const AREAS = {
+  southbay: {
+    in: "/workspace/house-hunt/shortlist.json",
+    out: path.join(ROOT, "src/data/housing/housing.json"),
+    media: path.join(ROOT, "public/media/housing"),
+    mediaUrl: "/media/housing",
+    photoRoot: "/workspace/house-hunt",
+    fixture: true,
+    bounds: { latMin: 32, latMax: 35, lngMin: -120, lngMax: -117, label: "the South Bay" },
+    urlPattern: /^https:\/\/(www\.)?zillow\.com\//i,
+    urlLabel: "a zillow.com https link",
+  },
+  redmond: {
+    in: "/workspace/house-hunt/redmond/shortlist.json",
+    out: path.join(ROOT, "src/data/housing/redmond.json"),
+    media: path.join(ROOT, "public/media/housing-redmond"),
+    mediaUrl: "/media/housing-redmond",
+    photoRoot: null,
+    fixture: false,
+    listOnlyHidden: true,
+    bounds: { latMin: 46.8, latMax: 48.3, lngMin: -122.8, lngMax: -121.4, label: "the Redmond area" },
+    urlPattern: /^https:\/\/([a-z0-9-]+\.)?(zillow|craigslist|redfin)\.(com|org)\//i,
+    urlLabel: "a Zillow, Craigslist or Redfin https link",
+  },
+};
+const AREA_ID = flag("area", "southbay");
+const AREA = AREAS[AREA_ID];
+if (!AREA) throw new Error(`housing: unknown --area ${JSON.stringify(AREA_ID)} (use ${Object.keys(AREAS).join(" or ")})`);
+const DEFAULT_IN = AREA.in;
+const DEFAULT_OUT = AREA.out;
 
 const STATUSES = new Set(["new", "contacted", "toured", "rejected", "stale", "off_market"]);
 const UNVERIFIED = new Set(["unknown", "unverified"]);
@@ -141,12 +177,14 @@ function normalizeListing(row, index) {
     return null;
   }
   const id = listingId(row, index);
+  const noCoords = row.lat == null && row.lng == null;
+  const hiddenRow = ["rejected", "stale", "off_market"].includes(String(row.status || "").toLowerCase());
+  const listOnly = AREA.listOnlyHidden && noCoords && hiddenRow;
   const required = {
     score: row.score,
     address: row.address,
     city: row.city,
-    lat: row.lat,
-    lng: row.lng,
+    ...(listOnly ? {} : { lat: row.lat, lng: row.lng }),
     rent_usd: row.rent_usd,
     beds: row.beds,
     type: row.type,
@@ -160,12 +198,15 @@ function normalizeListing(row, index) {
       return null;
     }
   }
-  if (!isNum(row.lat) || !isNum(row.lng)) {
+  if (listOnly) {
+    warn(`${id}: no lat/lng on a ${String(row.status).toLowerCase()} listing; kept in the list without a map pin`);
+  } else if (!isNum(row.lat) || !isNum(row.lng)) {
     warn(`${id}: lat/lng must be finite numbers; skipped`);
     return null;
   }
-  if (row.lat < 32 || row.lat > 35 || row.lng > -117 || row.lng < -120) {
-    warn(`${id}: lat/lng ${row.lat},${row.lng} looks outside the South Bay; kept`);
+  const b = AREA.bounds;
+  if (!listOnly && (row.lat < b.latMin || row.lat > b.latMax || row.lng > b.lngMax || row.lng < b.lngMin)) {
+    warn(`${id}: lat/lng ${row.lat},${row.lng} looks outside ${b.label}; kept`);
   }
   const rank = row.rank == null || row.rank === "" ? null : optNum(row.rank, "rank", id);
   if (row.rank != null && row.rank !== "" && rank == null) return null;
@@ -176,8 +217,8 @@ function normalizeListing(row, index) {
   const status = String(row.status).toLowerCase();
   if (!STATUSES.has(status)) warn(`${id}: unexpected status ${JSON.stringify(row.status)}; kept`);
   const url = String(row.url);
-  if (!/^https:\/\/(www\.)?zillow\.com\//i.test(url)) {
-    warn(`${id}: url is not a zillow.com https link; kept`);
+  if (!AREA.urlPattern.test(url)) {
+    warn(`${id}: url is not ${AREA.urlLabel}; kept`);
   }
 
   const listing = {
@@ -186,8 +227,8 @@ function normalizeListing(row, index) {
     score,
     address: String(row.address),
     city: String(row.city),
-    lat: row.lat,
-    lng: row.lng,
+    lat: listOnly ? null : row.lat,
+    lng: listOnly ? null : row.lng,
     rent_usd: rent,
     beds,
     baths: optNum(row.baths, "baths", id),
@@ -225,8 +266,8 @@ function normalizeListing(row, index) {
 }
 
 
-const PHOTO_ROOT = "/workspace/house-hunt";
-const DEFAULT_MEDIA = path.join(ROOT, "public/media/housing");
+let PHOTO_ROOT = AREA.photoRoot;
+const DEFAULT_MEDIA = AREA.media;
 
 function photoFolder(relPath, fallback) {
   const parts = String(relPath || "")
@@ -286,8 +327,8 @@ async function processPhotos(listings, mediaDir) {
       try {
         const done = await convertPhoto(abs, path.join(mediaDir, key), base);
         const photo = {
-          src: `/media/housing/${key}/${base}.webp`,
-          thumb: `/media/housing/${key}/${base}.thumb.webp`,
+          src: `${AREA.mediaUrl}/${key}/${base}.webp`,
+          thumb: `${AREA.mediaUrl}/${key}/${base}.thumb.webp`,
           w: done.width,
           h: done.height,
         };
@@ -319,6 +360,9 @@ function readSource() {
   if (existsSync(requested)) {
     return { path: requested, usedFixture: isFixturePath(requested), raw: readFileSync(requested, "utf8") };
   }
+  if (!AREA.fixture) {
+    throw new Error(`housing: no ${AREA_ID} shortlist at ${requested}; nothing written`);
+  }
   warn(`source not found at ${requested}; using sample fixture ${FIXTURE}`);
   if (!existsSync(FIXTURE)) {
     throw new Error(`housing: no shortlist at ${requested} and fixture missing at ${FIXTURE}`);
@@ -326,8 +370,29 @@ function readSource() {
   return { path: FIXTURE, usedFixture: true, raw: readFileSync(FIXTURE, "utf8") };
 }
 
+function facilityLandmark(facility) {
+  if (!facility || typeof facility !== "object") {
+    warn("facility is missing; the map will have no workplace marker");
+    return null;
+  }
+  const lat = Number(facility.lat);
+  const lng = Number(facility.lng);
+  if (!Number.isFinite(lat) || !Number.isFinite(lng)) {
+    warn("facility lat/lng are missing; the map will have no workplace marker");
+    return null;
+  }
+  return {
+    id: "spacex",
+    label: String(facility.name || "SpaceX"),
+    address: optStr(facility.address),
+    lat,
+    lng,
+  };
+}
+
 async function main() {
   const source = readSource();
+  if (!PHOTO_ROOT) PHOTO_ROOT = flag("photo-root", path.dirname(path.resolve(source.path)));
   let parsed;
   try {
     parsed = JSON.parse(source.raw);
@@ -373,14 +438,31 @@ async function main() {
   const mediaDir = flag("media", DEFAULT_MEDIA);
   const photos = await processPhotos(listings, mediaDir);
 
-  const out = {
-    updated_at: updatedAt,
-    source: source.usedFixture ? "fixture" : "shortlist",
-    criteria: normalizeCriteria(parsed.criteria),
-    scoring_notes: scoringNotes,
-    landmarks: { beach: BEACH, spacex: SPACEX },
-    listings,
-  };
+  let out;
+  if (AREA_ID === "redmond") {
+    const facility = facilityLandmark(parsed.facility);
+    out = {
+      area: "redmond",
+      updated_at: updatedAt,
+      source: "shortlist",
+      search: optStr(parsed.search),
+      facility: parsed.facility && typeof parsed.facility === "object" ? parsed.facility : null,
+      criteria: normalizeCriteria(parsed.criteria),
+      scoring_notes: scoringNotes,
+      sources: parsed.sources && typeof parsed.sources === "object" ? parsed.sources : null,
+      landmarks: facility ? { spacex: facility } : {},
+      listings,
+    };
+  } else {
+    out = {
+      updated_at: updatedAt,
+      source: source.usedFixture ? "fixture" : "shortlist",
+      criteria: normalizeCriteria(parsed.criteria),
+      scoring_notes: scoringNotes,
+      landmarks: { beach: BEACH, spacex: SPACEX },
+      listings,
+    };
+  }
 
   const outPath = flag("out", DEFAULT_OUT);
   mkdirSync(path.dirname(outPath), { recursive: true });
@@ -393,7 +475,7 @@ async function main() {
   const open = listings.length - rejected - stale - offMarket;
   const photoNote = photos.converted || photos.missing ? `; ${photos.converted} photos` + (photos.missing ? `, ${photos.missing} missing` : "") : "";
   console.log(
-    `housing: wrote ${listings.length} listings (${open} open, ${rejected} rejected, ${stale} stale, ${offMarket} off-market, ${unranked} unranked, ${mentions} honorable mentions) from ${source.path} → ${path.relative(ROOT, outPath)}${
+    `housing${AREA_ID === "southbay" ? "" : ` (${AREA_ID})`}: wrote ${listings.length} listings (${open} open, ${rejected} rejected, ${stale} stale, ${offMarket} off-market, ${unranked} unranked, ${mentions} honorable mentions) from ${source.path} → ${path.relative(ROOT, outPath)}${
       source.usedFixture ? " (SAMPLE FIXTURE)" : ""
     }${photoNote}${issues.length ? `; ${issues.length} schema note(s)` : ""}`,
   );

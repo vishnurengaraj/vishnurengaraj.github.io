@@ -20,6 +20,7 @@ const TYPE_LABELS = {
   APARTMENT: "Apartment",
   "APARTMENT BUILDING": "Apartment building",
   MULTI_FAMILY: "Multi-family",
+  ADU: "ADU",
 };
 
 /** Preferred chip order; types not in this list follow alphabetically by label. */
@@ -59,6 +60,10 @@ const BREAKDOWN_LABELS = {
   recency: "Recency",
   recency_boost: "Recency",
   freshness: "Freshness",
+  commute_rush: "Rush-hour drive",
+  seattle: "Drive to Seattle",
+  nature: "Walk to a trail",
+  outdoor: "Outdoor space",
 };
 
 /** Fresh pin at 0–1 days; site error red at 14 days. Midpoints stay dark enough for white type. */
@@ -252,6 +257,12 @@ export function compareListings(a, b, key) {
       return num(a, "walk_min_to_beach") - num(b, "walk_min_to_beach") || (a.rank ?? 0) - (b.rank ?? 0);
     case "drive":
       return num(a, "drive_min_to_spacex") - num(b, "drive_min_to_spacex") || (a.rank ?? 0) - (b.rank ?? 0);
+    case "commute":
+      return num(a, "drive_min_to_spacex_rush") - num(b, "drive_min_to_spacex_rush") || (a.rank ?? 0) - (b.rank ?? 0);
+    case "seattle":
+      return num(a, "drive_min_to_downtown_seattle") - num(b, "drive_min_to_downtown_seattle") || (a.rank ?? 0) - (b.rank ?? 0);
+    case "trail":
+      return num(a, "walk_min_to_trail") - num(b, "walk_min_to_trail") || (a.rank ?? 0) - (b.rank ?? 0);
     case "rank":
     default:
       return (a.rank ?? 0) - (b.rank ?? 0) || b.score - a.score;
@@ -262,7 +273,10 @@ export function sortListings(list, key) {
   return [...list].sort((a, b) => compareListings(a, b, key));
 }
 
-export function filterListings(list, { maxRent = null, maxWalk = null, status = "all", showHidden = false, types = null } = {}) {
+export function filterListings(
+  list,
+  { maxRent = null, maxWalk = null, walkField = "walk_min_to_beach", status = "all", showHidden = false, types = null } = {},
+) {
   const allowed = types == null ? null : types instanceof Set ? types : new Set(types);
   return list.filter((row) => {
     const hidden = isHiddenStatus(row.status);
@@ -270,7 +284,7 @@ export function filterListings(list, { maxRent = null, maxWalk = null, status = 
     if (!hidden && status !== "all" && row.status !== status) return false;
     if (maxRent != null && Number.isFinite(maxRent) && row.rent_usd > maxRent) return false;
     if (maxWalk != null && Number.isFinite(maxWalk)) {
-      if (row.walk_min_to_beach == null || row.walk_min_to_beach > maxWalk) return false;
+      if (row[walkField] == null || row[walkField] > maxWalk) return false;
     }
     if (allowed && !allowed.has(row.type)) return false;
     return true;

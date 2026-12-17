@@ -92,11 +92,18 @@ function clusterVisible(map, items) {
   return groups;
 }
 
-export async function mountHousingMap(mapEl, { listings, landmarks, onPick, maxAge = 14 }) {
+function hasCoords(listing) {
+  return Number.isFinite(listing?.lat) && Number.isFinite(listing?.lng);
+}
+
+export async function mountHousingMap(mapEl, { listings: allListings, landmarks, onPick, maxAge = 14, center = [-118.39, 33.87] }) {
+  // Rows without coordinates (hidden Redmond rows with an undisclosed address) stay list-only.
+  const listings = allListings.filter(hasCoords);
+  const places = Object.values(landmarks || {}).filter((place) => place && Number.isFinite(place.lat) && Number.isFinite(place.lng));
   const map = await openGlobeMap(
     mapEl,
     {
-      center: [-118.39, 33.87],
+      center,
       zoom: 11.6,
       minZoom: 10,
       maxZoom: 17,
@@ -125,7 +132,7 @@ export async function mountHousingMap(mapEl, { listings, landmarks, onPick, maxA
   });
 
   const landmarkMarkers = [];
-  for (const place of [landmarks?.beach, landmarks?.spacex].filter(Boolean)) {
+  for (const place of places) {
     const el = landmarkElement(place);
     const marker = new maplibregl.Marker({ element: el, anchor: "center" }).setLngLat([place.lng, place.lat]).addTo(map);
     landmarkMarkers.push({ marker, el, place });
@@ -243,7 +250,7 @@ export async function mountHousingMap(mapEl, { listings, landmarks, onPick, maxA
         bounds.extend([listing.lng, listing.lat]);
         count += 1;
       }
-      for (const place of [landmarks?.beach, landmarks?.spacex].filter(Boolean)) {
+      for (const place of places) {
         bounds.extend([place.lng, place.lat]);
         count += 1;
       }
