@@ -1,0 +1,32 @@
+{
+  "id": "21395345819",
+  "stravaId": "21395345819",
+  "city": "la",
+  "title": "Evening Run",
+  "type": "Run",
+  "date": "2026-12-18T00:00:00.000Z",
+  "distanceM": 577.38,
+  "movingS": 192,
+  "elevM": 1,
+  "mid": [
+    -118.347358,
+    33.904205
+  ],
+  "photos": [
+    {
+      "src": "/media/runs/photos/21395345819/1.webp",
+      "w": 1600,
+      "h": 1200,
+      "sample": false
+    },
+    {
+      "src": "/media/runs/photos/21395345819/2.webp",
+      "w": 1600,
+      "h": 1200,
+      "sample": false
+    }
+  ],
+  "companions": [],
+  "sample": false,
+  "elapsedS": 192
+}
